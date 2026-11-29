@@ -12,8 +12,11 @@ const GallerySections = (() => {
     let collectionToSeries = {};
     let currentMarketKind = 'auctions';
     let currentMarketChain = 'base';
+    let currentMarketArtType = 'si_art';
     let loadedEditionKeys = new Set();
     let editionsIndexed = false;
+    let loadedAtelierKeys = new Set();
+    let atelierIndexed = false;
 
     function config() {
         return site.sections || {};
@@ -364,6 +367,116 @@ const GallerySections = (() => {
             const tab = wrap.querySelector(`[data-market-chain="${id}"]`);
             if (tab && label) tab.textContent = label;
         });
+
+        (cfg.art_type_subsections || []).forEach(({ id, label }) => {
+            const tab = wrap.querySelector(`[data-market-art="${id}"]`);
+            if (tab && label) tab.textContent = label;
+        });
+    }
+
+    function defaultMarketArtType() {
+        return atelierCfg()?.default_art_type || 'si_art';
+    }
+
+    function resolveAtelierArtType(nft) {
+        const explicit = String(nft?.atelier_art_type || '').trim().toLowerCase();
+        if (explicit) return explicit;
+        const category = String(nft?.ai?.category || '').trim().toLowerCase();
+        if (category.includes('photo') || category === 'photography') return 'photo_others';
+        if (
+            category.includes('generative') ||
+            category === 'gen art' ||
+            nft?.medium === 'atelier_one' && /generative|gen art/i.test(String(nft?.traits?.Type || ''))
+        ) {
+            return 'gen_art';
+        }
+        if (nft?.medium === 'photography' || nft?.photo_kind) return 'photo_others';
+        return 'si_art';
+    }
+
+    function isAtelierSaleNft(nft) {
+        const medium = nft?.medium || '';
+        return (
+            medium === 'manifold_auction' ||
+            medium === 'manifold_edition' ||
+            medium === 'atelier_one'
+        );
+    }
+
+    function atelierSaleKind(nft) {
+        if (nft?.atelier_sale_kind) return nft.atelier_sale_kind;
+        if (nft?.medium === 'manifold_auction') return 'auctions';
+        if (nft?.medium === 'manifold_edition') return 'editions';
+        if (nft?.medium === 'atelier_one') return 'fixed_price';
+        return '';
+    }
+
+    function noteLoadedAtelierWorks(nfts) {
+        loadedAtelierKeys = new Set();
+        (nfts || []).forEach((nft) => {
+            if (!isAtelierSaleNft(nft)) return;
+            const kind = atelierSaleKind(nft);
+            const chain = nft.chain_key || nft.chain || 'base';
+            const art = resolveAtelierArtType(nft);
+            if (kind && chain && art) {
+                loadedAtelierKeys.add(`${kind}::${chain}::${art}`);
+            }
+        });
+        atelierIndexed = true;
+        normalizeMarketArtType();
+        syncNavUi();
+    }
+
+    function normalizeMarketArtType() {
+        if (!atelierIndexed) return;
+        if (
+            artTypeHasWorks(
+                currentMarketKind,
+                currentMarketChain,
+                currentMarketArtType,
+            )
+        ) {
+            return;
+        }
+        const tabs = atelierCfg()?.art_type_subsections || [];
+        for (const row of tabs) {
+            if (
+                artTypeHasWorks(currentMarketKind, currentMarketChain, row.id)
+            ) {
+                currentMarketArtType = row.id;
+                return;
+            }
+        }
+    }
+
+    function artTypeHasWorks(kind, chain, artType) {
+        if (!artType || artType === 'all') return true;
+        if (!atelierIndexed) return true;
+        return loadedAtelierKeys.has(`${kind}::${chain}::${artType}`);
+    }
+
+    function marketChainDisabled(kind, chain) {
+        const dc = atelierCfg()?.disabled_chains;
+        if (Array.isArray(dc)) return new Set(dc).has(chain);
+        if (dc && typeof dc === 'object') {
+            if (dc[chain] === true) return true;
+            return dc[`${chain}:${kind}`] === true;
+        }
+        return chain === 'ethereum';
+    }
+
+    function marketChainNote(kind, chain) {
+        const notes = atelierCfg()?.chain_notes || {};
+        return (
+            notes[`${chain}:${kind}`] ||
+            notes[chain] ||
+            'Coming soon'
+        );
+    }
+
+    function marketArtTypeNote(artType) {
+        const notes = atelierCfg()?.art_type_notes || {};
+        return notes[artType] || 'Coming soon';
     }
 
     function ensureFeaturedSectionConfig() {
@@ -409,6 +522,7 @@ const GallerySections = (() => {
         currentPhotoChain = photoCfg?.default_chain || 'tezos';
         currentMarketKind = mCfg?.default_kind || 'auctions';
         currentMarketChain = mCfg?.default_chain || 'base';
+        currentMarketArtType = defaultMarketArtType();
         rebuildCollectionToSeries();
         syncSectionNavLabels();
         syncAiSubnavLabels();
@@ -514,6 +628,15 @@ const GallerySections = (() => {
             });
         });
 
+        document.querySelectorAll('[data-market-art]').forEach((el) => {
+            el.addEventListener('click', (e) => {
+                e.preventDefault();
+                const art = el.dataset.marketArt;
+                if (!art || el.disabled) return;
+                setMarketArtType(art);
+            });
+        });
+
         window.addEventListener('popstate', readUrl);
     }
 
@@ -525,6 +648,7 @@ const GallerySections = (() => {
         const pchain = params.get('pchain');
         const market = params.get('market');
         const chain = params.get('chain') || params.get('auction');
+        const art = params.get('art');
         const series = params.get('series');
         const edition = params.get('edition');
 
@@ -571,9 +695,11 @@ const GallerySections = (() => {
         if (currentSection === 'atelier') {
             currentMarketKind = market || atelierCfg()?.default_kind || 'auctions';
             currentMarketChain = chain || atelierCfg()?.default_chain || 'base';
+            currentMarketArtType = art || defaultMarketArtType();
         } else {
             currentMarketKind = atelierCfg()?.default_kind || 'auctions';
             currentMarketChain = atelierCfg()?.default_chain || 'base';
+            currentMarketArtType = defaultMarketArtType();
         }
 
         syncNavUi();
@@ -591,6 +717,7 @@ const GallerySections = (() => {
         params.delete('market');
         params.delete('chain');
         params.delete('auction');
+        params.delete('art');
         params.delete('series');
         params.delete('edition');
         if (currentSection !== (site.default_section || 'ai_art')) {
@@ -626,11 +753,15 @@ const GallerySections = (() => {
         if (currentSection === 'atelier') {
             const defKind = atelierCfg()?.default_kind || 'auctions';
             const defChain = atelierCfg()?.default_chain || 'base';
+            const defArt = defaultMarketArtType();
             if (currentMarketKind !== defKind) {
                 params.set('market', currentMarketKind);
             }
             if (currentMarketChain !== defChain) {
                 params.set('chain', currentMarketChain);
+            }
+            if (currentMarketArtType && currentMarketArtType !== defArt) {
+                params.set('art', currentMarketArtType);
             }
         }
         if (work) params.set('work', work);
@@ -655,6 +786,7 @@ const GallerySections = (() => {
         if (id === 'atelier') {
             currentMarketKind = atelierCfg()?.default_kind || 'auctions';
             currentMarketChain = atelierCfg()?.default_chain || 'base';
+            currentMarketArtType = defaultMarketArtType();
         }
         syncNavUi();
         writeUrl();
@@ -739,9 +871,22 @@ const GallerySections = (() => {
         emitSectionChange('full');
     }
 
+    function normalizeMarketChain() {
+        if (!marketChainDisabled(currentMarketKind, currentMarketChain)) return;
+        const chains = atelierCfg()?.chain_subsections || [];
+        for (const row of chains) {
+            if (!marketChainDisabled(currentMarketKind, row.id)) {
+                currentMarketChain = row.id;
+                return;
+            }
+        }
+    }
+
     function setMarketKind(kind) {
         currentSection = 'atelier';
         currentMarketKind = kind;
+        normalizeMarketChain();
+        normalizeMarketArtType();
         syncNavUi();
         writeUrl();
         emitSectionChange('full');
@@ -750,6 +895,15 @@ const GallerySections = (() => {
     function setMarketChain(chain) {
         currentSection = 'atelier';
         currentMarketChain = chain;
+        normalizeMarketArtType();
+        syncNavUi();
+        writeUrl();
+        emitSectionChange('full');
+    }
+
+    function setMarketArtType(art) {
+        currentSection = 'atelier';
+        currentMarketArtType = art || defaultMarketArtType();
         syncNavUi();
         writeUrl();
         emitSectionChange('full');
@@ -922,10 +1076,9 @@ const GallerySections = (() => {
             }
         });
 
-        const disabledChains = new Set(atelierCfg()?.disabled_chains || ['ethereum']);
         document.querySelectorAll('[data-market-chain]').forEach((el) => {
             const chain = el.dataset.marketChain;
-            const disabled = disabledChains.has(chain);
+            const disabled = marketChainDisabled(currentMarketKind, chain);
             const active =
                 currentSection === 'atelier' &&
                 chain === currentMarketChain &&
@@ -935,7 +1088,30 @@ const GallerySections = (() => {
             el.disabled = disabled;
             el.setAttribute('aria-pressed', String(active));
             if (disabled) {
-                el.title = atelierCfg()?.chain_notes?.[chain] || 'Coming soon';
+                el.title = marketChainNote(currentMarketKind, chain);
+            } else {
+                el.removeAttribute('title');
+            }
+        });
+
+        document.querySelectorAll('[data-market-art]').forEach((el) => {
+            const art = el.dataset.marketArt;
+            const empty = !artTypeHasWorks(
+                currentMarketKind,
+                currentMarketChain,
+                art,
+            );
+            const disabled = empty;
+            const active =
+                currentSection === 'atelier' &&
+                art === currentMarketArtType &&
+                !disabled;
+            el.classList.toggle('is-active', active);
+            el.classList.toggle('is-disabled', disabled);
+            el.disabled = disabled;
+            el.setAttribute('aria-pressed', String(active));
+            if (disabled) {
+                el.title = marketArtTypeNote(art);
             } else {
                 el.removeAttribute('title');
             }
@@ -1023,11 +1199,20 @@ const GallerySections = (() => {
             if (currentSection === 'atelier') {
                 const chainKey = nft.chain_key || nft.chain || 'base';
                 if (chainKey !== currentMarketChain) return false;
+                const saleKind = atelierSaleKind(nft);
+                if (saleKind !== currentMarketKind) return false;
+                const artType = resolveAtelierArtType(nft);
+                if (currentMarketArtType && artType !== currentMarketArtType) {
+                    return false;
+                }
                 if (currentMarketKind === 'auctions') {
                     return medium === 'manifold_auction';
                 }
                 if (currentMarketKind === 'editions') {
                     return medium === 'manifold_edition';
+                }
+                if (currentMarketKind === 'fixed_price') {
+                    return medium === 'atelier_one';
                 }
                 return false;
             }
@@ -1074,6 +1259,10 @@ const GallerySections = (() => {
 
     function getMarketChain() {
         return currentMarketChain;
+    }
+
+    function getMarketArtType() {
+        return currentMarketArtType;
     }
 
     /** @deprecated use getMarketChain */
@@ -1125,7 +1314,10 @@ const GallerySections = (() => {
         }
         if (currentSection === 'atelier') {
             const titles = base.explore_titles || {};
-            const explore = titles[currentMarketKind] || base.explore_title;
+            let explore = titles[currentMarketKind] || base.explore_title;
+            const artTabs = base.art_type_subsections || [];
+            const artLabel = artTabs.find((row) => row.id === currentMarketArtType)?.label;
+            if (artLabel && explore) explore = `${explore} · ${artLabel}`;
             return { ...base, explore_title: explore };
         }
         if (currentSection === 'photography' && currentPhotoChain === 'xrpl') {
@@ -1260,11 +1452,27 @@ const GallerySections = (() => {
             currentSection = 'atelier';
             currentMarketKind = 'auctions';
             currentMarketChain = chainKey;
+            currentMarketArtType = resolveAtelierArtType(nft);
         } else if (medium === 'manifold_edition') {
             const chainKey = nft.chain_key || nft.chain || 'base';
             currentSection = 'atelier';
             currentMarketKind = 'editions';
             currentMarketChain = chainKey;
+            currentMarketArtType = resolveAtelierArtType(nft);
+        } else if (medium === 'atelier_one') {
+            const chainKey = nft.chain_key || nft.chain || 'avalanche';
+            if (
+                currentSection === 'atelier' &&
+                currentMarketKind === 'fixed_price' &&
+                chainKey === currentMarketChain &&
+                currentMarketArtType === resolveAtelierArtType(nft)
+            ) {
+                return;
+            }
+            currentSection = 'atelier';
+            currentMarketKind = 'fixed_price';
+            currentMarketChain = chainKey;
+            currentMarketArtType = resolveAtelierArtType(nft);
         } else {
             if (medium === currentSection) return;
             currentSection = medium;
@@ -1297,7 +1505,10 @@ const GallerySections = (() => {
         setAiEdition,
         getMarketKind,
         getMarketChain,
+        getMarketArtType,
         getAuctionChain,
+        resolveAtelierArtType,
+        noteLoadedAtelierWorks,
         isAtelierSection,
         isStudioMarketSection,
         isAuctionsSection,

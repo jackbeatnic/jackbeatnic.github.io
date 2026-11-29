@@ -1,0 +1,150 @@
+{
+  "collection_info": {
+    "atelier_one": {
+      "contract": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_id": 43114,
+      "label": "AtelierOne",
+      "native_currency": "AVAX",
+      "assets_base": "https://jackbeatnic.art/atelier-assets"
+    },
+    "last_atelier_catalog_edit": "2026-11-29T17:50:00Z"
+  },
+  "site": {
+    "sections": {
+      "atelier": {
+        "default_kind": "auctions",
+        "default_chain": "base",
+        "default_art_type": "si_art",
+        "kind_subsections": [
+          {
+            "id": "auctions",
+            "label": "Auctions"
+          },
+          {
+            "id": "editions",
+            "label": "Limited Editions"
+          },
+          {
+            "id": "fixed_price",
+            "label": "Fixed Price"
+          }
+        ],
+        "chain_subsections": [
+          {
+            "id": "base",
+            "label": "Base"
+          },
+          {
+            "id": "ethereum",
+            "label": "Ethereum"
+          },
+          {
+            "id": "avalanche",
+            "label": "Avalanche"
+          }
+        ],
+        "art_type_subsections": [
+          {
+            "id": "si_art",
+            "label": "SI Art"
+          },
+          {
+            "id": "gen_art",
+            "label": "Gen Art"
+          },
+          {
+            "id": "photo_others",
+            "label": "Photo & Others"
+          }
+        ],
+        "disabled_kinds": [
+          "editions"
+        ],
+        "disabled_chains": {
+          "ethereum": true,
+          "avalanche:auctions": true,
+          "avalanche:editions": true,
+          "base:fixed_price": true,
+          "ethereum:fixed_price": true
+        },
+        "kind_notes": {
+          "editions": "Numbered editions in small batches — coming soon."
+        },
+        "chain_notes": {
+          "ethereum": "Reserved for select one-of-one works.",
+          "avalanche:auctions": "Manifold auctions stay on Base for now.",
+          "avalanche:editions": "Atelier editions on Avalanche — coming soon.",
+          "base:fixed_price": "Fixed-price studio listings on Avalanche AtelierOne.",
+          "ethereum:fixed_price": "Ethereum Atelier listings — reserved for a future chapter."
+        },
+        "art_type_notes": {
+          "gen_art": "No generative Atelier works in this view yet.",
+          "si_art": "No SI Art listings in this view yet.",
+          "photo_others": "Photos and handmade scans — when they ship through the Atelier."
+        },
+        "explore_titles": {
+          "auctions": "Auctions · The Atelier",
+          "editions": "Limited Editions · The Atelier",
+          "fixed_price": "Fixed Price · The Atelier"
+        },
+        "empty_messages": {
+          "auctions": {
+            "base": "No auction is live at the moment. The next piece will appear here when the gavel is set.",
+            "ethereum": "Select one-of-one auctions — reserved for a future chapter.",
+            "avalanche": "Atelier auctions on Avalanche — use Fixed Price for live AtelierOne listings."
+          },
+          "editions": {
+            "base": "Numbered editions are in preparation — intimate batches, released at a gentle pace.",
+            "ethereum": "A dedicated room for photography — planned with its own contract.",
+            "avalanche": "Numbered Atelier editions on Avalanche — coming soon."
+          },
+          "fixed_price": {
+            "avalanche": "No fixed-price listing in this room yet — the next token appears here when it is offered.",
+            "base": "One-of-one fixed-price listings live on Avalanche AtelierOne — switch network to Avalanche.",
+            "ethereum": "Ethereum fixed-price Atelier — reserved for a future chapter."
+          }
+        },
+        "promo_lead": "A private room for studio sales — Manifold auctions on Base, fixed-price AtelierOne works on Avalanche, and more as the desk grows. Only live offers appear here; the wider catalogue is still on Manifold and the main gallery."
+      }
+    }
+  },
+  "nfts": [
+    {
+      "token_id": 1,
+      "onchain_token_id": 1,
+      "name": "NS #1 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/view.webp",
+      "display_rank": 1,
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "Nature Stories generative #1 — scripted from SI art and memory, minted as a 1/1 on Avalanche AtelierOne.",
+        "dominant_colors": [],
+        "vibe_tags": ["generative", "nature stories", "avalanche", "atelier"],
+        "category": "generative",
+        "keywords": ["atelier", "gen art", "nature stories", "avalanche"]
+      },
+      "likes_count": 0
+    }
+  ]
+}

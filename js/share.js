@@ -124,6 +124,13 @@ const GalleryShare = (() => {
             params.set('market', 'editions');
             const chain = nft.chain_key || nft.chain || 'base';
             if (chain !== 'base') params.set('chain', chain);
+        } else if (medium === 'atelier_one') {
+            params.set('section', 'atelier');
+            params.set('market', 'fixed_price');
+            const chain = nft.chain_key || nft.chain || 'avalanche';
+            if (chain !== 'base') params.set('chain', chain);
+            const art = nft.atelier_art_type || 'gen_art';
+            if (art && art !== 'si_art') params.set('art', art);
         } else if (medium === 'shop') {
             params.set('section', 'shop');
         } else if (medium === 'featured_promo') {

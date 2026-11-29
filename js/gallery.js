@@ -292,7 +292,7 @@ const Gallery = (() => {
         if (isObjktAuction(nft)) return 'Bid on OBJKT';
         if (isAtelierOne(nft)) {
             if (nft.opensea_url) return 'View on OpenSea';
-            return 'Direct offer';
+            return '';
         }
         if (isManifoldAuction(nft)) return 'Bid on Manifold';
         if (canXrplMintCopy(nft)) return 'Mint';
@@ -405,19 +405,8 @@ const Gallery = (() => {
                     <a class="btn btn--ghost btn--block cta" href="${tp}" target="_blank" rel="noopener noreferrer">${ctaInner('TradePort', tradeportPriceText(nft))}</a>
                 </div>`;
         }
-        if (isAtelierOne(nft)) {
-            const rawUrl = marketplaceUrl(nft);
-            if (!rawUrl) {
-                const price = formatPrice(nft);
-                const priceBit =
-                    price.text && price.text !== '—'
-                        ? ` · ${price.text}`
-                        : '';
-                return `
-                <div class="nft-card__actions">
-                    <p class="nft-card__atelier-note btn btn--ghost btn--block" aria-live="polite">Direct studio offer${escapeHtml(priceBit)} — not on a public marketplace yet</p>
-                </div>`;
-            }
+        if (isAtelierOne(nft) && !marketplaceUrl(nft)) {
+            return '';
         }
         const rawUrl = marketplaceUrl(nft);
         if (!rawUrl) {
@@ -1781,6 +1770,52 @@ const Gallery = (() => {
         return siteConfig?.sections?.photography || {};
     }
 
+   
+    function atelierPromoNavLinks(marketKind, chainKey) {
+        const manifoldNav = (collectionInfo.manifold_links?.nav || []).filter(
+            (item) => item?.url && item?.label,
+        );
+        const onManifoldRoom =
+            (marketKind === 'auctions' || marketKind === 'editions') &&
+            chainKey === 'base';
+
+        if (onManifoldRoom) {
+            return manifoldNav;
+        }
+
+        if (marketKind === 'fixed_price' && chainKey === 'avalanche') {
+            const contract =
+                collectionInfo.atelier_one?.contract ||
+                '0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874';
+            const root =
+                (collectionInfo.site_url || 'https://jackbeatnic.art').replace(
+                    /\/$/,
+                    '',
+                );
+            const galleryUrl = `${root}/?section=atelier&market=fixed_price&chain=avalanche#gallery-root`;
+            return [
+                {
+                    id: 'contract',
+                    label: 'Creator contract',
+                    url: `https://snowtrace.io/address/${contract}?chainid=43114`,
+                    hint: 'AtelierOne on Avalanche',
+                },
+                {
+                    id: 'gallery',
+                    label: 'Gallery view',
+                    url: galleryUrl,
+                    hint: 'Fixed-price works in The Atelier',
+                },
+            ];
+        }
+
+        if (marketKind === 'fixed_price') {
+            return [];
+        }
+
+        return [];
+    }
+
     function syncSectionPromo() {
         const el = document.getElementById('section-promo');
         if (!el) return;
@@ -1821,12 +1856,6 @@ const Gallery = (() => {
 
         if (GallerySections.isAtelierSection()) {
             const meta = GallerySections.getSectionMeta();
-            const linkPack = collectionInfo.manifold_links || {};
-            const navLinks = (linkPack.nav || []).filter((item) => item?.url && item?.label);
-            const show = navLinks.length > 0;
-            el.hidden = !show;
-            if (!show) return;
-
             const marketKind = GallerySections.getMarketKind();
             const chainKey = GallerySections.getMarketChain();
             const chainLabel = CHAIN_LABELS[chainKey] || chainKey;
@@ -1844,16 +1873,18 @@ const Gallery = (() => {
             const artLabel =
                 artTabs.find((row) => row.id === artKey)?.label || '';
 
+            const navLinks = atelierPromoNavLinks(marketKind, chainKey);
+            el.hidden = false;
+
             if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'The Atelier';
             if (leadEl) {
                 leadEl.textContent =
                     meta.promo_lead ||
-                    'Direct sales from the studio: Manifold on Base, fixed prices on Avalanche—SI Art, generative work, photography, and works on paper.';
+                    "Direct from Jack Beatnic's studio: auctions, fixed-price works and limited editions. SI and generative art, photography, drawings and collages. A quieter room beyond the main marketplaces, where each piece comes straight from the artist's hand.";
             }
             if (listEl) {
                 const collectorHint =
-                    meta.promo_collector ||
-                    'A focused room for studio releases—by format, network, and discipline.';
+                    meta.promo_collector || 'Collect directly from the artist.';
                 const connectLabel = escapeHtml(AtelierWallet.connectLabel());
                 const connectBlock = AtelierWallet.connectEnabled()
                     ? `<button type="button" class="btn btn--primary btn--small section-promo__connect" id="atelier-connect-wallet">${connectLabel}</button>`
@@ -1863,7 +1894,7 @@ const Gallery = (() => {
                         const href = escapeHtml(item.url);
                         const label = escapeHtml(item.label);
                         const hint = item.hint ? ` title="${escapeHtml(item.hint)}"` : '';
-                        const primary = item.id === 'studio' ? ' btn--primary' : ' btn--ghost';
+                        const primary = item.id === 'contract' ? ' btn--primary' : ' btn--ghost';
                         return `<a class="btn btn--small section-promo__cta${primary}" href="${href}" target="_blank" rel="noopener noreferrer"${hint}>${label}</a>`;
                     })
                     .join('');

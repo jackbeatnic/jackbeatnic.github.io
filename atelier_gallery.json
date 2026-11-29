@@ -73,7 +73,7 @@
         },
         "chain_notes": {
           "ethereum": "Select works on Ethereum, offered when scheduled.",
-          "avalanche:auctions": "Live auctions are listed on Base through Manifold.",
+          "avalanche:auctions": "Live auctions are listed on Base.",
           "avalanche:editions": "Editions on Avalanche will appear when offered.",
           "base:fixed_price": "One-of-one fixed prices are offered on Avalanche.",
           "ethereum:fixed_price": "Fixed-price works on Ethereum are planned."
@@ -92,7 +92,7 @@
           "auctions": {
             "base": "No live auction. The next lot will be listed here when it opens.",
             "ethereum": "Ethereum auctions will be announced when scheduled.",
-            "avalanche": "Auctions here are on Base (Manifold). For Avalanche, see Fixed Price."
+            "avalanche": "Live auctions are on Base. For Avalanche, see Fixed Price."
           },
           "editions": {
             "base": "No numbered edition is live. The next release will be listed when ready.",
@@ -106,8 +106,8 @@
           }
         },
         "promo_eyebrow": "The Atelier",
-        "promo_lead": "Direct sales from Jack Beatnic's studio: auctions and editions on Manifold (Base); one-of-one fixed prices on Avalanche. SI Art, generative work, photography, and works on paper—only live offers; the wider catalogue remains in the gallery and on Manifold.",
-        "promo_collector": "A focused room for studio releases—by format, network, and discipline."
+        "promo_lead": "Direct from Jack Beatnic's studio: auctions, fixed-price works and limited editions. SI and generative art, photography, drawings and collages. A quieter room beyond the main marketplaces, where each piece comes straight from the artist's hand.",
+        "promo_collector": "Collect directly from the artist."
       }
     }
   },

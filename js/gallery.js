@@ -32,6 +32,10 @@ const Gallery = (() => {
         return nft.medium === 'manifold_auction' || nft.marketplace === 'manifold';
     }
 
+    function isAtelierOne(nft) {
+        return nft?.medium === 'atelier_one';
+    }
+
     function isObjktAuction(nft) {
         return nft.medium === 'objkt_auction';
     }
@@ -286,6 +290,10 @@ const Gallery = (() => {
             return `View on ${marketplaceName(nft)}`;
         }
         if (isObjktAuction(nft)) return 'Bid on OBJKT';
+        if (isAtelierOne(nft)) {
+            if (nft.opensea_url) return 'View on OpenSea';
+            return '';
+        }
         if (isManifoldAuction(nft)) return 'Bid on Manifold';
         if (canXrplMintCopy(nft)) return 'Mint';
         if (isXrplMinted(nft)) return 'View on Bidds';
@@ -297,6 +305,9 @@ const Gallery = (() => {
     function marketplaceUrl(nft) {
         if (isObjktAuction(nft)) {
             return nft.auction_url || nft.marketplace_url || nft.objkt_url || '';
+        }
+        if (isAtelierOne(nft)) {
+            return nft.opensea_url || nft.marketplace_url || '';
         }
         if (isManifoldAuction(nft) || nft.manifold_url) {
             return nft.manifold_url || nft.marketplace_url || '';
@@ -394,6 +405,9 @@ const Gallery = (() => {
                     <a class="btn btn--ghost btn--block cta" href="${tp}" target="_blank" rel="noopener noreferrer">${ctaInner('TradePort', tradeportPriceText(nft))}</a>
                 </div>`;
         }
+        if (isAtelierOne(nft) && !marketplaceUrl(nft)) {
+            return '';
+        }
         const rawUrl = marketplaceUrl(nft);
         if (!rawUrl) {
             return '';
@@ -473,6 +487,10 @@ const Gallery = (() => {
         if (isManifoldAuction(nft)) {
             const chain = chainLabel(nft);
             return `Manifold · ${chain}`;
+        }
+        if (isAtelierOne(nft)) {
+            const series = nft.collection_name || nft.ai_series || 'Atelier';
+            return `1/1 · ${series} · ${chainLabel(nft)}`;
         }
         if (isLaunchpadMint(nft)) {
             if (nft.edition_label) return nft.edition_label;
@@ -1385,10 +1403,12 @@ const Gallery = (() => {
         const shopLater = loadSaleIndexNfts();
         const extraLater = loadSupplementaryGalleries();
         try {
-            const [mainRes, auctionRes, objktAuctionRes, featuredNfts] = await Promise.all([
+            const [mainRes, auctionRes, objktAuctionRes, atelierRes, featuredNfts] =
+                await Promise.all([
                 fetch('gallery.json'),
                 fetch('auctions_gallery.json'),
                 fetch('objkt_auctions_gallery.json'),
+                fetch('atelier_gallery.json'),
                 loadFeaturedPromoNfts(),
             ]);
             if (!mainRes.ok) throw new Error(`HTTP ${mainRes.status}`);
@@ -1399,12 +1419,16 @@ const Gallery = (() => {
             const objktAuctionData = objktAuctionRes.ok
                 ? await objktAuctionRes.json()
                 : { nfts: [] };
+            const atelierData = atelierRes.ok
+                ? await atelierRes.json()
+                : { nfts: [] };
 
             allNfts = mergeGalleryPayload(data, [
                 xrpData,
                 suiData,
                 auctionData,
                 objktAuctionData,
+                atelierData,
             ]);
             // Featured tab: Avalanche + Sui + … from one feed
             if (featuredNfts?.length) {
@@ -1417,6 +1441,7 @@ const Gallery = (() => {
                 sui: suiData.collection_info || {},
                 manifold: auctionData.collection_info || {},
                 objkt_auctions: objktAuctionData.collection_info || {},
+                atelier_one: atelierData.collection_info?.atelier_one || {},
                 manifold_links: data.collection_info?.manifold_links || {},
                 atelier_wallets:
                     data.collection_info?.atelier_wallets ||
@@ -1428,6 +1453,7 @@ const Gallery = (() => {
             const xrpSections = xrpData.site?.sections || {};
             const suiSections = suiData.site?.sections || {};
             const auctionSections = auctionData.site?.sections || {};
+            const atelierSections = atelierData.site?.sections || {};
             const manifoldChains = collectionInfo.manifold?.chains || {};
             const disabledMarketChains = Object.entries(manifoldChains)
                 .filter(([, cfg]) => cfg && cfg.enabled === false)
@@ -1441,6 +1467,10 @@ const Gallery = (() => {
                 auctionSections.atelier ||
                 auctionSections.studio_market ||
                 auctionSections.auctions ||
+                {};
+            const atelierMarket =
+                atelierSections.atelier ||
+                atelierSections.studio_market ||
                 {};
             // Do NOT merge promo_lead/promo_eyebrow from Sui/XRPL into the shared ai_art
             // (Sui overwrote XRPL → the XRPL tab showed TradePort).
@@ -1527,13 +1557,16 @@ const Gallery = (() => {
                     atelier: {
                         ...mainMarket,
                         ...auctionMarket,
-                        disabled_chains: disabledMarketChains,
+                        ...atelierMarket,
+                        disabled_chains:
+                            atelierMarket.disabled_chains ?? disabledMarketChains,
                     },
                 },
             };
 
             GallerySections.init(siteConfig);
             GallerySections.noteLoadedNfts(allNfts);
+            GallerySections.noteLoadedAtelierWorks(allNfts);
             AtelierWallet.init(collectionInfo);
             applyCollectionInfo(collectionInfo);
             GalleryFilters.bindOnce();
@@ -1600,6 +1633,7 @@ const Gallery = (() => {
                     allNfts = allNfts.concat(more);
                     attachChannelLinks(allNfts);
                     GallerySections.noteLoadedNfts(allNfts);
+                    GallerySections.noteLoadedAtelierWorks(allNfts);
                     const urlWork = findWorkNft();
                     const urlKey = urlWork ? GalleryLikes.nftKey(urlWork) : '';
                     const urlMissing =
@@ -1736,6 +1770,52 @@ const Gallery = (() => {
         return siteConfig?.sections?.photography || {};
     }
 
+   
+    function atelierPromoNavLinks(marketKind, chainKey) {
+        const manifoldNav = (collectionInfo.manifold_links?.nav || []).filter(
+            (item) => item?.url && item?.label,
+        );
+        const onManifoldRoom =
+            (marketKind === 'auctions' || marketKind === 'editions') &&
+            chainKey === 'base';
+
+        if (onManifoldRoom) {
+            return manifoldNav;
+        }
+
+        if (marketKind === 'fixed_price' && chainKey === 'avalanche') {
+            const contract =
+                collectionInfo.atelier_one?.contract ||
+                '0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874';
+            const root =
+                (collectionInfo.site_url || 'https://jackbeatnic.art').replace(
+                    /\/$/,
+                    '',
+                );
+            const galleryUrl = `${root}/?section=atelier&market=fixed_price&chain=avalanche#gallery-root`;
+            return [
+                {
+                    id: 'contract',
+                    label: 'Creator contract',
+                    url: `https://snowtrace.io/address/${contract}?chainid=43114`,
+                    hint: 'AtelierOne on Avalanche',
+                },
+                {
+                    id: 'gallery',
+                    label: 'Gallery view',
+                    url: galleryUrl,
+                    hint: 'Fixed-price works in The Atelier',
+                },
+            ];
+        }
+
+        if (marketKind === 'fixed_price') {
+            return [];
+        }
+
+        return [];
+    }
+
     function syncSectionPromo() {
         const el = document.getElementById('section-promo');
         if (!el) return;
@@ -1776,27 +1856,35 @@ const Gallery = (() => {
 
         if (GallerySections.isAtelierSection()) {
             const meta = GallerySections.getSectionMeta();
-            const linkPack = collectionInfo.manifold_links || {};
-            const navLinks = (linkPack.nav || []).filter((item) => item?.url && item?.label);
-            const show = navLinks.length > 0;
-            el.hidden = !show;
-            if (!show) return;
-
             const marketKind = GallerySections.getMarketKind();
-            const chainLabel =
-                GallerySections.getMarketChain() === 'ethereum' ? 'Ethereum' : 'Base';
-            const kindLabel = marketKind === 'editions' ? 'Limited Editions' : 'Auctions';
+            const chainKey = GallerySections.getMarketChain();
+            const chainLabel = CHAIN_LABELS[chainKey] || chainKey;
+            const kindLabels = {
+                editions: 'Limited Editions',
+                fixed_price: 'Fixed Price',
+                auctions: 'Auctions',
+            };
+            const kindLabel = kindLabels[marketKind] || 'Auctions';
+            const artKey =
+                typeof GallerySections.getMarketArtType === 'function'
+                    ? GallerySections.getMarketArtType()
+                    : '';
+            const artTabs = meta.art_type_subsections || [];
+            const artLabel =
+                artTabs.find((row) => row.id === artKey)?.label || '';
+
+            const navLinks = atelierPromoNavLinks(marketKind, chainKey);
+            el.hidden = false;
 
             if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'The Atelier';
             if (leadEl) {
                 leadEl.textContent =
                     meta.promo_lead ||
-                    'A private room for those who collect closely — rare auctions and numbered editions in small batches, offered straight from the studio.';
+                    "Direct from Jack Beatnic's studio: auctions, fixed-price works and limited editions. SI and generative art, photography, drawings and collages. A quieter room beyond the main marketplaces, where each piece comes straight from the artist's hand.";
             }
             if (listEl) {
                 const collectorHint =
-                    meta.promo_collector ||
-                    'Returning collectors may soon unlock early access and quiet releases — nothing personal, only your wallet.';
+                    meta.promo_collector || 'Collect directly from the artist.';
                 const connectLabel = escapeHtml(AtelierWallet.connectLabel());
                 const connectBlock = AtelierWallet.connectEnabled()
                     ? `<button type="button" class="btn btn--primary btn--small section-promo__connect" id="atelier-connect-wallet">${connectLabel}</button>`
@@ -1806,7 +1894,7 @@ const Gallery = (() => {
                         const href = escapeHtml(item.url);
                         const label = escapeHtml(item.label);
                         const hint = item.hint ? ` title="${escapeHtml(item.hint)}"` : '';
-                        const primary = item.id === 'studio' ? ' btn--primary' : ' btn--ghost';
+                        const primary = item.id === 'contract' ? ' btn--primary' : ' btn--ghost';
                         return `<a class="btn btn--small section-promo__cta${primary}" href="${href}" target="_blank" rel="noopener noreferrer"${hint}>${label}</a>`;
                     })
                     .join('');
@@ -1816,7 +1904,7 @@ const Gallery = (() => {
                         <h3 class="section-promo__title">The Atelier</h3>
                         <p class="section-promo__token">
                             <span class="section-promo__symbol">${escapeHtml(kindLabel)}</span>
-                            <span class="section-promo__chain"> · ${escapeHtml(chainLabel)}</span>
+                            <span class="section-promo__chain"> · ${escapeHtml(chainLabel)}${artLabel ? ` · ${escapeHtml(artLabel)}` : ''}</span>
                         </p>
                         <p class="section-promo__collector">${escapeHtml(collectorHint)}</p>
                         <div class="section-promo__actions">

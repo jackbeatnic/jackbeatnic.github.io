@@ -124,6 +124,13 @@ const GalleryShare = (() => {
             params.set('market', 'editions');
             const chain = nft.chain_key || nft.chain || 'base';
             if (chain !== 'base') params.set('chain', chain);
+        } else if (medium === 'atelier_one') {
+            params.set('section', 'atelier');
+            params.set('market', 'fixed_price');
+            const chain = nft.chain_key || nft.chain || 'avalanche';
+            if (chain !== 'base') params.set('chain', chain);
+            const art = nft.atelier_art_type || 'gen_art';
+            if (art && art !== 'si_art') params.set('art', art);
         } else if (medium === 'shop') {
             params.set('section', 'shop');
         } else if (medium === 'featured_promo') {
@@ -517,12 +524,6 @@ const GalleryShare = (() => {
         return cid;
     }
 
-    // TEST 2026-11-19: fetch these boards from raw GitHub (jbg-present main)
-    // instead of the jbg-present Pages site. Only NS #1 for now. The Pages
-    // URL stays as the fallback when the raw fetch fails.
-    const RAW_BOARD_BASE = 'https://raw.githubusercontent.com/jackbeatnic/jbg-present/main/';
-    const RAW_BOARD_TEST = new Set(['avalanche_nature_stories/0001']);
-
     function promoBoardRef(nft) {
         const cid = boardFolder(nft);
         if (!BOARD_COLLECTIONS.has(cid)) return null;
@@ -530,12 +531,8 @@ const GalleryShare = (() => {
         const n = Number.parseInt(String(raw ?? ''), 10);
         if (!Number.isFinite(n) || n < 0) return null;
         const id = String(n).padStart(4, '0');
-        const pagesUrl = `${siteUrl}jbg-present/promo/${cid}/${id}.jpg`;
-        const useRaw = RAW_BOARD_TEST.has(`${cid}/${id}`);
         return {
-            url: pagesUrl,
-            fetchUrl: useRaw ? `${RAW_BOARD_BASE}promo/${cid}/${id}.jpg` : pagesUrl,
-            fallbackUrl: useRaw ? pagesUrl : '',
+            url: `${siteUrl}jbg-present/promo/${cid}/${id}.jpg`,
             name: `jack-beatnic-${cid.replace(/_/g, '-')}-${id}.jpg`,
         };
     }
@@ -591,7 +588,7 @@ const GalleryShare = (() => {
         const ref = promoBoardRef(nft);
         if (!ref) return Promise.resolve(null);
         if (!boardCache.has(ref.url)) {
-            const getJpeg = (src) => fetch(src, { mode: 'cors', credentials: 'omit' })
+            const job = fetch(ref.url, { mode: 'cors', credentials: 'omit' })
                 .then(async (res) => {
                     const type = res.headers.get('content-type') || '';
                     if (!res.ok || !type.startsWith('image/')) return null;
@@ -599,9 +596,7 @@ const GalleryShare = (() => {
                     if (!blob.size) return null;
                     return new File([blob], ref.name, { type: 'image/jpeg' });
                 })
-                .catch(() => null);
-            const job = getJpeg(ref.fetchUrl || ref.url)
-                .then((file) => file || (ref.fallbackUrl ? getJpeg(ref.fallbackUrl) : null))
+                .catch(() => null)
                 .then((file) => {
                     if (!file) boardCache.delete(ref.url); // retry later
                     return file;

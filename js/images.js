@@ -141,7 +141,24 @@ const ImageProxy = (() => {
         ];
     }
 
+    function atelierAssetUrl(nft, kind) {
+        if (nft?.medium !== 'atelier_one' && !nft?.thumb_url && !nft?.view_url) {
+            return '';
+        }
+        if (kind === 'thumb' && nft?.thumb_url) return resolveOriginalUrl(nft.thumb_url);
+        if (kind === 'view') {
+            if (nft?.view_url) return resolveOriginalUrl(nft.view_url);
+            if (nft?.image_url) return resolveOriginalUrl(nft.image_url);
+        }
+        if (kind === 'thumb' && nft?.image_url && /thumb\.webp$/i.test(nft.image_url)) {
+            return resolveOriginalUrl(nft.image_url);
+        }
+        return '';
+    }
+
     function presentUrl(nft, kind) {
+        const atelier = atelierAssetUrl(nft, kind);
+        if (atelier) return atelier;
         const col = nft?.collection_id;
         const tid = nft?.token_id;
         if (!col || tid == null || tid === '') return '';

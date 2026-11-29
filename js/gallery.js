@@ -292,7 +292,7 @@ const Gallery = (() => {
         if (isObjktAuction(nft)) return 'Bid on OBJKT';
         if (isAtelierOne(nft)) {
             if (nft.opensea_url) return 'View on OpenSea';
-            return 'Studio listing';
+            return 'Direct offer';
         }
         if (isManifoldAuction(nft)) return 'Bid on Manifold';
         if (canXrplMintCopy(nft)) return 'Mint';
@@ -415,7 +415,7 @@ const Gallery = (() => {
                         : '';
                 return `
                 <div class="nft-card__actions">
-                    <p class="nft-card__atelier-note btn btn--ghost btn--block" aria-live="polite">Studio listing${escapeHtml(priceBit)} — no public marketplace link yet</p>
+                    <p class="nft-card__atelier-note btn btn--ghost btn--block" aria-live="polite">Direct studio offer${escapeHtml(priceBit)} — not on a public marketplace yet</p>
                 </div>`;
             }
         }
@@ -1848,12 +1848,12 @@ const Gallery = (() => {
             if (leadEl) {
                 leadEl.textContent =
                     meta.promo_lead ||
-                    'A private room for those who collect closely — rare auctions and numbered editions in small batches, offered straight from the studio.';
+                    'Direct sales from the studio: Manifold on Base, fixed prices on Avalanche—SI Art, generative work, photography, and works on paper.';
             }
             if (listEl) {
                 const collectorHint =
                     meta.promo_collector ||
-                    'Returning collectors may soon unlock early access and quiet releases — nothing personal, only your wallet.';
+                    'A focused room for studio releases—by format, network, and discipline.';
                 const connectLabel = escapeHtml(AtelierWallet.connectLabel());
                 const connectBlock = AtelierWallet.connectEnabled()
                     ? `<button type="button" class="btn btn--primary btn--small section-promo__connect" id="atelier-connect-wallet">${connectLabel}</button>`

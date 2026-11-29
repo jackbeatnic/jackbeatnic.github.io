@@ -470,13 +470,13 @@ const GallerySections = (() => {
         return (
             notes[`${chain}:${kind}`] ||
             notes[chain] ||
-            'Coming soon'
+            'Not offered in this view.'
         );
     }
 
     function marketArtTypeNote(artType) {
         const notes = atelierCfg()?.art_type_notes || {};
-        return notes[artType] || 'Coming soon';
+        return notes[artType] || 'Not in this selection.';
     }
 
     function ensureFeaturedSectionConfig() {
@@ -1070,7 +1070,7 @@ const GallerySections = (() => {
             el.disabled = disabled;
             el.setAttribute('aria-pressed', String(active));
             if (disabled) {
-                el.title = atelierCfg()?.kind_notes?.[kind] || 'Coming soon';
+                el.title = atelierCfg()?.kind_notes?.[kind] || 'Not offered yet.';
             } else {
                 el.removeAttribute('title');
             }
@@ -1339,10 +1339,10 @@ const GallerySections = (() => {
             return (
                 kindBlock[currentMarketChain] ||
                 kindBlock.base ||
-                'Nothing here yet.'
+                'Nothing listed in this room.'
             );
         }
-        return 'Nothing here yet.';
+        return 'Nothing listed in this room.';
     }
 
     function emptyMessage() {

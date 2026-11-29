@@ -69,19 +69,19 @@
           "ethereum:fixed_price": true
         },
         "kind_notes": {
-          "editions": "Numbered editions in small batches — coming soon."
+          "editions": "Numbered editions, released in measured batches."
         },
         "chain_notes": {
-          "ethereum": "Reserved for select one-of-one works.",
-          "avalanche:auctions": "Manifold auctions stay on Base for now.",
-          "avalanche:editions": "Atelier editions on Avalanche — coming soon.",
-          "base:fixed_price": "Fixed-price studio listings on Avalanche AtelierOne.",
-          "ethereum:fixed_price": "Ethereum Atelier listings — reserved for a future chapter."
+          "ethereum": "Select works on Ethereum, offered when scheduled.",
+          "avalanche:auctions": "Live auctions are listed on Base through Manifold.",
+          "avalanche:editions": "Editions on Avalanche will appear when offered.",
+          "base:fixed_price": "One-of-one fixed prices are offered on Avalanche.",
+          "ethereum:fixed_price": "Fixed-price works on Ethereum are planned."
         },
         "art_type_notes": {
-          "gen_art": "No generative Atelier works in this view yet.",
-          "si_art": "No SI Art listings in this view yet.",
-          "photo_others": "Photos and handmade scans — when they ship through the Atelier."
+          "gen_art": "No generative work in this selection.",
+          "si_art": "No SI Art in this selection.",
+          "photo_others": "Photography and works on paper will appear when offered."
         },
         "explore_titles": {
           "auctions": "Auctions · The Atelier",
@@ -90,22 +90,24 @@
         },
         "empty_messages": {
           "auctions": {
-            "base": "No auction is live at the moment. The next piece will appear here when the gavel is set.",
-            "ethereum": "Select one-of-one auctions — reserved for a future chapter.",
-            "avalanche": "Atelier auctions on Avalanche — use Fixed Price for live AtelierOne listings."
+            "base": "No live auction. The next lot will be listed here when it opens.",
+            "ethereum": "Ethereum auctions will be announced when scheduled.",
+            "avalanche": "Auctions here are on Base (Manifold). For Avalanche, see Fixed Price."
           },
           "editions": {
-            "base": "Numbered editions are in preparation — intimate batches, released at a gentle pace.",
-            "ethereum": "A dedicated room for photography — planned with its own contract.",
-            "avalanche": "Numbered Atelier editions on Avalanche — coming soon."
+            "base": "No numbered edition is live. The next release will be listed when ready.",
+            "ethereum": "Ethereum editions will be listed when announced.",
+            "avalanche": "No edition on Avalanche in this room yet."
           },
           "fixed_price": {
-            "avalanche": "No fixed-price listing in this room yet — the next token appears here when it is offered.",
-            "base": "One-of-one fixed-price listings live on Avalanche AtelierOne — switch network to Avalanche.",
-            "ethereum": "Ethereum fixed-price Atelier — reserved for a future chapter."
+            "avalanche": "No fixed-price work is listed. The next one-of-one will appear when offered.",
+            "base": "Fixed-price one-of-ones are on Avalanche. Select Avalanche above.",
+            "ethereum": "Fixed-price works on Ethereum will be listed when announced."
           }
         },
-        "promo_lead": "A private room for studio sales — Manifold auctions on Base, fixed-price AtelierOne works on Avalanche, and more as the desk grows. Only live offers appear here; the wider catalogue is still on Manifold and the main gallery."
+        "promo_eyebrow": "The Atelier",
+        "promo_lead": "Direct sales from Jack Beatnic's studio: auctions and editions on Manifold (Base); one-of-one fixed prices on Avalanche. SI Art, generative work, photography, and works on paper—only live offers; the wider catalogue remains in the gallery and on Manifold.",
+        "promo_collector": "A focused room for studio releases—by format, network, and discipline."
       }
     }
   },

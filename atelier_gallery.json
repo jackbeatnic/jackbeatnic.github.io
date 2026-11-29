@@ -8,7 +8,7 @@
       "native_currency": "AVAX",
       "assets_base": "https://jackbeatnic.art/atelier-assets"
     },
-    "last_atelier_catalog_edit": "2026-11-29T17:50:00Z"
+    "last_atelier_catalog_edit": "2026-11-29T18:33:00Z"
   },
   "site": {
     "sections": {
@@ -141,11 +141,491 @@
         "Type": "Generative"
       },
       "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.",
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
         "dominant_colors": [],
-        "vibe_tags": ["generative", "nature stories", "avalanche", "atelier"],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
         "category": "generative",
-        "keywords": ["atelier", "gen art", "nature stories", "avalanche"]
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 2,
+      "onchain_token_id": 2,
+      "name": "NS #2 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/2/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/2/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/2/view.webp",
+      "display_rank": 2,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 3,
+      "onchain_token_id": 3,
+      "name": "NS #3 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/3/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/3/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/3/view.webp",
+      "display_rank": 3,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 4,
+      "onchain_token_id": 4,
+      "name": "NS #4 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/4/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/4/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/4/view.webp",
+      "display_rank": 4,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 5,
+      "onchain_token_id": 5,
+      "name": "NS #5 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/5/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/5/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/5/view.webp",
+      "display_rank": 5,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 6,
+      "onchain_token_id": 6,
+      "name": "NS #6 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/6/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/6/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/6/view.webp",
+      "display_rank": 6,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 7,
+      "onchain_token_id": 7,
+      "name": "NS #7 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/7/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/7/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/7/view.webp",
+      "display_rank": 7,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 8,
+      "onchain_token_id": 8,
+      "name": "NS #8 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/8/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/8/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/8/view.webp",
+      "display_rank": 8,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 9,
+      "onchain_token_id": 9,
+      "name": "NS #9 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/9/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/9/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/9/view.webp",
+      "display_rank": 9,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 10,
+      "onchain_token_id": 10,
+      "name": "NS #10 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/10/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/10/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/10/view.webp",
+      "display_rank": 10,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
+      },
+      "likes_count": 0
+    },
+    {
+      "token_id": 11,
+      "onchain_token_id": 11,
+      "name": "NS #11 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/11/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/11/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/11/view.webp",
+      "display_rank": 11,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "A generative work from a script built on Jack Beatnic's SI art: surreal scenes of landscape and quiet wonder.",
+        "dominant_colors": [],
+        "vibe_tags": [
+          "generative",
+          "nature stories",
+          "avalanche",
+          "atelier"
+        ],
+        "category": "generative",
+        "keywords": [
+          "atelier",
+          "gen art",
+          "nature stories",
+          "avalanche"
+        ]
       },
       "likes_count": 0
     }

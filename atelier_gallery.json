@@ -1,0 +1,153 @@
+{
+  "collection_info": {
+    "atelier_one": {
+      "contract": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_id": 43114,
+      "label": "AtelierOne",
+      "native_currency": "AVAX",
+      "assets_base": "https://jackbeatnic.art/atelier-assets"
+    },
+    "last_atelier_catalog_edit": "2026-11-29T17:50:00Z"
+  },
+  "site": {
+    "sections": {
+      "atelier": {
+        "default_kind": "auctions",
+        "default_chain": "base",
+        "default_art_type": "si_art",
+        "kind_subsections": [
+          {
+            "id": "auctions",
+            "label": "Auctions"
+          },
+          {
+            "id": "editions",
+            "label": "Limited Editions"
+          },
+          {
+            "id": "fixed_price",
+            "label": "Fixed Price"
+          }
+        ],
+        "chain_subsections": [
+          {
+            "id": "base",
+            "label": "Base"
+          },
+          {
+            "id": "ethereum",
+            "label": "Ethereum"
+          },
+          {
+            "id": "avalanche",
+            "label": "Avalanche"
+          }
+        ],
+        "art_type_subsections": [
+          {
+            "id": "si_art",
+            "label": "SI Art"
+          },
+          {
+            "id": "gen_art",
+            "label": "Gen Art"
+          },
+          {
+            "id": "photo_others",
+            "label": "Photo & Others"
+          }
+        ],
+        "disabled_kinds": [
+          "editions"
+        ],
+        "disabled_chains": {
+          "ethereum": true,
+          "avalanche:auctions": true,
+          "avalanche:editions": true,
+          "base:fixed_price": true,
+          "ethereum:fixed_price": true
+        },
+        "kind_notes": {
+          "editions": "Numbered editions, released in measured batches."
+        },
+        "chain_notes": {
+          "ethereum": "Select works on Ethereum, offered when scheduled.",
+          "avalanche:auctions": "Live auctions are listed on Base.",
+          "avalanche:editions": "Editions on Avalanche will appear when offered.",
+          "base:fixed_price": "One-of-one fixed prices are offered on Avalanche.",
+          "ethereum:fixed_price": "Fixed-price works on Ethereum are planned."
+        },
+        "art_type_notes": {
+          "gen_art": "No generative work in this selection.",
+          "si_art": "No SI Art in this selection.",
+          "photo_others": "Photography and works on paper will appear when offered."
+        },
+        "explore_titles": {
+          "auctions": "Auctions · The Atelier",
+          "editions": "Limited Editions · The Atelier",
+          "fixed_price": "Fixed Price · The Atelier"
+        },
+        "empty_messages": {
+          "auctions": {
+            "base": "No live auction. The next lot will be listed here when it opens.",
+            "ethereum": "Ethereum auctions will be announced when scheduled.",
+            "avalanche": "Live auctions are on Base. For Avalanche, see Fixed Price."
+          },
+          "editions": {
+            "base": "No numbered edition is live. The next release will be listed when ready.",
+            "ethereum": "Ethereum editions will be listed when announced.",
+            "avalanche": "No edition on Avalanche in this room yet."
+          },
+          "fixed_price": {
+            "avalanche": "No fixed-price work is listed. The next one-of-one will appear when offered.",
+            "base": "Fixed-price one-of-ones are on Avalanche. Select Avalanche above.",
+            "ethereum": "Fixed-price works on Ethereum will be listed when announced."
+          }
+        },
+        "promo_eyebrow": "The Atelier",
+        "promo_lead": "Direct from Jack Beatnic's studio: auctions, fixed-price works and limited editions. SI and generative art, photography, drawings and collages. A quieter room beyond the main marketplaces, where each piece comes straight from the artist's hand.",
+        "promo_collector": "Collect directly from the artist."
+      }
+    }
+  },
+  "nfts": [
+    {
+      "token_id": 1,
+      "onchain_token_id": 1,
+      "name": "NS #1 GA",
+      "collection_id": "avalanche_atelier_nature_stories",
+      "collection_name": "Nature Stories · Atelier",
+      "contract_address": "0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874",
+      "chain": "avalanche",
+      "chain_key": "avalanche",
+      "medium": "atelier_one",
+      "atelier_sale_kind": "fixed_price",
+      "atelier_art_type": "gen_art",
+      "ai_series": "nature_stories",
+      "supply": 1,
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "current_price_avax": 0.75,
+      "status": "listed",
+      "marketplace": "atelier",
+      "image_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/view.webp",
+      "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/thumb.webp",
+      "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/view.webp",
+      "display_rank": 1,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
+      "traits": {
+        "Series": "Nature Stories",
+        "Type": "Generative"
+      },
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.",
+        "dominant_colors": [],
+        "vibe_tags": ["generative", "nature stories", "avalanche", "atelier"],
+        "category": "generative",
+        "keywords": ["atelier", "gen art", "nature stories", "avalanche"]
+      },
+      "likes_count": 0
+    }
+  ]
+}

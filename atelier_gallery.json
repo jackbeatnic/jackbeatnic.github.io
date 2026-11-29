@@ -133,12 +133,13 @@
       "thumb_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/thumb.webp",
       "view_url": "https://jackbeatnic.art/atelier-assets/0x2a13288007a2858a0dce29d5dd934ccfb3ae2874/1/view.webp",
       "display_rank": 1,
+      "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\nThis is a generative work, created by a script built from Jack Beatnic's Super Intelligence (SI) art. The path is imagination and memories, then SI art, and now generative art.\n\n(c) Jack Beatnic 2026 | Avalanche Edition | Nature Stories\nhttps://jackbeatnic.art",
       "traits": {
         "Series": "Nature Stories",
         "Type": "Generative"
       },
       "ai": {
-        "description": "Nature Stories generative #1 — scripted from SI art and memory, minted as a 1/1 on Avalanche AtelierOne.",
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.",
         "dominant_colors": [],
         "vibe_tags": ["generative", "nature stories", "avalanche", "atelier"],
         "category": "generative",

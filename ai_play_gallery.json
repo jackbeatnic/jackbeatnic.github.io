@@ -53113,14 +53113,14 @@
       "chain": "polygon",
       "contract_address": "0xb7f10aab9c6ea9cc7bcb0784817913410ebbd77a",
       "collection_id": "polygon_jb_ai_play",
-      "listing_status": "For Sale",
+      "listing_status": "Not Listed",
       "listing_currency": "WETH",
       "display_rank": 1438,
       "medium": "ai_art",
       "ai_series": "jb_ai_play",
       "source": "opensea",
       "marketplace": "opensea",
-      "current_price_weth": 3.44
+      "current_price_weth": null
     },
     {
       "token_id": 700001439,
@@ -53340,14 +53340,14 @@
       "chain": "polygon",
       "contract_address": "0xb7f10aab9c6ea9cc7bcb0784817913410ebbd77a",
       "collection_id": "polygon_jb_ai_play",
-      "listing_status": "For Sale",
+      "listing_status": "Not Listed",
       "listing_currency": "WETH",
       "display_rank": 1444,
       "medium": "ai_art",
       "ai_series": "jb_ai_play",
       "source": "opensea",
       "marketplace": "opensea",
-      "current_price_weth": 3.44
+      "current_price_weth": null
     },
     {
       "token_id": 700001445,
@@ -53454,14 +53454,14 @@
       "chain": "polygon",
       "contract_address": "0xb7f10aab9c6ea9cc7bcb0784817913410ebbd77a",
       "collection_id": "polygon_jb_ai_play",
-      "listing_status": "For Sale",
+      "listing_status": "Not Listed",
       "listing_currency": "WETH",
       "display_rank": 1447,
       "medium": "ai_art",
       "ai_series": "jb_ai_play",
       "source": "opensea",
       "marketplace": "opensea",
-      "current_price_weth": 3.44
+      "current_price_weth": null
     },
     {
       "token_id": 700001448,

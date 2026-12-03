@@ -27858,58 +27858,6 @@
       "edition_label": "Avalanche"
     },
     {
-      "token_id": 548,
-      "name": "NS #1237",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/548",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/548.view.webp",
-      "supply": 7000,
-      "mint_price_avax": 2.2,
-      "current_price_avax": 5.99,
-      "last_sale_price_avax": null,
-      "traits": {},
-      "ai": {
-        "image_seen": true,
-        "source": "jbg-present",
-        "dominant_colors": [
-          "#113054",
-          "#3DA37A",
-          "#7AC1E4",
-          "#0A1528",
-          "#F4F7F9"
-        ],
-        "vibe_tags": [
-          "abstract",
-          "botanical",
-          "fluid",
-          "modern"
-        ],
-        "category": "abstract",
-        "mood_score": 8,
-        "keywords": [
-          "dark fern frond",
-          "green leaves",
-          "blue watercolor waves",
-          "floating dots",
-          "avalanche",
-          "avalanche_nature_stories",
-          "ns"
-        ]
-      },
-      "likes_count": 0,
-      "status": "listed",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 1237,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/548.html",
-      "og_image": "https://jackbeatnic.art/jbg-present/promo/avalanche_nature_stories/0548.jpg?v=275cbad3",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche"
-    },
-    {
       "token_id": 550,
       "name": "NS #1240",
       "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/550",
@@ -80569,37 +80517,6 @@
       "current_price_avax": 5.69
     },
     {
-      "token_id": 1677,
-      "onchain_token_id": 1677,
-      "name": "NS #3903",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1677",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1677",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1677.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 3903,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1677.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
       "token_id": 1680,
       "onchain_token_id": 1680,
       "name": "NS #3904",
@@ -81127,37 +81044,6 @@
       "current_price_avax": 5.69
     },
     {
-      "token_id": 1697,
-      "onchain_token_id": 1697,
-      "name": "NS #3921",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1697",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1697",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1697.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 3921,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1697.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
       "token_id": 1698,
       "onchain_token_id": 1698,
       "name": "NS #3922",
@@ -81245,37 +81131,6 @@
       "listing_currency": "AVAX",
       "display_rank": 3924,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1700.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 1701,
-      "onchain_token_id": 1701,
-      "name": "NS #3921",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1701",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1701",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1701.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 3921,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1701.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -84847,37 +84702,6 @@
       "current_price_avax": 5.69
     },
     {
-      "token_id": 1818,
-      "onchain_token_id": 1818,
-      "name": "NS #4095",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1818",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1818",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1818.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4095,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1818.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
       "token_id": 1819,
       "onchain_token_id": 1819,
       "name": "NS #4096",
@@ -86329,37 +86153,6 @@
       "listing_currency": "AVAX",
       "display_rank": 4156,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1871.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 1872,
-      "onchain_token_id": 1872,
-      "name": "NS #4157",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1872",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1872",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1872.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4157,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1872.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -89528,37 +89321,6 @@
       "current_price_avax": 5.69
     },
     {
-      "token_id": 1977,
-      "onchain_token_id": 1977,
-      "name": "NS #4292",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1977",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1977",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1977.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4292,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1977.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
       "token_id": 1979,
       "onchain_token_id": 1979,
       "name": "NS #4293",
@@ -90861,37 +90623,6 @@
       "current_price_avax": 5.69
     },
     {
-      "token_id": 2021,
-      "onchain_token_id": 2021,
-      "name": "NS #4369",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2021",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2021",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2021.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4369,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2021.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
       "token_id": 2022,
       "onchain_token_id": 2022,
       "name": "NS #4370",
@@ -91543,68 +91274,6 @@
       "current_price_avax": 5.69
     },
     {
-      "token_id": 2043,
-      "onchain_token_id": 2043,
-      "name": "NS #4391",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2043",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2043",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2043.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4391,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2043.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 2044,
-      "onchain_token_id": 2044,
-      "name": "NS #4391",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2044",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2044",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2044.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4391,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2044.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
       "token_id": 2045,
       "onchain_token_id": 2045,
       "name": "NS #4392",
@@ -91723,37 +91392,6 @@
       "listing_currency": "AVAX",
       "display_rank": 4395,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2048.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 2049,
-      "onchain_token_id": 2049,
-      "name": "NS #4369",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2049",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2049",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2049.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4369,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2049.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -96503,37 +96141,6 @@
       "current_price_avax": 5.69
     },
     {
-      "token_id": 2207,
-      "onchain_token_id": 2207,
-      "name": "NS #4706",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2207",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2207",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2207.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4706,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2207.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
       "token_id": 2209,
       "onchain_token_id": 2209,
       "name": "NS #4707",
@@ -97458,37 +97065,6 @@
       "listing_currency": "AVAX",
       "display_rank": 4816,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2239.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 2240,
-      "onchain_token_id": 2240,
-      "name": "NS #4817",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2240",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2240",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2240.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4817,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2240.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -403046,161 +402622,6 @@
       "listing_currency": "AVAX",
       "display_rank": 3674,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1551.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 1679,
-      "onchain_token_id": 1679,
-      "name": "NS #3903",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1679",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1679",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1679.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 3903,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1679.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 1873,
-      "onchain_token_id": 1873,
-      "name": "NS #4157",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1873",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1873",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1873.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4157,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1873.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 1978,
-      "onchain_token_id": 1978,
-      "name": "NS #4292",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1978",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1978",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1978.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4292,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1978.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 2208,
-      "onchain_token_id": 2208,
-      "name": "NS #4706",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2208",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2208",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2208.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4706,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2208.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Avalanche",
-      "current_price_avax": 5.69
-    },
-    {
-      "token_id": 2241,
-      "onchain_token_id": 2241,
-      "name": "NS #4817",
-      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2241",
-      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2241",
-      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2241.thumb.webp",
-      "traits": {},
-      "ai": {
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "avalanche",
-          "avalanche_nature_stories"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "avalanche",
-      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
-      "collection_id": "avalanche_nature_stories",
-      "listing_status": "For Sale",
-      "listing_currency": "AVAX",
-      "display_rank": 4817,
-      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2241.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",

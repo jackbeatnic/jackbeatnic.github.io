@@ -524,6 +524,34 @@ const GalleryShare = (() => {
         return cid;
     }
 
+    // BEGIN BOARD_HOSTS (generated from data/board_hosts.json by gen_share_board_hosts.py - do not edit by hand)
+    // Promo board host per collection_id: status new -> the collection's own board
+    // repo, legacy/dual/missing -> jbg-present. Gallery view/thumb media stays in jbg-present.
+    const BOARD_HOST_REPO_LEGACY = 'jbg-present';
+    const BOARD_HOST_REPOS = {
+        'avalanche_flower_stories': 'jbg-present',
+        'avalanche_jb_photography': 'jbg-present',
+        'avalanche_nature_jam': 'jbg-present',
+        'avalanche_nature_jam_vol2': 'jbg-present',
+        'avalanche_nature_stories': 'jbg-avalanche-nature-stories',
+        'base_flower_stories_vol3': 'jbg-base-flower-stories-vol3',
+        'base_jb_based_ai': 'jbg-present',
+        'base_jb_based_ai_vol2': 'jbg-present',
+        'base_nature_stories_vol3': 'jbg-base-nature-stories-vol3',
+        'polygon_flower_stories_vol2': 'jbg-present',
+        'polygon_jb_ai_play': 'jbg-present',
+        'polygon_nature_stories_vol2': 'jbg-polygon-nature-stories-vol2',
+        'sui_nature_stories_1of1_tradeport': 'jbg-present',
+        'sui_nature_stories_tradeport': 'jbg-present',
+        'tezos': 'jbg-present',
+        'xrpl_jb_ai_nature': 'jbg-present',
+    };
+    // END BOARD_HOSTS
+
+    function boardHostRepo(cid) {
+        return BOARD_HOST_REPOS[cid] || BOARD_HOST_REPO_LEGACY;
+    }
+
     function promoBoardRef(nft) {
         const cid = boardFolder(nft);
         if (!BOARD_COLLECTIONS.has(cid)) return null;
@@ -532,7 +560,7 @@ const GalleryShare = (() => {
         if (!Number.isFinite(n) || n < 0) return null;
         const id = String(n).padStart(4, '0');
         return {
-            url: `${siteUrl}jbg-present/promo/${cid}/${id}.jpg`,
+            url: `${siteUrl}${boardHostRepo(cid)}/promo/${cid}/${id}.jpg`,
             name: `jack-beatnic-${cid.replace(/_/g, '-')}-${id}.jpg`,
         };
     }

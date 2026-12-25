@@ -27858,6 +27858,58 @@
       "edition_label": "Avalanche"
     },
     {
+      "token_id": 548,
+      "name": "NS #1237",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/548",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/548.view.webp",
+      "supply": 7000,
+      "mint_price_avax": 2.2,
+      "current_price_avax": 5.99,
+      "last_sale_price_avax": null,
+      "traits": {},
+      "ai": {
+        "image_seen": true,
+        "source": "jbg-present",
+        "dominant_colors": [
+          "#113054",
+          "#3DA37A",
+          "#7AC1E4",
+          "#0A1528",
+          "#F4F7F9"
+        ],
+        "vibe_tags": [
+          "abstract",
+          "botanical",
+          "fluid",
+          "modern"
+        ],
+        "category": "abstract",
+        "mood_score": 8,
+        "keywords": [
+          "dark fern frond",
+          "green leaves",
+          "blue watercolor waves",
+          "floating dots",
+          "avalanche",
+          "avalanche_nature_stories",
+          "ns"
+        ]
+      },
+      "likes_count": 0,
+      "status": "listed",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 1237,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/548.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/promo/avalanche_nature_stories/0548.jpg?v=275cbad3",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche"
+    },
+    {
       "token_id": 550,
       "name": "NS #1240",
       "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/550",
@@ -80517,6 +80569,37 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 1677,
+      "onchain_token_id": 1677,
+      "name": "NS #3903",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1677",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1677",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1677.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 3903,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1677.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 1680,
       "onchain_token_id": 1680,
       "name": "NS #3904",
@@ -81013,6 +81096,68 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 1696,
+      "onchain_token_id": 1696,
+      "name": "NS #3920",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1696",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1696",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1696.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 3920,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1696.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 1697,
+      "onchain_token_id": 1697,
+      "name": "NS #3921",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1697",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1697",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1697.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 3921,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1697.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 1698,
       "onchain_token_id": 1698,
       "name": "NS #3922",
@@ -81100,6 +81245,37 @@
       "listing_currency": "AVAX",
       "display_rank": 3924,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1700.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 1701,
+      "onchain_token_id": 1701,
+      "name": "NS #3921",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1701",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1701",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1701.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 3921,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1701.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -84640,6 +84816,68 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 1817,
+      "onchain_token_id": 1817,
+      "name": "NS #4094",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1817",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1817",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1817.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4094,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1817.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 1818,
+      "onchain_token_id": 1818,
+      "name": "NS #4095",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1818",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1818",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1818.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4095,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1818.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 1819,
       "onchain_token_id": 1819,
       "name": "NS #4096",
@@ -86091,6 +86329,37 @@
       "listing_currency": "AVAX",
       "display_rank": 4156,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1871.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 1872,
+      "onchain_token_id": 1872,
+      "name": "NS #4157",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1872",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1872",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1872.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4157,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1872.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -89259,6 +89528,37 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 1977,
+      "onchain_token_id": 1977,
+      "name": "NS #4292",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1977",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1977",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1977.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4292,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1977.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 1979,
       "onchain_token_id": 1979,
       "name": "NS #4293",
@@ -90561,6 +90861,37 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 2021,
+      "onchain_token_id": 2021,
+      "name": "NS #4369",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2021",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2021",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2021.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4369,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2021.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 2022,
       "onchain_token_id": 2022,
       "name": "NS #4370",
@@ -90902,6 +91233,37 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 2033,
+      "onchain_token_id": 2033,
+      "name": "NS #4381",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2033",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2033",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2033.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4381,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2033.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 2034,
       "onchain_token_id": 2034,
       "name": "NS #4382",
@@ -91181,6 +91543,68 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 2043,
+      "onchain_token_id": 2043,
+      "name": "NS #4391",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2043",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2043",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2043.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4391,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2043.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 2044,
+      "onchain_token_id": 2044,
+      "name": "NS #4391",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2044",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2044",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2044.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4391,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2044.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 2045,
       "onchain_token_id": 2045,
       "name": "NS #4392",
@@ -91299,6 +91723,37 @@
       "listing_currency": "AVAX",
       "display_rank": 4395,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2048.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 2049,
+      "onchain_token_id": 2049,
+      "name": "NS #4369",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2049",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2049",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2049.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4369,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2049.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -96048,6 +96503,37 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 2207,
+      "onchain_token_id": 2207,
+      "name": "NS #4706",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2207",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2207",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2207.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4706,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2207.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 2209,
       "onchain_token_id": 2209,
       "name": "NS #4707",
@@ -96972,6 +97458,37 @@
       "listing_currency": "AVAX",
       "display_rank": 4816,
       "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2239.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 2240,
+      "onchain_token_id": 2240,
+      "name": "NS #4817",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2240",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2240",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2240.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4817,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2240.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Avalanche",
@@ -156272,6 +156789,37 @@
       "current_price_eth": 0.0204
     },
     {
+      "token_id": 106,
+      "onchain_token_id": 106,
+      "name": "NS #447",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/106",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/106",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/106.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 447,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/106.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
       "token_id": 1060,
       "onchain_token_id": 1060,
       "name": "NS #4928",
@@ -156551,6 +157099,36 @@
       "current_price_eth": 0.0204
     },
     {
+      "token_id": 107,
+      "onchain_token_id": 107,
+      "name": "NS #447",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/107",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/107",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/107.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "Not Listed",
+      "listing_currency": "ETH",
+      "display_rank": 447,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/107.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base"
+    },
+    {
       "token_id": 1070,
       "onchain_token_id": 1070,
       "name": "NS #4937",
@@ -156824,6 +157402,37 @@
       "listing_currency": "ETH",
       "display_rank": 4945,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1079.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
+      "token_id": 108,
+      "onchain_token_id": 108,
+      "name": "NS #448",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/108",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/108",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/108.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 448,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/108.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Base",
@@ -157944,6 +158553,67 @@
       "ai_series": "nature_stories",
       "edition_label": "Base",
       "current_price_eth": 0.0204
+    },
+    {
+      "token_id": 121,
+      "onchain_token_id": 121,
+      "name": "NS #492",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/121",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/121",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/121.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 492,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/121.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
+      "token_id": 122,
+      "onchain_token_id": 122,
+      "name": "NS #493",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/122",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/122",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/122.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "Not Listed",
+      "listing_currency": "ETH",
+      "display_rank": 493,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/122.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base"
     },
     {
       "token_id": 124,
@@ -170284,6 +170954,37 @@
       "current_price_eth": 0.0204
     },
     {
+      "token_id": 506,
+      "onchain_token_id": 506,
+      "name": "NS #3289",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/506",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/506",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/506.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 3289,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/506.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
       "token_id": 507,
       "onchain_token_id": 507,
       "name": "NS #3290",
@@ -170340,6 +171041,37 @@
       "listing_currency": "ETH",
       "display_rank": 3291,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/508.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
+      "token_id": 509,
+      "onchain_token_id": 509,
+      "name": "NS #3288",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/509",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/509",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/509.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 3288,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/509.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Base",
@@ -178190,6 +178922,37 @@
       "current_price_eth": 0.0204
     },
     {
+      "token_id": 74,
+      "onchain_token_id": 74,
+      "name": "NS #355",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/74",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/74",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/74.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 355,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/74.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
       "token_id": 740,
       "onchain_token_id": 740,
       "name": "NS #3898",
@@ -182345,6 +183108,37 @@
       "current_price_eth": 0.0204
     },
     {
+      "token_id": 865,
+      "onchain_token_id": 865,
+      "name": "NS #4483",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/865",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/865",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/865.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 4483,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/865.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
       "token_id": 867,
       "onchain_token_id": 867,
       "name": "NS #4484",
@@ -186431,204 +187225,6 @@
       "listing_currency": "ETH",
       "display_rank": 4740,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/999.html",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Base",
-      "current_price_eth": 0.0204
-    },
-    {
-      "token_id": 1103,
-      "name": "NS #5034 B",
-      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1103",
-      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1103",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5034.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "base",
-          "base_nature_stories_vol3"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "base",
-      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
-      "collection_id": "base_nature_stories_vol3",
-      "listing_status": "For Sale",
-      "listing_currency": "ETH",
-      "display_rank": 5034,
-      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1103.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5034.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Base",
-      "current_price_eth": 0.0204
-    },
-    {
-      "token_id": 1104,
-      "name": "NS #5035 B",
-      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1104",
-      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1104",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5035.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "base",
-          "base_nature_stories_vol3"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "base",
-      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
-      "collection_id": "base_nature_stories_vol3",
-      "listing_status": "For Sale",
-      "listing_currency": "ETH",
-      "display_rank": 5035,
-      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1104.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5035.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Base",
-      "current_price_eth": 0.0204
-    },
-    {
-      "token_id": 1105,
-      "name": "NS #5036 B",
-      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1105",
-      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1105",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5036.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "base",
-          "base_nature_stories_vol3"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "base",
-      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
-      "collection_id": "base_nature_stories_vol3",
-      "listing_status": "For Sale",
-      "listing_currency": "ETH",
-      "display_rank": 5036,
-      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1105.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5036.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Base",
-      "current_price_eth": 0.0204
-    },
-    {
-      "token_id": 1106,
-      "name": "NS #5037 B",
-      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1106",
-      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1106",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5037.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "base",
-          "base_nature_stories_vol3"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "base",
-      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
-      "collection_id": "base_nature_stories_vol3",
-      "listing_status": "For Sale",
-      "listing_currency": "ETH",
-      "display_rank": 5037,
-      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1106.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5037.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Base",
-      "current_price_eth": 0.0204
-    },
-    {
-      "token_id": 1107,
-      "name": "NS #5038 B",
-      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1107",
-      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1107",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5038.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "base",
-          "base_nature_stories_vol3"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "base",
-      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
-      "collection_id": "base_nature_stories_vol3",
-      "listing_status": "For Sale",
-      "listing_currency": "ETH",
-      "display_rank": 5038,
-      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1107.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5038.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Base",
-      "current_price_eth": 0.0204
-    },
-    {
-      "token_id": 1108,
-      "name": "NS #5039 B",
-      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1108",
-      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1108",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5039.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "base",
-          "base_nature_stories_vol3"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "base",
-      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
-      "collection_id": "base_nature_stories_vol3",
-      "listing_status": "For Sale",
-      "listing_currency": "ETH",
-      "display_rank": 5039,
-      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1108.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5039.jpg",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Base",
@@ -402456,6 +403052,161 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 1679,
+      "onchain_token_id": 1679,
+      "name": "NS #3903",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1679",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1679",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1679.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 3903,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1679.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 1873,
+      "onchain_token_id": 1873,
+      "name": "NS #4157",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1873",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1873",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1873.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4157,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1873.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 1978,
+      "onchain_token_id": 1978,
+      "name": "NS #4292",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1978",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/1978",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/1978.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4292,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/1978.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 2208,
+      "onchain_token_id": 2208,
+      "name": "NS #4706",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2208",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2208",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2208.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4706,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2208.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
+      "token_id": 2241,
+      "onchain_token_id": 2241,
+      "name": "NS #4817",
+      "opensea_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2241",
+      "marketplace_url": "https://opensea.io/assets/avalanche/0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d/2241",
+      "image_url": "https://jackbeatnic.art/jbg-present/avalanche_nature_stories/2241.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "avalanche",
+          "avalanche_nature_stories"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "avalanche",
+      "contract_address": "0x87e72dc1fda7f5a1f0846840b33888cc4b8f4a4d",
+      "collection_id": "avalanche_nature_stories",
+      "listing_status": "For Sale",
+      "listing_currency": "AVAX",
+      "display_rank": 4817,
+      "share_url": "https://jackbeatnic.art/nft/avalanche-nature-stories/2241.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Avalanche",
+      "current_price_avax": 5.69
+    },
+    {
       "token_id": 1001,
       "onchain_token_id": 1001,
       "name": "NS #2127",
@@ -402547,6 +403298,37 @@
       "ai_series": "nature_stories",
       "edition_label": "Polygon",
       "current_price_weth": 0.0204
+    },
+    {
+      "token_id": 866,
+      "onchain_token_id": 866,
+      "name": "NS #4483",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/866",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/866",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/866.thumb.webp",
+      "traits": {},
+      "ai": {
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 4483,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/866.html",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
       "token_id": 1264,
@@ -463350,6 +464132,38 @@
       "current_price_avax": 5.69
     },
     {
+      "token_id": 75,
+      "name": "NS #355",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/75",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/75",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/75.thumb.webp",
+      "supply": 10000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2025 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "Not Listed",
+      "listing_currency": "ETH",
+      "display_rank": 355,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/75.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/75.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base"
+    },
+    {
       "token_id": 4,
       "name": "NS #57",
       "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/4",
@@ -466570,7 +467384,7 @@
       "name": "NS #5034 P",
       "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1799",
       "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1799",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5034.jpg",
+      "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1799.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
@@ -466592,7 +467406,7 @@
       "listing_currency": "WETH",
       "display_rank": 5034,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1799.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5034.jpg",
+      "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1799.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Polygon",
@@ -466603,7 +467417,7 @@
       "name": "NS #5035 P",
       "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1800",
       "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1800",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5035.jpg",
+      "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1800.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
@@ -466625,275 +467439,209 @@
       "listing_currency": "WETH",
       "display_rank": 5035,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1800.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5035.jpg",
+      "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1800.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Polygon",
       "current_price_weth": 0.0204
     },
     {
-      "token_id": 1801,
-      "name": "NS #5036 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1801",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1801",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5036.jpg",
+      "token_id": 1103,
+      "name": "NS #5034 B",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1103",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1103",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1103.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
         "dominant_colors": [],
         "vibe_tags": [],
         "category": "",
         "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
+          "base",
+          "base_nature_stories_vol3"
         ]
       },
       "likes_count": 0,
       "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
       "listing_status": "For Sale",
-      "listing_currency": "WETH",
+      "listing_currency": "ETH",
+      "display_rank": 5034,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1103.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1103.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
+      "token_id": 1104,
+      "name": "NS #5035 B",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1104",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1104",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1104.thumb.webp",
+      "supply": 10000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
+      "display_rank": 5035,
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1104.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1104.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
+    },
+    {
+      "token_id": 1105,
+      "name": "NS #5036 B",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1105",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1105",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1105.thumb.webp",
+      "supply": 10000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "base",
+          "base_nature_stories_vol3"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
+      "listing_status": "For Sale",
+      "listing_currency": "ETH",
       "display_rank": 5036,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1801.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5036.jpg",
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1105.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1105.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
-      "token_id": 1802,
-      "name": "NS #5037 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1802",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1802",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5037.jpg",
+      "token_id": 1106,
+      "name": "NS #5037 B",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1106",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1106",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1106.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
         "dominant_colors": [],
         "vibe_tags": [],
         "category": "",
         "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
+          "base",
+          "base_nature_stories_vol3"
         ]
       },
       "likes_count": 0,
       "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
       "listing_status": "For Sale",
-      "listing_currency": "WETH",
+      "listing_currency": "ETH",
       "display_rank": 5037,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1802.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5037.jpg",
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1106.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1106.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
-      "token_id": 1803,
-      "name": "NS #5038 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1803",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1803",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5038.jpg",
+      "token_id": 1107,
+      "name": "NS #5038 B",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1107",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1107",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1107.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
         "dominant_colors": [],
         "vibe_tags": [],
         "category": "",
         "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
+          "base",
+          "base_nature_stories_vol3"
         ]
       },
       "likes_count": 0,
       "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
       "listing_status": "For Sale",
-      "listing_currency": "WETH",
+      "listing_currency": "ETH",
       "display_rank": 5038,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1803.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5038.jpg",
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1107.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1107.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
-      "token_id": 1804,
-      "name": "NS #5039 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1804",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1804",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5039.jpg",
+      "token_id": 1108,
+      "name": "NS #5039 B",
+      "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1108",
+      "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1108",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1108.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Base Edition | Nature Stories\nhttps://jackbeatnic.art",
         "dominant_colors": [],
         "vibe_tags": [],
         "category": "",
         "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
+          "base",
+          "base_nature_stories_vol3"
         ]
       },
       "likes_count": 0,
       "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
+      "chain": "base",
+      "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
+      "collection_id": "base_nature_stories_vol3",
       "listing_status": "For Sale",
-      "listing_currency": "WETH",
+      "listing_currency": "ETH",
       "display_rank": 5039,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1804.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5039.jpg",
+      "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1108.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1108.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
-    },
-    {
-      "token_id": 1805,
-      "name": "NS #5040 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1805",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1805",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5040.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "For Sale",
-      "listing_currency": "WETH",
-      "display_rank": 5040,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1805.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5040.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
-    },
-    {
-      "token_id": 1806,
-      "name": "NS #5041 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1806",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1806",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5041.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "For Sale",
-      "listing_currency": "WETH",
-      "display_rank": 5041,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1806.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5041.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
-    },
-    {
-      "token_id": 1807,
-      "name": "NS #5042 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1807",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1807",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5042.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "For Sale",
-      "listing_currency": "WETH",
-      "display_rank": 5042,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1807.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5042.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
-    },
-    {
-      "token_id": 1808,
-      "name": "NS #5043 P",
-      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1808",
-      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1808",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5043.jpg",
-      "supply": 10000,
-      "traits": {},
-      "ai": {
-        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
-        "dominant_colors": [],
-        "vibe_tags": [],
-        "category": "",
-        "keywords": [
-          "polygon",
-          "polygon_nature_stories_vol2"
-        ]
-      },
-      "likes_count": 0,
-      "status": "minted",
-      "chain": "polygon",
-      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
-      "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "For Sale",
-      "listing_currency": "WETH",
-      "display_rank": 5043,
-      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1808.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5043.jpg",
-      "medium": "ai_art",
-      "ai_series": "nature_stories",
-      "edition_label": "Polygon",
-      "current_price_weth": 0.0204
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
       "token_id": 1109,
@@ -466933,7 +467681,7 @@
       "name": "NS #5041 B",
       "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1110",
       "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1110",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5041.jpg",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1110.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
@@ -466955,7 +467703,7 @@
       "listing_currency": "ETH",
       "display_rank": 5041,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1110.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5041.jpg",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1110.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Base",
@@ -466966,7 +467714,7 @@
       "name": "NS #5042 B",
       "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1111",
       "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1111",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5042.jpg",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1111.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
@@ -466988,7 +467736,7 @@
       "listing_currency": "ETH",
       "display_rank": 5042,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1111.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5042.jpg",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1111.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Base",
@@ -466999,7 +467747,7 @@
       "name": "NS #5043 B",
       "opensea_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1112",
       "marketplace_url": "https://opensea.io/assets/base/0x642073e93508606b94d0732324411135c8bc44c3/1112",
-      "image_url": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5043.jpg",
+      "image_url": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1112.thumb.webp",
       "supply": 10000,
       "traits": {},
       "ai": {
@@ -467021,7 +467769,7 @@
       "listing_currency": "ETH",
       "display_rank": 5043,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/1112.html",
-      "og_image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5043.jpg",
+      "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/1112.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Base",
@@ -473415,19 +474163,19 @@
         ]
       },
       "likes_count": 0,
-      "status": "minted",
+      "status": "listed",
       "chain": "base",
       "contract_address": "0xca201a1654acd30580c0fbab4cac88bf0df65e7d",
       "collection_id": "base_flower_stories_vol3",
       "listing_status": "For Sale",
       "listing_currency": "ETH",
-      "display_rank": 6905,
+      "display_rank": 0,
       "share_url": "https://jackbeatnic.art/nft/base-flower-stories-vol3/1757.html",
-      "og_image": "https://jackbeatnic.art/jbg-present/base_flower_stories_vol3/1757.view.webp",
+      "og_image": "https://jackbeatnic.art/jbg-base-flower-stories-vol3/promo/base_flower_stories_vol3/1757.jpg?v=a83ca96c",
       "medium": "ai_art",
       "ai_series": "flower_stories",
       "edition_label": "Base",
-      "current_price_eth": 0.0239
+      "current_price_eth": 0.00707
     },
     {
       "token_id": 1758,

@@ -11232,11 +11232,11 @@
         ]
       },
       "likes_count": 0,
-      "status": "listed",
+      "status": "minted",
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "For Sale",
+      "listing_status": "Not Listed",
       "listing_currency": "AVAX",
       "display_rank": 250,
       "medium": "ai_art",
@@ -11247,7 +11247,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": null,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },

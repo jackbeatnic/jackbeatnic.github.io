@@ -157176,13 +157176,14 @@
       "chain": "base",
       "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
       "collection_id": "base_nature_stories_vol3",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "ETH",
       "display_rank": 447,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/107.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Base"
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
       "token_id": 1070,
@@ -158663,13 +158664,14 @@
       "chain": "base",
       "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
       "collection_id": "base_nature_stories_vol3",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "ETH",
       "display_rank": 493,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/122.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Base"
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
       "token_id": 124,
@@ -464213,14 +464215,15 @@
       "chain": "base",
       "contract_address": "0x642073e93508606b94d0732324411135c8bc44c3",
       "collection_id": "base_nature_stories_vol3",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "ETH",
       "display_rank": 355,
       "share_url": "https://jackbeatnic.art/nft/base-nature-stories-vol3/75.html",
       "og_image": "https://jackbeatnic.art/jbg-present/base_nature_stories_vol3/75.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Base"
+      "edition_label": "Base",
+      "current_price_eth": 0.0204
     },
     {
       "token_id": 4,

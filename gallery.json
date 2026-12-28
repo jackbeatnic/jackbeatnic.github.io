@@ -941,7 +941,7 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 56,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/3.html",
@@ -949,7 +949,7 @@
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Polygon",
-      "current_price_weth": null
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 3,
@@ -106668,13 +106668,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 2320,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1155.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1156,
@@ -118726,13 +118727,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 2911,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1510.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1511,
@@ -118756,13 +118758,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 2912,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1511.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1512,
@@ -119903,13 +119906,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 3038,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1545.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1546,
@@ -120708,13 +120712,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1422,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1569.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 157,
@@ -120769,13 +120774,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1423,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1570.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1571,
@@ -120799,13 +120805,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1424,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1571.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1572,
@@ -120829,13 +120836,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1425,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1572.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1573,
@@ -120859,13 +120867,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1426,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1573.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1574,
@@ -120889,13 +120898,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1427,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1574.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1575,
@@ -120919,13 +120929,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1428,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1575.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1576,
@@ -120949,13 +120960,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1429,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1576.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1577,
@@ -120979,13 +120991,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1430,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1577.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1578,
@@ -121009,13 +121022,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1431,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1578.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 158,
@@ -121070,13 +121084,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 1432,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1580.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 1581,
@@ -128323,13 +128338,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 55,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/2.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 20,
@@ -132786,13 +132802,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 876,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/337.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 338,
@@ -147697,13 +147714,14 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
-      "listing_currency": "POL",
+      "listing_status": "For Sale",
+      "listing_currency": "WETH",
       "display_rank": 18778,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/788.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 789,
@@ -464186,14 +464204,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 57,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/4.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/4.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 5,
@@ -464218,14 +464237,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 58,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/5.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/5.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 78,
@@ -464250,14 +464270,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 195,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/78.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/78.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 210,
@@ -464282,14 +464303,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 592,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/210.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/210.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 211,
@@ -464314,14 +464336,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 594,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/211.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/211.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 245,
@@ -464346,14 +464369,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 692,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/245.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/245.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 612,
@@ -464378,14 +464402,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 1666,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/612.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/612.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0286
     },
     {
       "token_id": 731,
@@ -464410,14 +464435,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 1811,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/731.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/731.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.0182
     },
     {
       "token_id": 791,
@@ -464442,14 +464468,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 1880,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/791.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/791.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.024
     },
     {
       "token_id": 792,
@@ -464474,14 +464501,15 @@
       "chain": "polygon",
       "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
       "collection_id": "polygon_nature_stories_vol2",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "WETH",
       "display_rank": 1881,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/792.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/792.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
-      "edition_label": "Polygon"
+      "edition_label": "Polygon",
+      "current_price_weth": 0.024
     },
     {
       "token_id": 1783,

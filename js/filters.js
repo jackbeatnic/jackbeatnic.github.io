@@ -301,8 +301,7 @@ const GalleryFilters = (() => {
         if (note) {
             const showHint = shouldShowFiltersHint(nfts, ctx);
             note.hidden = !showHint;
-            note.textContent =
-                'Palette and mood filters work per EVM series (e.g. Nature Stories). Pick a series above.';
+            note.textContent = 'Pick a series to use palette and mood.';
         }
     }
 

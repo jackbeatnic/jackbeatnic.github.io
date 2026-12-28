@@ -251,10 +251,11 @@ const AtelierBuy = (() => {
 
         priceEl.textContent = catalogPrice(item) ? `${catalogPrice(item)} AVAX` : '';
         banner.hidden = false;
-        banner.classList.remove('shop-modal__banner--ok');
-        banner.textContent = 'Checking the live listing…';
-        lead.textContent = 'Direct from the Studio. Pay with wallet or WalletConnect. The NFT moves in the same transaction.';
-        fulfill.textContent = 'The NFT is sent to the wallet you pay from.';
+        banner.classList.remove('shop-modal__banner--ok', 'is-closed');
+        banner.textContent = 'Checking…';
+        lead.textContent = 'Pay with your wallet. The NFT comes to that wallet.';
+        fulfill.textContent = '';
+        fulfill.hidden = true;
         payBtn.hidden = false;
         payBtn.disabled = true;
         wcBtn.hidden = true;
@@ -264,19 +265,23 @@ const AtelierBuy = (() => {
             listing = await readListing(tid);
             if (listing.priceAvax) priceEl.textContent = `${listing.priceAvax} AVAX`;
             if (listing.live) {
-                banner.classList.add('shop-modal__banner--ok');
-                banner.textContent = 'Pay with wallet uses the exact listed amount.';
+                banner.hidden = true;
+                banner.classList.remove('shop-modal__banner--ok', 'is-closed');
+                banner.textContent = '';
                 payBtn.disabled = false;
                 const projectId = await loadWalletConnectProjectId();
                 wcBtn.hidden = !projectId;
             } else if (listing.listed && listing.endsAt && listing.endsAt <= Math.floor(Date.now() / 1000)) {
-                banner.textContent = 'This listing window has ended. The work is still held for sale, and a new listing is needed before it can be bought.';
+                banner.classList.add('is-closed');
+                banner.textContent = 'This listing has ended.';
                 payBtn.disabled = true;
             } else {
-                banner.textContent = 'This work is not open for purchase right now.';
+                banner.classList.add('is-closed');
+                banner.textContent = 'Not available right now.';
                 payBtn.disabled = true;
             }
         } catch (err) {
+            banner.classList.add('is-closed');
             banner.textContent = err?.message || 'Could not read the listing.';
             payBtn.disabled = true;
         }
@@ -312,8 +317,8 @@ const AtelierBuy = (() => {
         setBusy(true, walletConnect ? 'WalletConnect…' : 'Confirm in wallet…');
         setStatus(
             walletConnect
-                ? 'Scan, then confirm. Do not change the amount.'
-                : 'Confirm in your wallet. Do not change the amount.',
+                ? 'Scan, then confirm.'
+                : 'Confirm in your wallet.',
             'pending',
         );
         try {
@@ -325,7 +330,7 @@ const AtelierBuy = (() => {
                 statusEl.dataset.kind = 'ok';
                 statusEl.replaceChildren();
                 statusEl.appendChild(
-                    document.createTextNode(`Sent from ${shortAddress(from)}. The NFT moves to this wallet. `),
+                    document.createTextNode('Sent. The NFT comes to this wallet. '),
                 );
                 const a = document.createElement('a');
                 a.href = CHAIN.explorerTx(hash);
@@ -334,14 +339,14 @@ const AtelierBuy = (() => {
                 a.textContent = 'View transaction';
                 statusEl.appendChild(a);
             } else {
-                setStatus(`Sent from ${shortAddress(from)}. The NFT moves to this wallet.`, 'ok');
+                setStatus('Sent. The NFT comes to this wallet.', 'ok');
             }
         } catch (err) {
             const msg = String(err?.message || '');
             if (err?.code === 4001 || /rejected/i.test(msg)) {
                 setStatus('Cancelled in the wallet.', 'err');
             } else if (/BadTime/i.test(msg) || err?.data === '0xe12e68a4') {
-                setStatus('This listing window has ended. A new listing is needed before it can be bought.', 'err');
+                setStatus('This listing has ended.', 'err');
             } else {
                 setStatus(msg || 'Wallet payment failed.', 'err');
             }

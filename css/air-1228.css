@@ -36,14 +36,22 @@
         rgba(0, 0, 0, 0) 58%, rgba(0, 0, 0, 0.16) 78%, rgba(0, 0, 0, 0.36) 100%);
 }
 .gallery-protected.home-hero-a .site-header--overlay:not(.is-solid):not(.is-menu-open) {
-    background: linear-gradient(180deg, rgba(5, 16, 31, 0.42) 0%, rgba(5, 16, 31, 0.12) 72%, rgba(5, 16, 31, 0) 100%);
+    background: linear-gradient(180deg, rgba(5, 16, 31, 0.64) 0%, rgba(5, 16, 31, 0.28) 70%, rgba(5, 16, 31, 0) 100%);
 }
 .home-hero-a .site-header--overlay:not(.is-solid):not(.is-menu-open) :is(.site-nav a, .site-nav__tip, .shop-chip, .featured-chip) {
     color: #fff;
-    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.55);
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.7);
+}
+.home-hero-a .site-header--overlay:not(.is-solid):not(.is-menu-open) .artist-subtitle {
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.7);
 }
 .gallery-protected.home-hero-a .signature-logo--onhero {
-    filter: drop-shadow(0 1px 8px rgba(0, 0, 0, 0.7));
+    filter: drop-shadow(0 1px 10px rgba(0, 0, 0, 0.85));
+}
+.gallery-protected .shop-modal__banner.is-closed {
+    border-left-color: var(--rd-muted);
+    color: var(--rd-muted);
 }
 .gallery-protected .hero--a .hero-a__inner {
     padding: 0 40px 56px;

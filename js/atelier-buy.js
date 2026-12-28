@@ -251,7 +251,7 @@ const AtelierBuy = (() => {
 
         priceEl.textContent = catalogPrice(item) ? `${catalogPrice(item)} AVAX` : '';
         banner.hidden = false;
-        banner.classList.remove('shop-modal__banner--ok');
+        banner.classList.remove('shop-modal__banner--ok', 'is-closed');
         banner.textContent = 'Checking…';
         lead.textContent = 'Pay with your wallet. The NFT comes to that wallet.';
         fulfill.textContent = '';
@@ -266,19 +266,22 @@ const AtelierBuy = (() => {
             if (listing.priceAvax) priceEl.textContent = `${listing.priceAvax} AVAX`;
             if (listing.live) {
                 banner.hidden = true;
-                banner.classList.remove('shop-modal__banner--ok');
+                banner.classList.remove('shop-modal__banner--ok', 'is-closed');
                 banner.textContent = '';
                 payBtn.disabled = false;
                 const projectId = await loadWalletConnectProjectId();
                 wcBtn.hidden = !projectId;
             } else if (listing.listed && listing.endsAt && listing.endsAt <= Math.floor(Date.now() / 1000)) {
+                banner.classList.add('is-closed');
                 banner.textContent = 'This listing has ended.';
                 payBtn.disabled = true;
             } else {
+                banner.classList.add('is-closed');
                 banner.textContent = 'Not available right now.';
                 payBtn.disabled = true;
             }
         } catch (err) {
+            banner.classList.add('is-closed');
             banner.textContent = err?.message || 'Could not read the listing.';
             payBtn.disabled = true;
         }

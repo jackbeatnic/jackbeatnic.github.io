@@ -1880,13 +1880,10 @@ const Gallery = (() => {
 
             if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'The Atelier';
             if (leadEl) {
-                leadEl.textContent =
-                    meta.promo_lead ||
-                    "Direct from Jack Beatnic's studio: auctions, fixed-price works and limited editions. SI and generative art, photography, drawings and collages. A quieter room beyond the main marketplaces, where each piece comes straight from the artist's hand.";
+                leadEl.textContent = 'Works offered directly from the studio.';
             }
             if (listEl) {
-                const collectorHint =
-                    meta.promo_collector || 'Collect directly from the artist.';
+                const collectorHint = 'Collect from the artist.';
                 const connectLabel = escapeHtml(AtelierWallet.connectLabel());
                 const connectBlock = AtelierWallet.connectEnabled()
                     ? `<button type="button" class="btn btn--primary btn--small section-promo__connect" id="atelier-connect-wallet">${connectLabel}</button>`
@@ -1942,7 +1939,7 @@ const Gallery = (() => {
             }
             if (leadEl) {
                 leadEl.textContent =
-                    'Mint from the studio. Include the destination tag, then accept the 0 XRP offer.';
+                    'Mint from the studio. Include the destination tag.';
             }
             if (listEl) listEl.innerHTML = '';
             return;
@@ -2016,7 +2013,7 @@ const Gallery = (() => {
                     kp.promo_eyebrow || meta.promo_eyebrow || 'Nature Stories · Sui';
             }
             if (leadEl) {
-                leadEl.textContent = 'Open a work to collect, or view it on TradePort.';
+                leadEl.textContent = 'Open a work to collect.';
             }
             if (listEl) {
                 // no marketplace tiles / "Mint on TradePort"
@@ -2039,7 +2036,7 @@ const Gallery = (() => {
             }
             if (leadEl) {
                 leadEl.textContent =
-                    'Mint from the studio. Include the destination tag, then accept the 0 XRP offer.';
+                    'Mint from the studio. Include the destination tag.';
             }
             if (listEl) {
                 listEl.innerHTML = '';

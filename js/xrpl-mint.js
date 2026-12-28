@@ -108,15 +108,13 @@ const XrplMint = (() => {
         if (tagEl) tagEl.textContent = dt || '—';
 
         if (banner) {
-            banner.hidden = false;
-            banner.classList.toggle('shop-modal__banner--ok', live);
-            banner.textContent = live
-                ? 'Include the destination tag.'
-                : 'Mint is not open yet. Do not send XRP.';
+            banner.hidden = live;
+            banner.classList.toggle('shop-modal__banner--ok', false);
+            banner.textContent = live ? '' : 'Mint is not open yet. Do not send XRP.';
         }
         if (lead) {
             lead.textContent = live
-                ? 'Send the amount below with the tag, then accept the 0 XRP offer.'
+                ? 'Send the amount with the destination tag.'
                 : 'When mint opens, send XRP with this destination tag.';
         }
         if (fulfillEl) {

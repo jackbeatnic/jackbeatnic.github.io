@@ -142,11 +142,11 @@ const SuiMint = (() => {
                 : 'When mint opens, pay this amount from your Sui wallet.';
         }
         if (fulfillEl) {
-            fulfillEl.textContent = live
-                ? 'Sent after payment.'
-                : '';
-            fulfillEl.hidden = !live;
+            fulfillEl.textContent = '';
+            fulfillEl.hidden = true;
         }
+        const termsEl = modal.querySelector('#sui-mint-terms');
+        if (termsEl) termsEl.hidden = !live;
         if (buyBtn) {
             buyBtn.hidden = !live || !sui;
             buyBtn.disabled = false;

@@ -117623,7 +117623,7 @@
     {
       "token_id": 1478,
       "onchain_token_id": 1478,
-      "name": "NS #2879",
+      "name": "NS #5224",
       "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1478",
       "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1478",
       "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1478.thumb.webp",
@@ -117644,7 +117644,7 @@
       "collection_id": "polygon_nature_stories_vol2",
       "listing_status": "For Sale",
       "listing_currency": "WETH",
-      "display_rank": 2879,
+      "display_rank": 5224,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1478.html",
       "medium": "ai_art",
       "ai_series": "nature_stories",
@@ -502851,6 +502851,70 @@
       "display_rank": 5175,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1325.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1325.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Polygon"
+    },
+    {
+      "token_id": 1468,
+      "name": "NS #5176",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1468",
+      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1468",
+      "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1468.thumb.webp",
+      "supply": 20000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "polygon",
+          "polygon_nature_stories_vol2"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "polygon",
+      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
+      "collection_id": "polygon_nature_stories_vol2",
+      "listing_status": "Not Listed",
+      "listing_currency": "WETH",
+      "display_rank": 5176,
+      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1468.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1468.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Polygon"
+    },
+    {
+      "token_id": 1474,
+      "name": "NS #5177",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1474",
+      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/1474",
+      "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1474.thumb.webp",
+      "supply": 20000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "polygon",
+          "polygon_nature_stories_vol2"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "polygon",
+      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
+      "collection_id": "polygon_nature_stories_vol2",
+      "listing_status": "Not Listed",
+      "listing_currency": "WETH",
+      "display_rank": 5177,
+      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/1474.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/1474.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Polygon"

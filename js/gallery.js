@@ -1883,7 +1883,6 @@ const Gallery = (() => {
                 leadEl.textContent = 'Works offered directly from the studio.';
             }
             if (listEl) {
-                const collectorHint = 'Collect from the artist.';
                 const connectLabel = escapeHtml(AtelierWallet.connectLabel());
                 const connectBlock = AtelierWallet.connectEnabled()
                     ? `<button type="button" class="btn btn--primary btn--small section-promo__connect" id="atelier-connect-wallet">${connectLabel}</button>`
@@ -1900,12 +1899,10 @@ const Gallery = (() => {
 
                 listEl.innerHTML = `
                     <article class="section-promo__item">
-                        <h3 class="section-promo__title">The Atelier</h3>
                         <p class="section-promo__token">
                             <span class="section-promo__symbol">${escapeHtml(kindLabel)}</span>
                             <span class="section-promo__chain"> · ${escapeHtml(chainLabel)}${artLabel ? ` · ${escapeHtml(artLabel)}` : ''}</span>
                         </p>
-                        <p class="section-promo__collector">${escapeHtml(collectorHint)}</p>
                         <div class="section-promo__actions">
                             ${connectBlock}
                             ${linkButtons}

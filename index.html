@@ -69,6 +69,7 @@
     <link rel="stylesheet" href="css/hero-a.css?v=20261012featured">
     <link rel="stylesheet" href="css/ux-1003.css?v=20261008more">
     <link rel="stylesheet" href="css/prices-1003.css?v=20261004green">
+    <link rel="stylesheet" href="css/air-1228.css?v=20261228air2">
 </head>
 <body class="gallery-protected home-hero-a">
     <header class="site-header site-header--sticky site-header--overlay" id="site-header">
@@ -275,7 +276,8 @@
 
             <div class="filters-row" id="filters-row-mood">
                 <span class="filters-row__label">Mood</span>
-                <div id="vibe-filters" class="filters__tags"></div>
+                <div id="vibe-filters" class="filters__tags is-collapsed"></div>
+                <button type="button" id="mood-toggle" class="filters__mood-toggle" aria-expanded="false" hidden>Show moods</button>
             </div>
 
             <div class="filters-row" id="filters-row-library">
@@ -427,6 +429,32 @@
         </div>
     </div>
 
+    <div id="atelier-modal" class="shop-modal" hidden role="dialog" aria-modal="true" aria-labelledby="atelier-modal-title">
+        <div class="shop-modal__backdrop" aria-hidden="true"></div>
+        <div class="shop-modal__dialog">
+            <button type="button" class="shop-modal__close" aria-label="Close">×</button>
+            <p class="shop-modal__kicker">The Atelier</p>
+            <h2 id="atelier-modal-title" class="shop-modal__title">Collect from the Studio</h2>
+            <p id="atelier-modal-banner" class="shop-modal__banner" hidden></p>
+            <p id="atelier-modal-lead" class="shop-modal__lead"></p>
+            <div class="shop-modal__item">
+                <img id="atelier-modal-thumb" class="shop-modal__thumb" alt="" width="56" height="56" decoding="async" draggable="false" referrerpolicy="no-referrer" hidden>
+                <div class="shop-modal__item-text">
+                    <p id="atelier-modal-name" class="shop-modal__name"></p>
+                    <p id="atelier-modal-meta" class="shop-modal__meta"></p>
+                </div>
+                <p id="atelier-modal-price" class="shop-modal__price"></p>
+            </div>
+            <div class="shop-modal__pay">
+                <button type="button" id="atelier-pay-wallet" class="btn btn--primary btn--block">Pay with wallet</button>
+                <button type="button" id="atelier-pay-wc" class="btn btn--ghost btn--block" hidden>WalletConnect</button>
+                <p id="atelier-modal-status" class="shop-modal__status" hidden></p>
+            </div>
+            <p id="atelier-modal-fulfill" class="shop-modal__fulfill"></p>
+            <p class="shop-modal__terms"><a href="https://snowtrace.io/address/0x2a13288007A2858a0dCE29d5DD934cCfB3ae2874?chainid=43114" target="_blank" rel="noopener noreferrer">Creator contract</a></p>
+        </div>
+    </div>
+
     <div id="xrpl-mint-modal" class="shop-modal" hidden role="dialog" aria-modal="true" aria-labelledby="xrpl-mint-title">
         <div class="shop-modal__backdrop" aria-hidden="true"></div>
         <div class="shop-modal__dialog">
@@ -494,16 +522,17 @@
     <script src="js/lightbox.js?v=20260816fix2"></script>
     <script src="js/likes.js?v=20260821likes"></script>
     <script src="js/color-groups.js?v=20260919palette"></script>
-    <script src="js/filters.js?v=20261017caps"></script>
+    <script src="js/filters.js?v=20261228moods"></script>
     <script src="js/sections.js?v=20261129atelier-copy"></script>
     <script src="js/wallet.js?v=20260713e"></script>
     <script src="js/tip.js?v=20260712p"></script>
     <script src="js/share.js?v=20261129atelier"></script>
     <script src="js/shop.js?v=20261001shopcopy"></script>
+    <script src="js/atelier-buy.js?v=20261228buy"></script>
     <script src="js/xrpl-mint.js?v=20261001modal"></script>
     <script src="js/sui-mint.js?v=20260906sui03"></script>
     <script src="js/sol-mint.js?v=20261006sol7"></script>
-    <script src="js/gallery.js?v=20261129atelier-r2"></script>
+    <script src="js/gallery.js?v=20261228atelier-buy"></script>
     <script src="js/nav-menu.js?v=20261001ux"></script>
     <script src="js/hero-a.js?v=20261001live"></script>
     <script src="js/wallet-signin.js?v=20261004fab" data-api="https://api.jackbeatnic.shop"></script>

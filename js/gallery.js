@@ -406,7 +406,13 @@ const Gallery = (() => {
                 </div>`;
         }
         if (isAtelierOne(nft) && !marketplaceUrl(nft)) {
-            return '';
+            const listed = nft.listing_status === 'For Sale' || nft.status === 'listed';
+            const price = listed ? `${nft.current_price_avax} AVAX` : '';
+            if (!listed || !hasPrice(nft.current_price_avax)) return '';
+            return `
+                <div class="nft-card__actions nft-card__actions--priced">
+                    <button type="button" class="btn btn--primary btn--block atelier-buy cta">${ctaInner('Collect', price)}</button>
+                </div>`;
         }
         const rawUrl = marketplaceUrl(nft);
         if (!rawUrl) {
@@ -451,6 +457,9 @@ const Gallery = (() => {
     /** Card has its prices on the buttons: the separate price line is not shown. */
     function pricesOnButtons(nft) {
         if (studioShopReady(nft)) return true;
+        if (isAtelierOne(nft) && (nft.listing_status === 'For Sale' || nft.status === 'listed') && hasPrice(nft.current_price_avax)) {
+            return true;
+        }
         if (isLaunchpadMint(nft) && typeof SuiMint !== 'undefined' && SuiMint.isLive()) return true;
         if (resolveDualMarketplaces(nft) || canXrplMintCopy(nft)) return false;
         return Boolean(marketplaceUrl(nft)) && Boolean(singleTiedCta(nft));
@@ -1581,6 +1590,7 @@ const Gallery = (() => {
                 tezos_domains: collectionInfo.tezos_domains,
             });
             if (typeof ShopCheckout !== 'undefined') ShopCheckout.init();
+            if (typeof AtelierBuy !== 'undefined') AtelierBuy.init();
             GalleryShare.init({
                 site_url: collectionInfo.site_url,
             });
@@ -2370,13 +2380,14 @@ const Gallery = (() => {
                 container.appendChild(el);
                 if (!moreObserver) {
                     moreObserver = new IntersectionObserver((entries) => {
+                        if (anchorSettle) return;
                         if (
                             generation === renderGeneration &&
                             entries.some((entry) => entry.isIntersecting)
                         ) {
                             appendThrough(index + pageSize);
                         }
-                    }, { rootMargin: '700px 0px' });
+                    }, { rootMargin: '400px 0px' });
                 }
                 moreObserver.observe(el);
             } else if (sentinel) {
@@ -2807,6 +2818,13 @@ const Gallery = (() => {
                 if (typeof ShopCheckout !== 'undefined') ShopCheckout.open(nft);
             });
         });
+        card.querySelectorAll('.atelier-buy').forEach((btn) => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                if (typeof AtelierBuy !== 'undefined') AtelierBuy.open(nft);
+            });
+        });
         card.querySelector('.xrpl-mint')?.addEventListener('click', (e) => {
             e.preventDefault();
             e.stopPropagation();
@@ -2884,6 +2902,9 @@ const Gallery = (() => {
                 window.removeEventListener('wheel', cancel);
                 window.removeEventListener('touchstart', cancel);
                 window.removeEventListener('keydown', cancel);
+                anchorSettle = null;
+                const more = document.querySelector('#gallery-grid .gallery-more');
+                if (more && moreObserver) moreObserver.observe(more);
             },
         };
         return true;

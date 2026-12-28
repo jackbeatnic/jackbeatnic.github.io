@@ -346,6 +346,34 @@ const GalleryFilters = (() => {
             btn.addEventListener('click', () => toggleVibe(tag, btn));
             container.appendChild(btn);
         });
+        syncMoodToggle();
+    }
+
+    function syncMoodToggle() {
+        const container = document.getElementById('vibe-filters');
+        const toggle = document.getElementById('mood-toggle');
+        if (!container || !toggle) return;
+        const many = container.children.length > 18;
+        toggle.hidden = !many;
+        if (!many) {
+            container.classList.remove('is-collapsed');
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.textContent = 'Show moods';
+            return;
+        }
+        if (!toggle.dataset.bound) {
+            toggle.dataset.bound = '1';
+            toggle.addEventListener('click', () => {
+                const open = toggle.getAttribute('aria-expanded') === 'true';
+                toggle.setAttribute('aria-expanded', String(!open));
+                container.classList.toggle('is-collapsed', open);
+                toggle.textContent = open ? 'Show moods' : 'Hide moods';
+            });
+        }
+        if (toggle.getAttribute('aria-expanded') !== 'true') {
+            container.classList.add('is-collapsed');
+            toggle.textContent = 'Show moods';
+        }
     }
 
     function toggleColorFamily(familyId, btn) {

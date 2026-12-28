@@ -136938,7 +136938,7 @@
     {
       "token_id": 463,
       "onchain_token_id": 463,
-      "name": "NS #1130",
+      "name": "NS #1130 P",
       "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/463",
       "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/463",
       "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/463.thumb.webp",
@@ -136969,7 +136969,7 @@
     {
       "token_id": 464,
       "onchain_token_id": 464,
-      "name": "NS #1131",
+      "name": "NS #1131 P",
       "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/464",
       "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/464",
       "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/464.thumb.webp",
@@ -502467,6 +502467,102 @@
       "display_rank": 5163,
       "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/371.html",
       "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/371.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Polygon"
+    },
+    {
+      "token_id": 454,
+      "name": "NS #5164",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/454",
+      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/454",
+      "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/454.thumb.webp",
+      "supply": 20000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "polygon",
+          "polygon_nature_stories_vol2"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "polygon",
+      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
+      "collection_id": "polygon_nature_stories_vol2",
+      "listing_status": "Not Listed",
+      "listing_currency": "WETH",
+      "display_rank": 5164,
+      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/454.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/454.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Polygon"
+    },
+    {
+      "token_id": 520,
+      "name": "NS #5165",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/520",
+      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/520",
+      "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/520.thumb.webp",
+      "supply": 20000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "polygon",
+          "polygon_nature_stories_vol2"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "polygon",
+      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
+      "collection_id": "polygon_nature_stories_vol2",
+      "listing_status": "Not Listed",
+      "listing_currency": "WETH",
+      "display_rank": 5165,
+      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/520.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/520.view.webp",
+      "medium": "ai_art",
+      "ai_series": "nature_stories",
+      "edition_label": "Polygon"
+    },
+    {
+      "token_id": 579,
+      "name": "NS #5166",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/579",
+      "marketplace_url": "https://opensea.io/assets/polygon/0xa0d6ff855d88cc5587f30de654966e0f33b3b30f/579",
+      "image_url": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/579.thumb.webp",
+      "supply": 20000,
+      "traits": {},
+      "ai": {
+        "description": "Nature Stories creates surreal scenes of landscape and quiet wonder—shaped by observation, artworks, and free play of imagination.\n\n(c) Jack Beatnic 2026 | Polygon Edition | Nature Stories\nhttps://jackbeatnic.art",
+        "dominant_colors": [],
+        "vibe_tags": [],
+        "category": "",
+        "keywords": [
+          "polygon",
+          "polygon_nature_stories_vol2"
+        ]
+      },
+      "likes_count": 0,
+      "status": "minted",
+      "chain": "polygon",
+      "contract_address": "0xa0d6ff855d88cc5587f30de654966e0f33b3b30f",
+      "collection_id": "polygon_nature_stories_vol2",
+      "listing_status": "Not Listed",
+      "listing_currency": "WETH",
+      "display_rank": 5166,
+      "share_url": "https://jackbeatnic.art/nft/polygon-nature-stories-vol2/579.html",
+      "og_image": "https://jackbeatnic.art/jbg-present/polygon_nature_stories_vol2/579.view.webp",
       "medium": "ai_art",
       "ai_series": "nature_stories",
       "edition_label": "Polygon"

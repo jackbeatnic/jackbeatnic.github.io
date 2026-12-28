@@ -178,7 +178,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 4,
       "medium": "ai_art",
@@ -189,7 +189,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 3105.1,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -2014,7 +2014,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 45,
       "medium": "ai_art",
@@ -2025,7 +2025,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 3105.1,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -2869,7 +2869,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 64,
       "medium": "ai_art",
@@ -2880,7 +2880,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 3105.1,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -3631,7 +3631,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 81,
       "medium": "ai_art",
@@ -3642,7 +3642,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 3105.1,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -3766,7 +3766,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 84,
       "medium": "ai_art",
@@ -3777,7 +3777,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 3105.1,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -4047,7 +4047,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -5937,7 +5937,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -8322,7 +8322,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -9177,7 +9177,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -9267,7 +9267,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -10257,7 +10257,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -10572,7 +10572,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -11652,7 +11652,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -13362,7 +13362,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -13992,7 +13992,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -14037,7 +14037,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -14082,7 +14082,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -15792,7 +15792,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -16332,7 +16332,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -19302,7 +19302,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -20382,7 +20382,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -20877,7 +20877,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -21192,7 +21192,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -21327,7 +21327,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -21687,7 +21687,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -21912,7 +21912,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -22092,7 +22092,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -22227,7 +22227,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -22587,7 +22587,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -22812,7 +22812,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -22857,7 +22857,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -23037,7 +23037,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -23262,7 +23262,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -23352,7 +23352,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -23442,7 +23442,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -23802,7 +23802,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -23892,7 +23892,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -24027,7 +24027,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -24072,7 +24072,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -24162,7 +24162,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -24387,7 +24387,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -24432,7 +24432,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -24837,7 +24837,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25152,7 +25152,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25287,7 +25287,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25377,7 +25377,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25557,7 +25557,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25602,7 +25602,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25647,7 +25647,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25737,7 +25737,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25782,7 +25782,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -25872,7 +25872,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -26547,7 +26547,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -29202,7 +29202,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -32622,7 +32622,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -33657,7 +33657,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -33702,7 +33702,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -36177,7 +36177,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -36582,7 +36582,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -36942,7 +36942,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -36987,7 +36987,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -37167,7 +37167,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },
@@ -37212,7 +37212,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 3105.1,
+      "current_price_avax": 3105.0,
       "salvor_price_avax": 683.1,
       "opensea_price_avax": 3105.1
     },

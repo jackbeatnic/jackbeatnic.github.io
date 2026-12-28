@@ -89,7 +89,7 @@ const SuiMint = (() => {
         el.replaceChildren();
         el.appendChild(
             document.createTextNode(
-                'Thank you. The studio is sending your piece — usually within a minute. ',
+                'Thank you. The NFT is on its way. ',
             ),
         );
         if (digest) {
@@ -127,26 +127,25 @@ const SuiMint = (() => {
 
         if (nameEl) nameEl.textContent = name;
         if (metaEl) {
-            metaEl.textContent = 'Signed copy from the Studio · Sui';
+            metaEl.textContent = 'Sui';
         }
         if (amountEl) amountEl.textContent = sui > 0 ? `${amt} SUI` : '—';
 
         if (banner) {
-            banner.hidden = false;
-            banner.classList.toggle('shop-modal__banner--ok', live);
-            banner.textContent = live
-                ? 'A signed piece, sent directly by the artist.'
-                : 'Automatic mint is not switched on yet. Do not send SUI.';
+            banner.hidden = live;
+            banner.classList.toggle('shop-modal__banner--ok', false);
+            banner.textContent = live ? '' : 'Mint is not open yet. Do not send SUI.';
         }
         if (lead) {
             lead.textContent = live
-                ? '1) Check the amount.  2) Buy.  3) Confirm in your Sui wallet.'
-                : 'When mint is live you will pay this amount from your Sui wallet.';
+                ? 'Confirm in your Sui wallet.'
+                : 'When mint opens, pay this amount from your Sui wallet.';
         }
         if (fulfillEl) {
             fulfillEl.textContent = live
-                ? 'The NFT is created after payment. It does not exist before.'
-                : 'Mint on demand will create the NFT after payment.';
+                ? 'Sent after payment.'
+                : '';
+            fulfillEl.hidden = !live;
         }
         if (buyBtn) {
             buyBtn.hidden = !live || !sui;
@@ -235,7 +234,7 @@ const SuiMint = (() => {
             return;
         }
         setBusy(true, 'Confirm in wallet…');
-        setStatus('Confirm in your Sui wallet. Do not change the amount.', 'pending');
+        setStatus('Confirm in your Sui wallet.', 'pending');
         try {
             const digest = await buy(current);
             const buyBtn = modal.querySelector('#sui-mint-buy');
@@ -244,8 +243,7 @@ const SuiMint = (() => {
             setStatusPaid(digest);
             const lead = modal.querySelector('#sui-mint-lead');
             if (lead) {
-                lead.textContent =
-                    'Paid. Wait a minute — the studio sends the NFT to the wallet you paid from.';
+                lead.textContent = 'Paid. The NFT is on its way.';
             }
         } catch (err) {
             const msg = String(err?.message || err || '');

@@ -101,7 +101,7 @@ const XrplMint = (() => {
         if (nameEl) nameEl.textContent = name;
         setThumb(modal.querySelector('#xrpl-mint-thumb'), nft);
         if (metaEl) {
-            metaEl.textContent = `Up to ${max} copies · destination tag ${dt}`;
+            metaEl.textContent = `Up to ${max} copies · tag ${dt}`;
         }
         if (amountEl) amountEl.textContent = `${amt} XRP`;
         if (addrEl) addrEl.textContent = addr || '—';
@@ -111,18 +111,17 @@ const XrplMint = (() => {
             banner.hidden = false;
             banner.classList.toggle('shop-modal__banner--ok', live);
             banner.textContent = live
-                ? 'Destination tag required — without it the studio cannot mint to you.'
-                : 'Automatic mint is not on yet. Do not send XRP.';
+                ? 'Include the destination tag.'
+                : 'Mint is not open yet. Do not send XRP.';
         }
         if (lead) {
             lead.textContent = live
-                ? 'Send exactly this XRP amount to the address below. Include the destination tag. Wait about a minute, then accept the 0 XRP sell offer in your wallet.'
-                : 'When mint is live: send XRP to the address below with this destination tag.';
+                ? 'Send the amount below with the tag, then accept the 0 XRP offer.'
+                : 'When mint opens, send XRP with this destination tag.';
         }
         if (fulfillEl) {
-            fulfillEl.textContent = live
-                ? 'The NFT is created only after payment (and the tag).'
-                : 'Mint on demand creates the NFT after payment.';
+            fulfillEl.textContent = '';
+            fulfillEl.hidden = true;
         }
     }
 

@@ -42,7 +42,13 @@ EXTRA_FEED_FILES = (
     "based_ai_gallery.json",
     "auctions_gallery.json",
     "objkt_auctions_gallery.json",
+    "atelier_gallery.json",
 )
+ATELIER_GALLERY_JSON = ROOT / "atelier_gallery.json"
+ATELIER_ONE_CONTRACT = "0x2a13288007a2858a0dce29d5dd934ccfb3ae2874"
+ATELIER_EDITION_CONTRACT = "0x51c2c0cf47596a14f0bb3587f76d0f66bb8496f5"
+ATELIER_PROMO_PUBLIC_BASE = "https://jackbeatnic.art/jbg-avalanche-atelier/promo"
+ATELIER_BANNER_PUBLIC_BASE = "https://jackbeatnic.art/jbg-avalanche-atelier/promo_banner"
 SALE_INDEX_JSON = ROOT / "data" / "sale_index.json"
 FEATURED_PROMO_JSON = ROOT / "data" / "featured_promo.json"
 SHOP_COLLECTION_NAMES = {
@@ -643,7 +649,35 @@ def slugify_collection_id(raw: str) -> str:
     return s or "collection"
 
 
+def atelier_board_cid(nft: dict) -> str:
+    """Board folder / share namespace for Atelier works, or '' when not Atelier."""
+    contract = (nft.get("contract_address") or "").strip().lower()
+    medium = (nft.get("medium") or "").strip().lower()
+    cid = (nft.get("collection_id") or "").strip().lower().replace("-", "_")
+    if (
+        contract == ATELIER_EDITION_CONTRACT
+        or medium == "atelier_edition"
+        or cid == "avalanche_atelier_edition"
+    ):
+        return "avalanche_atelier_edition"
+    if (
+        contract == ATELIER_ONE_CONTRACT
+        or medium == "atelier_one"
+        or cid == "avalanche_atelier_one"
+        or cid.startswith("avalanche_atelier_")
+    ):
+        return "avalanche_atelier_one"
+    return ""
+
+
+def is_atelier_nft(nft: dict) -> bool:
+    return bool(atelier_board_cid(nft))
+
+
 def nft_collection_id(nft: dict) -> str:
+    atelier = atelier_board_cid(nft)
+    if atelier:
+        return slugify_collection_id(atelier)
     col = (nft.get("collection_id") or "").strip()
     if col:
         return slugify_collection_id(col)
@@ -700,6 +734,24 @@ def gallery_deep_link(nft: dict, base_url: str) -> str:
         chain = nft.get("chain_key") or nft.get("chain") or "base"
         if chain != "base":
             q["chain"] = str(chain)
+    elif medium == "atelier_one":
+        q["section"] = "atelier"
+        q["market"] = "fixed_price"
+        chain = nft.get("chain_key") or nft.get("chain") or "avalanche"
+        if chain != "base":
+            q["chain"] = str(chain)
+        art = nft.get("atelier_art_type") or "gen_art"
+        if art and art != "si_art":
+            q["art"] = str(art)
+    elif medium == "atelier_edition":
+        q["section"] = "atelier"
+        q["market"] = "editions"
+        chain = nft.get("chain_key") or nft.get("chain") or "avalanche"
+        if chain != "base":
+            q["chain"] = str(chain)
+        art = nft.get("atelier_art_type") or "gen_art"
+        if art and art != "si_art":
+            q["art"] = str(art)
     elif medium == "ai_art":
         q["section"] = "ai_art"
         q["ai"] = "evm"
@@ -897,13 +949,12 @@ def ensure_promo_entries(nfts: list[dict]) -> None:
             continue
         cid, tid = key
         stem = f"{tid:04d}"
-        for bucket, base in (
-            ("collections", idx.PUBLIC_BASE),
-            ("banners", idx.BANNER_BASE),
-        ):
+        for bucket in ("collections", "banners"):
             col = index.setdefault(bucket, {}).setdefault(cid, {})
             if col.get(stem):
                 continue
+            square_base, banner_base = collection_promo_bases(cid, index)
+            base = square_base if bucket == "collections" else banner_base
             size = idx.size_remote(cid, stem, base)
             if not size:
                 continue
@@ -949,7 +1000,25 @@ def promo_board_folder(nft: dict) -> str:
         or nft.get("source") == "salvor"
     ):
         return PHOTO_BOARD
+    atelier = atelier_board_cid(nft)
+    if atelier:
+        return atelier
     return cid
+
+
+def collection_promo_bases(cid: str, idx: dict) -> tuple[str, str]:
+    """(square promo base, banner base) for a board collection_id."""
+    if cid in {"avalanche_atelier_one", "avalanche_atelier_edition"}:
+        return ATELIER_PROMO_PUBLIC_BASE, ATELIER_BANNER_PUBLIC_BASE
+    hosts = idx.get("hosts") or {}
+    if cid in hosts:
+        h = hosts[cid]
+        square = (h.get("base") or PROMO_PUBLIC_BASE).rstrip("/")
+        banner = (h.get("banner_base") or PROMO_BANNER_PUBLIC_BASE).rstrip("/")
+        return square, banner
+    square = (idx.get("base") or PROMO_PUBLIC_BASE).rstrip("/")
+    banner = (idx.get("banner_base") or PROMO_BANNER_PUBLIC_BASE).rstrip("/")
+    return square, banner
 
 
 def promo_board_key(nft: dict) -> tuple[str, int] | None:
@@ -979,7 +1048,7 @@ def promo_board(nft: dict) -> dict | None:
     if not entry:
         return None
     width, height, sha = entry
-    base = (idx.get("base") or PROMO_PUBLIC_BASE).rstrip("/")
+    base, _banner_base = collection_promo_bases(cid, idx)
     return {
         "url": f"{base}/{cid}/{tid:04d}.jpg?v={sha[:8]}",
         "width": int(width),
@@ -1012,7 +1081,7 @@ def promo_banner(nft: dict) -> dict | None:
     if not entry:
         return None
     width, height, sha = entry
-    base = (idx.get("banner_base") or PROMO_BANNER_PUBLIC_BASE).rstrip("/")
+    _square_base, base = collection_promo_bases(cid, idx)
     return {
         "url": f"{base}/{cid}/{tid:04d}.jpg?v={sha[:8]}",
         "width": int(width),
@@ -1113,6 +1182,79 @@ def share_page_html(
 """
 
 
+def atelier_fallback_image(nft: dict) -> tuple[str, int, int] | None:
+    url = (nft.get("view_url") or nft.get("image_url") or "").strip()
+    if not url.startswith(("http://", "https://")):
+        return None
+    # WebP previews — omit width/height when unknown.
+    return url, 0, 0
+
+
+def atelier_share_og_image(nft: dict, base_url: str, og_version: str) -> tuple[str, int, int, str]:
+    """Atelier share pages prefer horizontal promo banners, else atelier-assets preview."""
+    banner = promo_banner(nft)
+    if banner:
+        return banner["url"], banner["width"], banner["height"], "banner"
+    fallback = atelier_fallback_image(nft)
+    if fallback:
+        url, w, h = fallback
+        return url, w, h, "preview"
+    return site_og_image_url(base_url, og_version), WIDTH, HEIGHT, "site"
+
+
+def render_atelier_share_html(
+    nft: dict,
+    info: dict,
+    base_url: str,
+    og_version: str,
+) -> str:
+    """Share landing for Atelier One / Edition — banner og:image when published."""
+    artwork_title = nft_artwork_title(nft)
+    collection = nft_collection_name(nft, info)
+    price_text, price_hint = format_share_price(nft, info)
+    rel_path = share_path_for_nft(nft)
+    share_url = f"{base_url}/{rel_path}"
+    og_image, og_w, og_h, _kind = atelier_share_og_image(nft, base_url, og_version)
+    gallery_url = gallery_deep_link(nft, base_url)
+    title = f"{artwork_title} | Jack Beatnic Gallery"
+    description = f"{price_text} · {collection} — {price_hint}"
+    image_path = og_image.lower().split("?", 1)[0]
+    image_type = "image/jpeg" if image_path.endswith(".jpg") else "image/webp"
+    og_w_attr = f'\n    <meta property="og:image:width" content="{og_w}">' if og_w else ""
+    og_h_attr = f'\n    <meta property="og:image:height" content="{og_h}">' if og_h else ""
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{html.escape(description)}">
+    <title>{html.escape(title)}</title>
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{html.escape(share_url)}">
+    <meta property="og:title" content="{html.escape(title)}">
+    <meta property="og:description" content="{html.escape(description)}">
+    <meta property="og:image" content="{html.escape(og_image)}">
+    <meta property="og:image:secure_url" content="{html.escape(og_image)}">
+    <meta property="og:image:type" content="{image_type}">{og_w_attr}{og_h_attr}
+    <meta property="og:image:alt" content="{html.escape(title)}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="{html.escape(info.get('twitter_handle') or '@JackBeatnicSI')}">
+    <meta name="twitter:title" content="{html.escape(title)}">
+    <meta name="twitter:description" content="{html.escape(description)}">
+    <meta name="twitter:image" content="{html.escape(og_image)}">
+    <meta name="twitter:image:alt" content="{html.escape(title)}">
+    <link rel="canonical" href="{html.escape(share_url)}">
+    <script>location.replace({json.dumps(gallery_url)});</script>
+    <link rel="stylesheet" href="/css/redesign-pages.css?v=20261001">
+</head>
+<body>
+    <p><a href="{html.escape(gallery_url)}">Open in Jack Beatnic Gallery</a></p>
+</body>
+</html>
+"""
+
+
 def legacy_redirect_html(target_url: str) -> str:
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -1130,12 +1272,60 @@ def legacy_redirect_html(target_url: str) -> str:
 """
 
 
+def atelier_collection_info() -> dict:
+    if ATELIER_GALLERY_JSON.is_file():
+        doc = json.loads(ATELIER_GALLERY_JSON.read_text(encoding="utf-8"))
+        if isinstance(doc, dict) and doc.get("collection_info"):
+            return doc["collection_info"]
+    return {"site_url": "https://jackbeatnic.art/", "twitter_handle": "@JackBeatnicSI"}
+
+
+def generate_atelier_share_pages(
+    *,
+    token_ids: set[int] | None = None,
+    output_root: Path | None = None,
+    promo_index_path: Path | None = None,
+    atelier_gallery_path: Path | None = None,
+) -> list[Path]:
+    """Write nft/avalanche-atelier-{one,edition}/<id>.html for the Atelier catalog."""
+    global _PROMO_INDEX
+    gallery_path = atelier_gallery_path or ATELIER_GALLERY_JSON
+    if not gallery_path.is_file():
+        print(f"[atelier] missing {gallery_path.name}")
+        return []
+    if promo_index_path and promo_index_path.is_file():
+        _PROMO_INDEX = json.loads(promo_index_path.read_text(encoding="utf-8"))
+    doc = json.loads(gallery_path.read_text(encoding="utf-8"))
+    nfts = nfts_from_json_file(gallery_path)
+    info = atelier_collection_info()
+    base_url = site_base_url(info)
+    og_version = info.get("og_cache_version") or og_cache_version()
+    root = output_root or ROOT
+    written: list[Path] = []
+    for nft in nfts:
+        if not is_atelier_nft(nft):
+            continue
+        tid = token_id_int(nft)
+        if tid is None:
+            continue
+        if token_ids is not None and tid not in token_ids:
+            continue
+        rel = share_path_for_nft(nft)
+        out = root / rel
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(render_atelier_share_html(nft, info, base_url, og_version), encoding="utf-8")
+        written.append(out)
+    print(f"[atelier] wrote {len(written)} share page(s)")
+    return written
+
+
 def generate_share_pages(
     data: dict,
     token_ids: set[int] | None = None,
     output_dir: Path = NFT_PAGES_DIR,
     nfts: list[dict] | None = None,
     cleanup_stale: bool = True,
+    output_root: Path | None = None,
 ) -> list[Path]:
     info = data["collection_info"]
     base_url = site_base_url(info)
@@ -1147,6 +1337,8 @@ def generate_share_pages(
         ensure_promo_entries(
             [n for n in nfts if token_id_int(n) is not None and token_id_int(n) in token_ids]
         )
+    page_root = output_root or ROOT
+    output_dir = page_root / "nft" if output_root else output_dir
     output_dir.mkdir(parents=True, exist_ok=True)
     written: list[Path] = []
     active_paths: set[Path] = set()
@@ -1169,14 +1361,19 @@ def generate_share_pages(
             continue
 
         rel = share_path_for_nft(nft)
-        out = ROOT / rel
+        out = page_root / rel
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(share_page_html(nft, info, base_url, og_version), encoding="utf-8")
+        page_html = (
+            render_atelier_share_html(nft, info, base_url, og_version)
+            if is_atelier_nft(nft)
+            else share_page_html(nft, info, base_url, og_version)
+        )
+        out.write_text(page_html, encoding="utf-8")
         written.append(out)
         active_paths.add(out.resolve())
         # Arena variant (banner og:image) only when the banner is published.
         if promo_banner(nft):
-            out_a = ROOT / arena_share_path_for_nft(nft)
+            out_a = page_root / arena_share_path_for_nft(nft)
             out_a.write_text(share_page_html(nft, info, base_url, og_version, arena=True), encoding="utf-8")
             written.append(out_a)
             active_paths.add(out_a.resolve())
@@ -1206,7 +1403,7 @@ def generate_share_pages(
             for stale in sub.glob("*.html"):
                 if stale.resolve() not in active_paths:
                     stale.unlink()
-                    print(f"[page] Removed stale: {stale.relative_to(ROOT)}")
+                    print(f"[page] Removed stale: {stale.relative_to(page_root)}")
             if not any(sub.iterdir()):
                 sub.rmdir()
 
@@ -1306,6 +1503,35 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         "--chain",
         help="Only this chain (e.g. xrpl). Does not delete other collections' landings.",
     )
+    parser.add_argument(
+        "--pages-dir",
+        type=Path,
+        default=None,
+        help="Write nft/*.html under this directory (default: site root).",
+    )
+    parser.add_argument(
+        "--atelier-only",
+        action="store_true",
+        help="Only Atelier share pages from atelier_gallery.json.",
+    )
+    parser.add_argument(
+        "--atelier-single",
+        type=int,
+        default=None,
+        help="With --atelier-only, only this token_id.",
+    )
+    parser.add_argument(
+        "--promo-index",
+        type=Path,
+        default=None,
+        help="Optional promo_boards.json path (Atelier tests / kasa-worker).",
+    )
+    parser.add_argument(
+        "--atelier-gallery",
+        type=Path,
+        default=None,
+        help="Optional atelier_gallery.json path (default: site atelier_gallery.json).",
+    )
     return parser.parse_args(argv)
 
 
@@ -1341,6 +1567,16 @@ def main(argv: list[str] | None = None) -> int:
     collection_filter = (getattr(args, "collection", None) or "").strip() or None
     subset = bool(token_ids or chain or collection_filter)
 
+    if args.atelier_only:
+        tokens = {args.atelier_single} if args.atelier_single is not None else None
+        generate_atelier_share_pages(
+            token_ids=tokens,
+            output_root=args.pages_dir,
+            promo_index_path=args.promo_index,
+            atelier_gallery_path=args.atelier_gallery,
+        )
+        return 0
+
     if args.site_only:
         data = load_gallery()
         version = stamp_gallery_meta(data)
@@ -1358,6 +1594,7 @@ def main(argv: list[str] | None = None) -> int:
             token_ids=token_ids,
             nfts=nfts,
             cleanup_stale=not subset,
+            output_root=args.pages_dir,
         )
         if not args.no_gallery_json:
             save_gallery(data)

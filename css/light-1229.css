@@ -1,7 +1,7 @@
 /* Light batch 2026-12-29 — airy gallery chrome.
    Loaded after css/air-1228.css.
-   Index hero artwork stays the current NS #1. Light hero studies live on
-   demo-hero-c1.html, demo-hero-c2.html, and demo-hero-c3.html. */
+   Homepage hero is C2: spruce, mountain, and blue-circle drawing on white.
+   Comparison studies stay on demo-hero-c1.html, demo-hero-c2.html, and demo-hero-c3.html. */
 
 :root {
     --lt-bg: #ffffff;
@@ -354,49 +354,49 @@
     }
 }
 
-/* Light hero studies. Index keeps the current hero. */
-.hero-demo .hero.hero--a {
+/* Light hero: homepage C2 and the comparison studies. */
+:is(.hero-demo, .hero-c2) .hero.hero--a {
     align-items: flex-start;
     color: var(--lt-fg);
     background-color: #ffffff;
     background-attachment: scroll;
 }
 
-.hero-demo .hero--a .hero-a__inner {
+:is(.hero-demo, .hero-c2) .hero--a .hero-a__inner {
     padding-top: 108px;
     padding-bottom: 28px;
 }
 
-.hero-demo .hero--a .hero-a__veil {
+:is(.hero-demo, .hero-c2) .hero--a .hero-a__veil {
     background: none;
 }
 
-.hero-demo .hero--a .hero-a__title,
-.hero-demo .hero--a .hero-a__lead {
+:is(.hero-demo, .hero-c2) .hero--a .hero-a__title,
+:is(.hero-demo, .hero-c2) .hero--a .hero-a__lead {
     color: var(--lt-fg);
     text-shadow: none;
 }
 
-.hero-demo .hero--a .hero-a__lead {
+:is(.hero-demo, .hero-c2) .hero--a .hero-a__lead {
     color: #0f1419;
 }
 
-.hero-demo .hero-a-band {
+:is(.hero-demo, .hero-c2) .hero-a-band {
     background: rgba(255, 255, 255, 0.72);
     border-top: 1px solid var(--lt-line);
     -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px);
 }
 
-.hero-demo.home-hero-a .site-header--overlay:not(.is-solid):not(.is-menu-open),
-.hero-demo.home-hero-a .site-header--overlay.is-solid:not(.is-menu-open) {
+:is(.hero-demo, .hero-c2).home-hero-a .site-header--overlay:not(.is-solid):not(.is-menu-open),
+:is(.hero-demo, .hero-c2).home-hero-a .site-header--overlay.is-solid:not(.is-menu-open) {
     background: var(--lt-header);
     border-bottom: 1px solid var(--lt-line);
     -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px);
 }
 
-.hero-demo.home-hero-a .site-header--overlay:not(.is-menu-open) :is(.site-nav a, .site-nav a.is-active, .site-nav__tip, .shop-chip, .featured-chip, .artist-subtitle, .nav-toggle) {
+:is(.hero-demo, .hero-c2).home-hero-a .site-header--overlay:not(.is-menu-open) :is(.site-nav a, .site-nav a.is-active, .site-nav__tip, .shop-chip, .featured-chip, .artist-subtitle, .nav-toggle) {
     color: #0f1419;
     text-shadow: none;
 }
@@ -404,16 +404,16 @@
 /* Light demo header keeps the dark ink signature, including after scroll.
    The picture logo can swap to pale ice ink in dark mode, and the dark-hero
    drop shadow reads as a gray smudge on white. */
-.hero-demo.home-hero-a .signature-logo-wrap picture {
+:is(.hero-demo, .hero-c2).home-hero-a .signature-logo-wrap picture {
     opacity: 0;
 }
 
-.hero-demo.gallery-protected.home-hero-a .signature-logo--onhero {
+:is(.hero-demo, .hero-c2).gallery-protected.home-hero-a .signature-logo--onhero {
     opacity: 1;
     filter: none;
 }
 
-.hero-demo .site-brand:hover .signature-logo-wrap {
+:is(.hero-demo, .hero-c2) .site-brand:hover .signature-logo-wrap {
     filter: none;
 }
 
@@ -424,7 +424,7 @@
     background-size: min(420px, 46vw) auto;
 }
 
-.hero-demo--c2 .hero.hero--a {
+:is(.hero-demo--c2, .hero-c2) .hero.hero--a {
     background-image: url('../assets/hero-c2-2560.jpg');
     background-repeat: no-repeat;
     background-position: center bottom;
@@ -432,7 +432,7 @@
 }
 
 @media (min-width: 769px) {
-    .hero-demo--c2 .hero--a .hero-a__inner {
+    :is(.hero-demo--c2, .hero-c2) .hero--a .hero-a__inner {
         padding-left: max(72px, 16vw);
     }
 }
@@ -452,7 +452,7 @@
 }
 
 @media (max-width: 768px) {
-    .hero-demo .hero--a .hero-a__inner {
+    :is(.hero-demo, .hero-c2) .hero--a .hero-a__inner {
         padding-top: 84px;
     }
 
@@ -465,7 +465,7 @@
         padding-bottom: 46vw;
     }
 
-    .hero-demo--c2 .hero.hero--a {
+    :is(.hero-demo--c2, .hero-c2) .hero.hero--a {
         background-image: url('../assets/hero-c2-1280.jpg');
         background-size: min(100vw, 1280px) auto;
     }
@@ -489,17 +489,17 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    .hero-demo .hero.hero--a,
-    .hero-demo .hero-a-band {
+    :is(.hero-demo, .hero-c2) .hero.hero--a,
+    :is(.hero-demo, .hero-c2) .hero-a-band {
         background-color: #ffffff;
         color: #0f1419;
     }
 
-    .hero-demo .hero--a .hero-a__title {
+    :is(.hero-demo, .hero-c2) .hero--a .hero-a__title {
         color: #0f1419;
     }
 
-    .hero-demo .hero--a .hero-a__lead {
+    :is(.hero-demo, .hero-c2) .hero--a .hero-a__lead {
         color: #536471;
     }
 }

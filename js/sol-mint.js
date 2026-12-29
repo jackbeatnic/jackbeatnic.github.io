@@ -314,6 +314,7 @@ const SolMint = (() => {
         modal.className = 'shop-modal'; modal.hidden = true; modal.setAttribute('role', 'dialog'); modal.setAttribute('aria-modal', 'true');
         modal.innerHTML = `<div class="shop-modal__backdrop" data-close></div><div class="shop-modal__dialog">
 <button type="button" class="shop-modal__close" data-close aria-label="Close">×</button>
+<p class="shop-modal__kicker">Solana</p>
 <h2 class="shop-modal__title">Mint on Solana <span class="sol-net" hidden></span></h2>
 <p class="shop-modal__lead">A Solana edition of this work in the <b>Nature &amp; Flowers</b> collection, minted straight to your wallet in one transaction.</p>
 <div style="display:flex;gap:.7rem;align-items:center"><img class="shop-modal__thumb sol-thumb" alt="" width="56" height="56" referrerpolicy="no-referrer">

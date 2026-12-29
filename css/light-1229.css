@@ -401,12 +401,20 @@
     text-shadow: none;
 }
 
-.hero-demo .signature-logo-wrap picture {
-    opacity: 1;
+/* Light demo header keeps the dark ink signature, including after scroll.
+   The picture logo can swap to pale ice ink in dark mode, and the dark-hero
+   drop shadow reads as a gray smudge on white. */
+.hero-demo.home-hero-a .signature-logo-wrap picture {
+    opacity: 0;
 }
 
-.hero-demo .signature-logo--onhero {
-    opacity: 0;
+.hero-demo.gallery-protected.home-hero-a .signature-logo--onhero {
+    opacity: 1;
+    filter: none;
+}
+
+.hero-demo .site-brand:hover .signature-logo-wrap {
+    filter: none;
 }
 
 .hero-demo--c1 .hero.hero--a {

@@ -375,7 +375,9 @@ const GallerySections = (() => {
     }
 
     function defaultMarketArtType() {
-        return atelierCfg()?.default_art_type || 'si_art';
+        // Landing view is Fixed Price on Avalanche. Those works are Gen Art.
+        // The catalog default stays unread so a no-parameter Atelier link is not empty.
+        return 'gen_art';
     }
 
     function resolveAtelierArtType(nft) {
@@ -696,6 +698,7 @@ const GallerySections = (() => {
             currentMarketKind = market || ((section === 'auctions' || section === 'studio_market') ? 'auctions' : 'fixed_price');
             currentMarketChain = chain || 'avalanche';
             currentMarketArtType = art || defaultMarketArtType();
+            if (!art) normalizeMarketArtType();
         } else {
             currentMarketKind = 'fixed_price';
             currentMarketChain = 'avalanche';
@@ -787,6 +790,7 @@ const GallerySections = (() => {
             currentMarketKind = 'fixed_price';
             currentMarketChain = 'avalanche';
             currentMarketArtType = defaultMarketArtType();
+            normalizeMarketArtType();
         }
         syncNavUi();
         writeUrl();

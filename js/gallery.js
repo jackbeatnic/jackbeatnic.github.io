@@ -2317,11 +2317,12 @@ const Gallery = (() => {
                 GallerySections.isAtelierSection() &&
                 !(
                     GallerySections.getMarketKind() === 'fixed_price' &&
-                    GallerySections.getMarketChain() === 'avalanche'
+                    GallerySections.getMarketChain() === 'avalanche' &&
+                    GallerySections.getMarketArtType() === 'gen_art'
                 )
             ) {
                 container.innerHTML +=
-                    '<p class="gallery-empty"><a href="?section=atelier&amp;market=fixed_price&amp;chain=avalanche">Fixed price · Avalanche</a></p>';
+                    '<p class="gallery-empty"><a href="?section=atelier">Fixed price · Avalanche · Gen Art</a></p>';
             }
             // Keep the empty grid tall enough that About/Marketplaces does not
             // jump into the viewport (felt like an accidental #anchor jump).
@@ -2956,19 +2957,7 @@ const Gallery = (() => {
         };
         btn?.addEventListener('click', toTop);
         fab?.addEventListener('click', toTop);
-        // Tap the signature / brand in the top bar → back to top.
-        if (brand) {
-            brand.setAttribute('role', 'link');
-            brand.setAttribute('tabindex', '0');
-            brand.setAttribute('aria-label', 'Jack Beatnic — back to top');
-            brand.addEventListener('click', toTop);
-            brand.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    toTop();
-                }
-            });
-        }
+        // The signature is a home link. Back to top stays on the Top control.
         window.addEventListener('scroll', sync, { passive: true });
         sync();
     }

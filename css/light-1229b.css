@@ -381,6 +381,22 @@
     }
 }
 
+/* Card sale names stay whole. A longer price wraps instead of cutting the name. */
+.gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta {
+    flex-wrap: wrap;
+}
+.gallery-protected .nft-card__actions--priced .cta__label {
+    flex: 0 0 auto;
+    max-width: 100%;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: nowrap;
+}
+.gallery-protected .nft-card__actions .btn.sol-chip {
+    padding-left: 0;
+    border-left: 0;
+}
+
 @media (prefers-color-scheme: dark) {
     .gallery-protected .nft-card,
     .gallery-protected .nft-image-wrap {

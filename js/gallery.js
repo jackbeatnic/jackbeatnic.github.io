@@ -1503,10 +1503,10 @@ const Gallery = (() => {
                     shop: {
                         label: 'Shop',
                         label_short: 'Shop',
-                        explore_title: 'Studio Shop',
+                        explore_title: 'Studio · Shop',
                         empty_message:
                             'No live studio offers right now.',
-                        promo_eyebrow: 'Studio Shop',
+                        promo_eyebrow: 'Studio · Shop',
                         promo_lead:
                             'Pay with your wallet. The work comes to that wallet.',
                         ...(mainSections.shop || {}),
@@ -1837,7 +1837,7 @@ const Gallery = (() => {
         if (GallerySections.getCurrentSection() === 'shop') {
             const meta = GallerySections.getSectionMeta();
             el.hidden = false;
-            if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'Studio Shop';
+            if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'Studio · Shop';
             if (leadEl) {
                 leadEl.textContent = 'Pay with your wallet. The work comes to that wallet.';
             }

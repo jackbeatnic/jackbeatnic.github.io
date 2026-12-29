@@ -499,10 +499,10 @@ const GallerySections = (() => {
             site.sections.shop = {
                 label: 'Shop',
                 label_short: 'Shop',
-                explore_title: 'Studio Shop',
+                explore_title: 'Studio · Shop',
                 empty_message:
                     'No live studio-shop works right now.',
-                promo_eyebrow: 'Studio Shop',
+                promo_eyebrow: 'Studio · Shop',
                 promo_lead:
                     'Pay with your wallet. The work comes to that wallet.',
             };

@@ -326,8 +326,41 @@
 }
 
 @media (max-width: 768px) {
-    .gallery-protected .site-header.is-menu-open .site-nav__home {
-        display: inline-flex;
+    .gallery-protected .site-header.is-menu-open .header-chips,
+    .gallery-protected .site-header.is-menu-open .site-nav {
+        display: contents;
+    }
+
+    .gallery-protected .site-header.is-menu-open .site-nav__home,
+    .gallery-protected .site-header.is-menu-open .site-nav > a,
+    .gallery-protected .site-header.is-menu-open .site-nav > .site-nav__tip,
+    .gallery-protected .site-header.is-menu-open .header-chips > * {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 48px;
+        padding: 12px 0;
+        border-bottom: 1px solid rgba(15, 20, 25, 0.08);
+        font-size: 16px;
+        color: #0f1419;
+        text-align: left;
+        justify-content: flex-start;
+    }
+
+    .gallery-protected .site-header.is-menu-open .site-nav__home { order: 1; }
+    .gallery-protected .site-header.is-menu-open .site-nav > a[data-section="ai_art"] { order: 2; }
+    .gallery-protected .site-header.is-menu-open .site-nav > a[data-section="photography"] { order: 3; }
+    .gallery-protected .site-header.is-menu-open .shop-chip { order: 4; }
+    .gallery-protected .site-header.is-menu-open .site-nav > a[data-section="atelier"] { order: 5; }
+    .gallery-protected .site-header.is-menu-open .site-nav > a[href="#about"] { order: 6; }
+    .gallery-protected .site-header.is-menu-open .site-nav__tip { order: 7; }
+    .gallery-protected .site-header.is-menu-open .featured-chip { order: 8; }
+    .gallery-protected .site-header.is-menu-open .back-to-top { order: 9; }
+
+    .gallery-protected .site-header.is-menu-open .header-chips > [hidden],
+    .gallery-protected .site-header.is-menu-open .header-chips > .back-to-top:not(.is-visible),
+    .gallery-protected .site-header.is-menu-open .featured-chip[hidden] {
+        display: none;
     }
 }
 

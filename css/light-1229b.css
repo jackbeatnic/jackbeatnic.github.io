@@ -1,0 +1,352 @@
+/* Square follow-up, 2026-12-29.
+   Loaded after css/light-1229.css.
+   Hero, header, type, and color stay as the accepted light batch.
+   XRPL mint window is the model and is left unchanged.
+   Sui mint window changes only the Buy button. */
+
+/* Zero radius, except naturally round marks.
+   XRPL stays as it is. Sui keeps its panel; only Buy is squared. */
+.gallery-protected *,
+.gallery-protected *::before,
+.gallery-protected *::after {
+    border-radius: 0;
+}
+
+.gallery-protected .nft-like,
+.gallery-protected .nft-save,
+.gallery-protected .nft-share,
+.gallery-protected .nft-tip,
+.gallery-protected .color-dot,
+.gallery-protected .featured-chip__dot,
+.gallery-protected .scroll-top-fab,
+.gallery-protected .library-mark--featured::before,
+.gallery-protected .featured-chip::before {
+    border-radius: 50%;
+}
+
+.gallery-protected #xrpl-mint-modal .shop-modal__dialog,
+.gallery-protected #sui-mint-modal .shop-modal__dialog {
+    border-radius: 16px;
+}
+
+.gallery-protected #sui-mint-buy {
+    border-radius: 0;
+}
+
+/* Cards: image on white, one line under the card, one line above the purchase row. */
+.gallery-protected .nft-card,
+.gallery-protected .nft-card:hover {
+    background: #ffffff;
+    border: 0;
+    border-bottom: 1px solid rgba(15, 20, 25, 0.08);
+    box-shadow: none;
+    transform: none;
+    overflow: visible;
+}
+
+.gallery-protected .nft-card:hover {
+    background: rgba(15, 20, 25, 0.03);
+    border-bottom-color: rgba(15, 20, 25, 0.16);
+}
+
+.gallery-protected .nft-image-wrap,
+.gallery-protected .nft-card:hover .nft-image-wrap {
+    background: #ffffff;
+    border: 0;
+    box-shadow: none;
+}
+
+.gallery-protected .nft-card__view {
+    border: 0;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: none;
+}
+
+.gallery-protected .nft-card__body {
+    padding: 12px 14px 0;
+}
+
+.gallery-protected .nft-card__actions,
+.gallery-protected .nft-card__actions.nft-card__actions--priced {
+    margin: 10px -14px 0;
+    padding: 0;
+    border-top: 1px solid rgba(15, 20, 25, 0.08);
+    gap: 0;
+}
+
+.gallery-protected .nft-card__actions .btn:not(.sol-chip),
+.gallery-protected .nft-card__actions .btn--primary:not(.sol-chip),
+.gallery-protected .nft-card__actions .btn--ghost:not(.sol-chip),
+.gallery-protected .nft-card__actions .btn--block:not(.sol-chip),
+.gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 40px;
+    margin: 0;
+    padding: 0 14px;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #0b6aa8;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.gallery-protected .nft-card__actions .btn:not(.sol-chip) + .btn:not(.sol-chip),
+.gallery-protected .nft-card__actions .cta + .cta {
+    border-top: 1px solid rgba(15, 20, 25, 0.08);
+}
+
+.gallery-protected .nft-card__actions .btn:not(.sol-chip):hover,
+.gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta:hover {
+    background: rgba(29, 155, 240, 0.06);
+    border-color: transparent;
+    color: #0b6aa8;
+}
+
+.gallery-protected .nft-card__actions--priced .btn.cta:hover .cta__label,
+.gallery-protected .nft-card__actions--priced .btn.cta:hover .cta__arrow {
+    color: #0b6aa8;
+}
+
+.gallery-protected .nft-card__actions--priced .cta__price {
+    color: #0b5c3a;
+}
+
+/* Filters, chips, search, dropdowns, network tabs. */
+.gallery-protected .filter-tag,
+.gallery-protected .filters__reset,
+.gallery-protected .shop-chip,
+.gallery-protected .featured-chip,
+.gallery-protected .back-to-top,
+.gallery-protected .gallery-more,
+.gallery-protected .filters__mood-toggle,
+.gallery-protected .section-subnav__tab,
+.gallery-protected .section-subnav__select,
+.gallery-protected .filters-search,
+.gallery-protected .filters__select {
+    box-shadow: none;
+}
+
+.gallery-protected .filter-tag {
+    border: 0;
+    border-bottom: 1px solid rgba(15, 20, 25, 0.08);
+    background: transparent;
+}
+
+.gallery-protected .filter-tag:hover,
+.gallery-protected .filter-tag.is-active,
+.gallery-protected .filter-tag[aria-pressed="true"] {
+    background: rgba(15, 20, 25, 0.03);
+    border-bottom-color: rgba(15, 20, 25, 0.16);
+}
+
+.gallery-protected .filters-search,
+.gallery-protected .filters__select,
+.gallery-protected .section-subnav__select {
+    border: 0;
+    border-bottom: 1px solid rgba(15, 20, 25, 0.08);
+    background: transparent;
+}
+
+.gallery-protected .share-popover {
+    border: 1px solid rgba(15, 20, 25, 0.08);
+    box-shadow: none;
+}
+
+.gallery-protected .lightbox__image {
+    box-shadow: none;
+}
+
+/* Purchase and mint windows other than XRPL.
+   Sui keeps its current panel; only Buy is restyled below. */
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__backdrop,
+.gallery-protected .tip-modal__backdrop {
+    background: rgba(255, 255, 255, 0.62);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__dialog,
+.gallery-protected .tip-modal__dialog {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(15, 20, 25, 0.08);
+    box-shadow: none;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__kicker,
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__facts dt,
+.gallery-protected .tip-wallet__label,
+.gallery-protected .tip-modal__names-label {
+    color: #536471;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__price,
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .sol-price,
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) #shop-modal-amount {
+    color: #0b5c3a;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__item,
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__manual,
+.gallery-protected .tip-wallet {
+    border-color: rgba(15, 20, 25, 0.08);
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__pay .btn--primary,
+.gallery-protected #sui-mint-buy {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 0 16px;
+    border: 0;
+    background: #0b6aa8;
+    color: #ffffff;
+    text-transform: none;
+    letter-spacing: 0;
+    box-shadow: none;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__pay .btn--primary:hover,
+.gallery-protected #sui-mint-buy:hover {
+    background: #095a8f;
+    color: #ffffff;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__pay .btn--ghost,
+.gallery-protected .sol-wallets .btn,
+.gallery-protected .sol-wallets a.btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 100%;
+    min-height: 46px;
+    margin: 0;
+    padding: 0 12px 0 10px;
+    border: 0;
+    border-bottom: 1px solid rgba(15, 20, 25, 0.08);
+    border-left: 3px solid rgba(29, 155, 240, 0.28);
+    background: #ffffff;
+    color: #0f1419;
+    text-align: left;
+    text-transform: none;
+    letter-spacing: 0;
+    box-shadow: none;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__pay .btn--ghost::after,
+.gallery-protected .sol-wallets .btn::after,
+.gallery-protected .sol-wallets a.btn::after {
+    content: "→";
+    margin-left: auto;
+    color: #1d9bf0;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__pay .btn--ghost:hover,
+.gallery-protected .sol-wallets .btn:hover,
+.gallery-protected .sol-wallets a.btn:hover {
+    border-left-color: #1d9bf0;
+    background: #ffffff;
+    color: #0b6aa8;
+}
+
+.gallery-protected .sol-wallets {
+    display: grid;
+    gap: 0;
+    margin: 12px 0 0;
+}
+
+.gallery-protected .sol-wallets img {
+    width: 20px;
+    height: 20px;
+}
+
+.gallery-protected .sol-cur {
+    display: flex;
+    gap: 16px;
+    margin: 8px 0 4px;
+    border-bottom: 1px solid rgba(15, 20, 25, 0.08);
+}
+
+.gallery-protected .sol-cur .btn {
+    min-height: 36px;
+    padding: 0;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: #536471;
+    text-transform: none;
+    letter-spacing: 0;
+    box-shadow: none;
+}
+
+.gallery-protected .sol-cur .btn[aria-pressed="true"] {
+    border-bottom-color: #1d9bf0;
+    color: #0f1419;
+    outline: none;
+}
+
+.gallery-protected .sol-net {
+    border: 1px solid #0b5c3a;
+    background: transparent;
+    color: #0b5c3a;
+    padding: 0 6px;
+}
+
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__manual summary,
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__terms a,
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__manual .btn,
+.gallery-protected .tip-modal .btn--ghost {
+    border: 0;
+    background: transparent;
+    color: #0b6aa8;
+    text-transform: none;
+    letter-spacing: 0;
+    box-shadow: none;
+}
+
+.gallery-protected .gallery-empty a {
+    color: #0b6aa8;
+}
+
+@media (max-width: 768px) {
+    .gallery-protected .nft-card__body {
+        padding: 12px 12px 0;
+    }
+
+    .gallery-protected .nft-card__actions,
+    .gallery-protected .nft-card__actions.nft-card__actions--priced {
+        margin-left: -12px;
+        margin-right: -12px;
+    }
+
+    .gallery-protected .nft-card__actions .btn:not(.sol-chip),
+    .gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta {
+        padding: 0 12px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .gallery-protected .nft-card,
+    .gallery-protected .nft-image-wrap {
+        background: #0f1419;
+    }
+
+    .gallery-protected .nft-card:hover {
+        background: rgba(231, 233, 234, 0.06);
+    }
+
+    .gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__dialog,
+    .gallery-protected .tip-modal__dialog,
+    .gallery-protected .sol-wallets .btn,
+    .gallery-protected .sol-wallets a.btn {
+        background: rgba(15, 20, 25, 0.92);
+        color: #e7e9ea;
+    }
+}

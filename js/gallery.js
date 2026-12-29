@@ -2313,6 +2313,16 @@ const Gallery = (() => {
                 msg = 'No works match the selected filters.';
             }
             container.innerHTML = `<p class="gallery-empty">${escapeHtml(msg)}</p>`;
+            if (
+                GallerySections.isAtelierSection() &&
+                !(
+                    GallerySections.getMarketKind() === 'fixed_price' &&
+                    GallerySections.getMarketChain() === 'avalanche'
+                )
+            ) {
+                container.innerHTML +=
+                    '<p class="gallery-empty"><a href="?section=atelier&amp;market=fixed_price&amp;chain=avalanche">Fixed price · Avalanche</a></p>';
+            }
             // Keep the empty grid tall enough that About/Marketplaces does not
             // jump into the viewport (felt like an accidental #anchor jump).
             container.classList.add('gallery-grid--empty');

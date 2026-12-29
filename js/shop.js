@@ -159,7 +159,7 @@ const ShopCheckout = (() => {
         const provider = getInjectedProvider();
         if (!provider) {
             throw new Error(
-                'No browser wallet found. Install Core or MetaMask, or use WalletConnect, or copy the amount.',
+                'No browser wallet found. Install Core or MetaMask, or use WalletConnect.',
             );
         }
         const accounts = await provider.request({ method: 'eth_requestAccounts' });
@@ -188,7 +188,7 @@ const ShopCheckout = (() => {
         const projectId = await loadWalletConnectProjectId();
         if (!projectId) {
             throw new Error(
-                'WalletConnect is not configured yet. Use Core / MetaMask in this browser, or copy the amount.',
+                'WalletConnect is not configured yet. Use Core or MetaMask in this browser.',
             );
         }
         const { EthereumProvider } = await import(
@@ -250,8 +250,8 @@ const ShopCheckout = (() => {
         setPayBusy(true, walletConnect ? 'WalletConnect…' : 'Confirm in wallet…');
         setPayStatus(
             walletConnect
-                ? 'Scan, then confirm. Do not change the amount.'
-                : 'Confirm in your wallet. Do not change the amount.',
+                ? 'Scan, then confirm.'
+                : 'Confirm in your wallet.',
             'pending',
         );
         try {
@@ -265,7 +265,7 @@ const ShopCheckout = (() => {
                 statusEl.replaceChildren();
                 statusEl.appendChild(
                     document.createTextNode(
-                        `Sent from ${shortAddress(from)}. The NFT is sent in a second transaction to this wallet. `,
+                        `Sent. The NFT will follow to this wallet. `,
                     ),
                 );
                 const a = document.createElement('a');
@@ -276,7 +276,7 @@ const ShopCheckout = (() => {
                 statusEl.appendChild(a);
             } else {
                 setPayStatus(
-                    `Sent from ${shortAddress(from)}. The NFT is sent in a second transaction to this wallet.`,
+                    `Sent. The NFT will follow to this wallet.`,
                     'ok',
                 );
             }
@@ -286,7 +286,7 @@ const ShopCheckout = (() => {
                 setPayStatus('Cancelled in the wallet.', 'err');
             } else if (/cannot include data/i.test(msg)) {
                 setPayStatus(
-                    'MetaMask blocked a plain send with data. Confirm again — the shop now uses a contract call.',
+                    'Confirm again in your wallet.',
                     'err',
                 );
             } else {
@@ -391,8 +391,7 @@ const ShopCheckout = (() => {
                 amountHint.textContent = '';
             } else {
                 amountHint.hidden = false;
-                amountHint.textContent =
-                    'Tip is optional — choose any amount. Exact catalog price is only required for Pay with wallet.';
+                amountHint.textContent = 'Any amount.';
             }
         }
         if (addrEl) addrEl.textContent = addr || '—';
@@ -400,8 +399,8 @@ const ShopCheckout = (() => {
         if (fulfillEl) {
             fulfillEl.textContent =
                 fulfill === 'mint_on_demand'
-                    ? 'NFT is minted to the wallet you paid from.'
-                    : 'NFT arrives in a second transaction to that wallet.';
+                    ? 'Minted to the wallet you pay from.'
+                    : 'Sent to the wallet you pay from.';
         }
 
         if (banner) {
@@ -411,16 +410,16 @@ const ShopCheckout = (() => {
                     ? 'Coming soon. Do not send funds.'
                     : 'Not for sale. Do not send funds.';
             } else {
-                banner.hidden = false;
-                banner.classList.add('shop-modal__banner--ok');
-                banner.textContent = 'Pay with wallet uses the exact catalog amount.';
+                banner.hidden = true;
+                banner.classList.remove('shop-modal__banner--ok');
+                banner.textContent = '';
             }
         }
 
         if (lead) {
             lead.textContent = demo
                 ? 'This is a preview. Do not send funds.'
-                : 'Direct from the Studio. Pay with wallet or WalletConnect, confirm, then wait for the NFT.';
+                : 'Pay with your wallet. Leave the amount unchanged.';
         }
 
         const payBtn = modal.querySelector('#shop-pay-wallet');

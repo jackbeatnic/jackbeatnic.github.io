@@ -301,8 +301,7 @@ const GalleryFilters = (() => {
         if (note) {
             const showHint = shouldShowFiltersHint(nfts, ctx);
             note.hidden = !showHint;
-            note.textContent =
-                'Palette and mood filters work per EVM series (e.g. Nature Stories). Pick a series above.';
+            note.textContent = 'Pick a series to use palette and mood.';
         }
     }
 
@@ -346,6 +345,34 @@ const GalleryFilters = (() => {
             btn.addEventListener('click', () => toggleVibe(tag, btn));
             container.appendChild(btn);
         });
+        syncMoodToggle();
+    }
+
+    function syncMoodToggle() {
+        const container = document.getElementById('vibe-filters');
+        const toggle = document.getElementById('mood-toggle');
+        if (!container || !toggle) return;
+        const many = container.children.length > 18;
+        toggle.hidden = !many;
+        if (!many) {
+            container.classList.remove('is-collapsed');
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.textContent = 'Show moods';
+            return;
+        }
+        if (!toggle.dataset.bound) {
+            toggle.dataset.bound = '1';
+            toggle.addEventListener('click', () => {
+                const open = toggle.getAttribute('aria-expanded') === 'true';
+                toggle.setAttribute('aria-expanded', String(!open));
+                container.classList.toggle('is-collapsed', open);
+                toggle.textContent = open ? 'Show moods' : 'Hide moods';
+            });
+        }
+        if (toggle.getAttribute('aria-expanded') !== 'true') {
+            container.classList.add('is-collapsed');
+            toggle.textContent = 'Show moods';
+        }
     }
 
     function toggleColorFamily(familyId, btn) {
@@ -449,7 +476,10 @@ const GalleryFilters = (() => {
             el.classList.remove('is-active');
         });
         const savedBtn = document.getElementById('filter-saved');
-        if (savedBtn) savedBtn.classList.remove('is-active');
+        if (savedBtn) {
+            savedBtn.classList.remove('is-active');
+            savedBtn.setAttribute('aria-pressed', 'false');
+        }
         listedOnly = false;
         const listedBtn = document.getElementById('filter-listed');
         if (listedBtn) listedBtn.classList.remove('is-active');
@@ -497,6 +527,7 @@ const GalleryFilters = (() => {
             const on = !GalleryLikes.getSavedOnly();
             GalleryLikes.setSavedOnly(on);
             btn.classList.toggle('is-active', on);
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
             // Keep viewport on Explore — empty Saved list used to collapse the
             // grid and scroll the About/Marketplaces block into view.
             document.getElementById('explore')?.scrollIntoView({
@@ -519,7 +550,10 @@ const GalleryFilters = (() => {
             el.classList.remove('is-active');
         });
         const savedBtn = document.getElementById('filter-saved');
-        if (savedBtn) savedBtn.classList.remove('is-active');
+        if (savedBtn) {
+            savedBtn.classList.remove('is-active');
+            savedBtn.setAttribute('aria-pressed', 'false');
+        }
         listedOnly = false;
         const listedBtn = document.getElementById('filter-listed');
         if (listedBtn) listedBtn.classList.remove('is-active');

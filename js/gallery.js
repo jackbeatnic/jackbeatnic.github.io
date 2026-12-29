@@ -406,7 +406,13 @@ const Gallery = (() => {
                 </div>`;
         }
         if (isAtelierOne(nft) && !marketplaceUrl(nft)) {
-            return '';
+            const listed = nft.listing_status === 'For Sale' || nft.status === 'listed';
+            const price = listed ? `${nft.current_price_avax} AVAX` : '';
+            if (!listed || !hasPrice(nft.current_price_avax)) return '';
+            return `
+                <div class="nft-card__actions nft-card__actions--priced">
+                    <button type="button" class="btn btn--primary btn--block atelier-buy cta">${ctaInner('Collect', price)}</button>
+                </div>`;
         }
         const rawUrl = marketplaceUrl(nft);
         if (!rawUrl) {
@@ -451,6 +457,9 @@ const Gallery = (() => {
     /** Card has its prices on the buttons: the separate price line is not shown. */
     function pricesOnButtons(nft) {
         if (studioShopReady(nft)) return true;
+        if (isAtelierOne(nft) && (nft.listing_status === 'For Sale' || nft.status === 'listed') && hasPrice(nft.current_price_avax)) {
+            return true;
+        }
         if (isLaunchpadMint(nft) && typeof SuiMint !== 'undefined' && SuiMint.isLive()) return true;
         if (resolveDualMarketplaces(nft) || canXrplMintCopy(nft)) return false;
         return Boolean(marketplaceUrl(nft)) && Boolean(singleTiedCta(nft));
@@ -1486,9 +1495,9 @@ const Gallery = (() => {
                     featured: {
                         label: 'Featured',
                         label_short: 'Featured',
-                        explore_title: 'Featured · promo (Avalanche, Sui, …)',
+                        explore_title: 'Featured',
                         empty_message:
-                            'No active promos right now — check back soon.',
+                            'No featured works right now.',
                         ...(mainSections.featured || {}),
                     },
                     shop: {
@@ -1499,7 +1508,7 @@ const Gallery = (() => {
                             'No live studio offers right now.',
                         promo_eyebrow: 'Studio Shop',
                         promo_lead:
-                            'Pick a work, pay with wallet — the NFT comes to that wallet.',
+                            'Pay with your wallet. The work comes to that wallet.',
                         ...(mainSections.shop || {}),
                     },
                     ...mainSections,
@@ -1581,6 +1590,7 @@ const Gallery = (() => {
                 tezos_domains: collectionInfo.tezos_domains,
             });
             if (typeof ShopCheckout !== 'undefined') ShopCheckout.init();
+            if (typeof AtelierBuy !== 'undefined') AtelierBuy.init();
             GalleryShare.init({
                 site_url: collectionInfo.site_url,
             });
@@ -1829,22 +1839,14 @@ const Gallery = (() => {
             el.hidden = false;
             if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'Studio Shop';
             if (leadEl) {
-                leadEl.textContent =
-                    meta.promo_lead ||
-                    'Buy here. Pay the amount shown. The NFT goes to the wallet you pay from.';
+                leadEl.textContent = 'Pay with your wallet. The work comes to that wallet.';
             }
             if (listEl) {
                 listEl.innerHTML = `
                     <article class="section-promo__item">
                         <h3 class="section-promo__title">How to buy</h3>
-                        <p class="section-promo__token">
-                            <span class="section-promo__symbol">1. Open a work</span>
-                            <span class="section-promo__chain"> · 2. Pay with wallet · 3. Confirm</span>
-                        </p>
                         <p class="section-promo__collector">
-                            Pay with wallet. Confirm the amount — do not edit it.
-                            <strong>The wallet sends the token number with the payment. A Tip (QR / manual send) does not buy the NFT.</strong>
-                            The NFT is sent in a second transaction to the wallet you pay from.
+                            Open a work and pay with your wallet. A tip does not buy the NFT.
                         </p>
                         <div class="section-promo__actions">
                             <a class="btn btn--ghost btn--small section-promo__cta" href="shop-terms.html">Shop terms</a>
@@ -1878,13 +1880,9 @@ const Gallery = (() => {
 
             if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'The Atelier';
             if (leadEl) {
-                leadEl.textContent =
-                    meta.promo_lead ||
-                    "Direct from Jack Beatnic's studio: auctions, fixed-price works and limited editions. SI and generative art, photography, drawings and collages. A quieter room beyond the main marketplaces, where each piece comes straight from the artist's hand.";
+                leadEl.textContent = 'Works offered directly from the studio.';
             }
             if (listEl) {
-                const collectorHint =
-                    meta.promo_collector || 'Collect directly from the artist.';
                 const connectLabel = escapeHtml(AtelierWallet.connectLabel());
                 const connectBlock = AtelierWallet.connectEnabled()
                     ? `<button type="button" class="btn btn--primary btn--small section-promo__connect" id="atelier-connect-wallet">${connectLabel}</button>`
@@ -1901,12 +1899,10 @@ const Gallery = (() => {
 
                 listEl.innerHTML = `
                     <article class="section-promo__item">
-                        <h3 class="section-promo__title">The Atelier</h3>
                         <p class="section-promo__token">
                             <span class="section-promo__symbol">${escapeHtml(kindLabel)}</span>
                             <span class="section-promo__chain"> · ${escapeHtml(chainLabel)}${artLabel ? ` · ${escapeHtml(artLabel)}` : ''}</span>
                         </p>
-                        <p class="section-promo__collector">${escapeHtml(collectorHint)}</p>
                         <div class="section-promo__actions">
                             ${connectBlock}
                             ${linkButtons}
@@ -1940,8 +1936,7 @@ const Gallery = (() => {
             }
             if (leadEl) {
                 leadEl.textContent =
-                    kp.promo_lead ||
-                    'Lazy mint from the studio. Photography and artworks — up to 500 copies of each image. Pay with the destination tag, then accept the 0 XRP offer.';
+                    'Mint from the studio. Include the destination tag.';
             }
             if (listEl) listEl.innerHTML = '';
             return;
@@ -1972,7 +1967,7 @@ const Gallery = (() => {
                 if (leadEl) {
                     leadEl.textContent =
                         meta.promo_auction_lead ||
-                        'Active Tezos auctions from your wallet — bid on OBJKT.';
+                        'Live auctions. Bid on OBJKT.';
                 }
                 if (listEl) {
                     const cta = escapeHtml(meta.promo_auction_cta || 'Bid on OBJKT');
@@ -2015,9 +2010,7 @@ const Gallery = (() => {
                     kp.promo_eyebrow || meta.promo_eyebrow || 'Nature Stories · Sui';
             }
             if (leadEl) {
-                leadEl.textContent =
-                    kp.promo_lead ||
-                    'A quiet garden of Sui editions — landscape, light and gentle colour, offered on TradePort.';
+                leadEl.textContent = 'Open a work to collect.';
             }
             if (listEl) {
                 // no marketplace tiles / "Mint on TradePort"
@@ -2040,8 +2033,7 @@ const Gallery = (() => {
             }
             if (leadEl) {
                 leadEl.textContent =
-                    kp.promo_lead ||
-                    'Scenes of place and mood for the XRP Ledger — quiet, personal, one at a time.';
+                    'Mint from the studio. Include the destination tag.';
             }
             if (listEl) {
                 listEl.innerHTML = '';
@@ -2314,7 +2306,7 @@ const Gallery = (() => {
             container.classList.remove('gallery-grid--busy');
             let msg = GallerySections.emptyMessage();
             if (GalleryLikes.getSavedOnly()) {
-                msg = 'No saved works yet — tap the bookmark icon on a card to save it, then use Saved for later.';
+                msg = 'No saved works yet.';
             } else if (GalleryFilters.getListedOnly()) {
                 msg = 'No listed works in this view.';
             } else if (sectionNfts.length > 0) {
@@ -2370,13 +2362,14 @@ const Gallery = (() => {
                 container.appendChild(el);
                 if (!moreObserver) {
                     moreObserver = new IntersectionObserver((entries) => {
+                        if (anchorSettle) return;
                         if (
                             generation === renderGeneration &&
                             entries.some((entry) => entry.isIntersecting)
                         ) {
                             appendThrough(index + pageSize);
                         }
-                    }, { rootMargin: '700px 0px' });
+                    }, { rootMargin: '400px 0px' });
                 }
                 moreObserver.observe(el);
             } else if (sentinel) {
@@ -2807,6 +2800,13 @@ const Gallery = (() => {
                 if (typeof ShopCheckout !== 'undefined') ShopCheckout.open(nft);
             });
         });
+        card.querySelectorAll('.atelier-buy').forEach((btn) => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                if (typeof AtelierBuy !== 'undefined') AtelierBuy.open(nft);
+            });
+        });
         card.querySelector('.xrpl-mint')?.addEventListener('click', (e) => {
             e.preventDefault();
             e.stopPropagation();
@@ -2884,6 +2884,9 @@ const Gallery = (() => {
                 window.removeEventListener('wheel', cancel);
                 window.removeEventListener('touchstart', cancel);
                 window.removeEventListener('keydown', cancel);
+                anchorSettle = null;
+                const more = document.querySelector('#gallery-grid .gallery-more');
+                if (more && moreObserver) moreObserver.observe(more);
             },
         };
         return true;

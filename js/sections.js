@@ -502,7 +502,7 @@ const GallerySections = (() => {
                     'No live studio-shop works right now.',
                 promo_eyebrow: 'Studio Shop',
                 promo_lead:
-                    'Pick a work, pay with wallet — the NFT comes to that wallet.',
+                    'Pay with your wallet. The work comes to that wallet.',
             };
         }
     }

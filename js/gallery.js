@@ -401,7 +401,7 @@ const Gallery = (() => {
             const tp = escapeHtml(marketplaceUrl(nft));
             return `
                 <div class="nft-card__actions nft-card__actions--dual nft-card__actions--priced">
-                    <button type="button" class="btn btn--primary btn--block sui-mint cta">${ctaInner('Studio Shop', suiStudioPriceText(nft))}</button>
+                    <button type="button" class="btn btn--primary btn--block sui-mint cta">${ctaInner('Mint', suiStudioPriceText(nft))}</button>
                     <a class="btn btn--ghost btn--block cta" href="${tp}" target="_blank" rel="noopener noreferrer">${ctaInner('TradePort', tradeportPriceText(nft))}</a>
                 </div>`;
         }
@@ -674,7 +674,7 @@ const Gallery = (() => {
             return {
                 text: p > 0 ? `${p} SUI` : 'Studio price',
                 hint: SuiMint.isLive()
-                    ? 'From the Studio'
+                    ? 'Studio mint'
                     : 'Sui · Nature Stories',
                 kind: 'mint',
             };
@@ -2010,7 +2010,7 @@ const Gallery = (() => {
                     kp.promo_eyebrow || meta.promo_eyebrow || 'Nature Stories · Sui';
             }
             if (leadEl) {
-                leadEl.textContent = 'Open a work to collect.';
+                leadEl.textContent = 'Open a work to mint.';
             }
             if (listEl) {
                 // no marketplace tiles / "Mint on TradePort"

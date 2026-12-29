@@ -36,12 +36,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 INDEX = ROOT / "data" / "promo_boards.json"
+BOARD_HOSTS_JSON = Path(os.environ.get("JB_BOARD_HOSTS") or (ROOT / "data" / "board_hosts.json"))
 PRESENT = Path(os.environ.get("JB_PRESENT_DIR") or (ROOT.parent / "jbg-present"))
 REPO = "jackbeatnic/jbg-present"
 PUBLIC_BASE = "https://jackbeatnic.art/jbg-present/promo"
 BANNER_DIR = "promo_banner"
 BANNER_BASE = "https://jackbeatnic.art/jbg-present/promo_banner"
 UA = "JackBeatnicGallery/1.0"
+
+_ATELIER_BOARD_COLLECTIONS = frozenset({"avalanche_atelier_one", "avalanche_atelier_edition"})
 
 
 def jpeg_size(data: bytes) -> tuple[int, int] | None:
@@ -82,6 +85,47 @@ def gh_json(path: str) -> dict:
         return json.load(r)
 
 
+def load_board_hosts() -> dict:
+    try:
+        return json.loads(BOARD_HOSTS_JSON.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    except json.JSONDecodeError:
+        print(f"[promo-index] WARN: invalid {BOARD_HOSTS_JSON}")
+        return {}
+
+
+def board_clone_dir(repo_slug: str, hosts: dict) -> Path:
+    clone_root = Path(
+        os.path.expanduser(hosts.get("clone_root") or "~/jb_nft/jbg-boards")
+    )
+    return Path(os.environ.get(f"JB_BOARD_DIR_{repo_slug.upper().replace('-', '_')}") or (clone_root / repo_slug))
+
+
+def list_github_repo(repo: str, top: str = "promo") -> dict[str, dict[str, str]]:
+    """{collection: {NNNN: blob_sha}} from the default branch of a board repo."""
+    try:
+        root = gh_json(f"repos/{repo}/contents/{top}")
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404 and top != "promo":
+            return {}
+        raise
+    out: dict[str, dict[str, str]] = {}
+    for d in root:
+        if d.get("type") != "dir":
+            continue
+        tree = gh_json(f"repos/{repo}/git/trees/{d['sha']}")
+        if tree.get("truncated"):
+            raise SystemExit(f"tree truncated for {d['name']}")
+        files = {}
+        for e in tree["tree"]:
+            p = e["path"]
+            if e["type"] == "blob" and p.endswith(".jpg") and p[:-4].isdigit():
+                files[p[:-4]] = e["sha"]
+        out[d["name"]] = files
+    return out
+
+
 def list_github(top: str = "promo") -> dict[str, dict[str, str]]:
     """{collection: {NNNN: blob_sha}} from the default branch of jbg-present."""
     try:
@@ -116,6 +160,30 @@ def _present_ref() -> str:
     raise SystemExit(f"{PRESENT}: no origin/main and no HEAD")
 
 
+def _git_ref(repo_dir: Path) -> str:
+    for ref in ("origin/main", "HEAD"):
+        r = subprocess.run(["git", "rev-parse", "--verify", "-q", ref], cwd=repo_dir,
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            return ref
+    raise SystemExit(f"{repo_dir}: no origin/main and no HEAD")
+
+
+def list_local_repo(repo_dir: Path, top: str = "promo") -> dict[str, dict[str, str]]:
+    r = subprocess.run(
+        ["git", "ls-tree", "-r", _git_ref(repo_dir), top],
+        cwd=repo_dir, capture_output=True, text=True, check=True,
+    )
+    out: dict[str, dict[str, str]] = {}
+    for line in r.stdout.splitlines():
+        meta, path = line.split("\t", 1)
+        parts = path.split("/")
+        if len(parts) != 3 or not parts[2].endswith(".jpg") or not parts[2][:-4].isdigit():
+            continue
+        out.setdefault(parts[1], {})[parts[2][:-4]] = meta.split()[2]
+    return out
+
+
 def list_local(top: str = "promo") -> dict[str, dict[str, str]]:
     r = subprocess.run(
         ["git", "ls-tree", "-r", _present_ref(), top],
@@ -131,11 +199,11 @@ def list_local(top: str = "promo") -> dict[str, dict[str, str]]:
     return out
 
 
-def sizes_local(items: list[tuple[str, str, str]]) -> dict[str, tuple[int, int]]:
-    """Read the committed blobs (git cat-file --batch) — not the working tree."""
+def sizes_local_repo(repo_dir: Path, items: list[tuple[str, str, str]]) -> dict[str, tuple[int, int]]:
+    """Read committed blobs from repo_dir (git cat-file --batch)."""
     if not items:
         return {}
-    proc = subprocess.Popen(["git", "cat-file", "--batch"], cwd=PRESENT,
+    proc = subprocess.Popen(["git", "cat-file", "--batch"], cwd=repo_dir,
                             stdin=subprocess.PIPE, stdout=subprocess.PIPE)
     out: dict[str, tuple[int, int]] = {}
     try:
@@ -146,7 +214,7 @@ def sizes_local(items: list[tuple[str, str, str]]) -> dict[str, tuple[int, int]]
             if len(header) < 3 or header[1] == b"missing":
                 continue
             data = proc.stdout.read(int(header[2]))
-            proc.stdout.read(1)  # trailing LF
+            proc.stdout.read(1)
             size = jpeg_size(data[:65536])
             if not size:
                 try:
@@ -161,6 +229,11 @@ def sizes_local(items: list[tuple[str, str, str]]) -> dict[str, tuple[int, int]]
         proc.stdin.close()
         proc.wait()
     return out
+
+
+def sizes_local(items: list[tuple[str, str, str]]) -> dict[str, tuple[int, int]]:
+    """Read the committed blobs (git cat-file --batch) — not the working tree."""
+    return sizes_local_repo(PRESENT, items)
 
 
 def size_remote(col: str, stem: str, base: str = PUBLIC_BASE) -> tuple[int, int] | None:
@@ -186,8 +259,20 @@ def size_remote(col: str, stem: str, base: str = PUBLIC_BASE) -> tuple[int, int]
 MAX_MEASURE = 24
 
 
-def build_part(source: str, top: str, old: dict, base: str) -> dict[str, dict[str, list]]:
-    listing = list_local(top) if source == "local" else list_github(top)
+def build_part(
+    source: str,
+    top: str,
+    old: dict,
+    base: str,
+    *,
+    list_fn=None,
+    sizes_fn=None,
+    label: str = "jbg-present",
+) -> dict[str, dict[str, list]]:
+    if list_fn is None:
+        listing = list_local(top) if source == "local" else list_github(top)
+    else:
+        listing = list_fn(top)
     cols: dict[str, dict[str, list]] = {}
     todo: list[tuple[str, str, str]] = []
     for col, files in sorted(listing.items()):
@@ -199,7 +284,10 @@ def build_part(source: str, top: str, old: dict, base: str) -> dict[str, dict[st
                 cols[col][stem] = p
             else:
                 todo.append((col, stem, sha))
-    print(f"[promo-index] {top}: {sum(len(v) for v in listing.values())} boards, {len(todo)} to measure ({source})")
+    print(
+        f"[promo-index] {label} {top}: {sum(len(v) for v in listing.values())} boards, "
+        f"{len(todo)} to measure ({source})"
+    )
     if len(todo) > MAX_MEASURE:
         print(
             f"[promo-index] {top}: {len(todo)} changed boards — "
@@ -214,8 +302,11 @@ def build_part(source: str, top: str, old: dict, base: str) -> dict[str, dict[st
         return kept
 
     failed = 0
-    if source == "local":
-        sizes = sizes_local(todo)
+    measure_local = source == "local"
+    if sizes_fn is not None:
+        measure_local = True
+    if measure_local:
+        sizes = sizes_fn(todo) if sizes_fn else sizes_local(todo)
         for col, stem, sha in todo:
             size = sizes.get(sha)
             if not size:
@@ -238,13 +329,108 @@ def build_part(source: str, top: str, old: dict, base: str) -> dict[str, dict[st
     return {c: v for c, v in cols.items() if v}
 
 
+def _merge_board_parts(
+    into_cols: dict[str, dict[str, list]],
+    into_banners: dict[str, dict[str, list]],
+    part_cols: dict[str, dict[str, list]],
+    part_banners: dict[str, dict[str, list]],
+) -> None:
+    for col, files in part_cols.items():
+        into_cols.setdefault(col, {}).update(files)
+    for col, files in part_banners.items():
+        into_banners.setdefault(col, {}).update(files)
+
+
+def extra_board_hosts(source: str, prev: dict) -> tuple[dict[str, dict[str, list]], dict[str, dict[str, list]], dict]:
+    """Index split board repos (Atelier, per-collection hosts) when board_hosts.json exists."""
+    hosts_doc = load_board_hosts()
+    collections_cfg = hosts_doc.get("collections") or {}
+    if not collections_cfg:
+        return {}, {}, {}
+    legacy_repo = (hosts_doc.get("legacy") or {}).get("repo") or "jbg-present"
+    by_repo: dict[str, list[tuple[str, dict]]] = {}
+    host_meta: dict[str, dict[str, str]] = {}
+    for cid, cfg in collections_cfg.items():
+        if not isinstance(cfg, dict):
+            continue
+        repo_slug = str(cfg.get("repo") or "").strip()
+        if not repo_slug or repo_slug == legacy_repo:
+            continue
+        base = str(cfg.get("base") or f"https://jackbeatnic.art/{repo_slug}").rstrip("/")
+        host_meta[cid] = {
+            "base": f"{base}/promo",
+            "banner_base": f"{base}/promo_banner",
+            "repo": repo_slug,
+        }
+        gh_repo = f"jackbeatnic/{repo_slug}"
+        by_repo.setdefault(gh_repo, []).append((cid, cfg))
+
+    if not by_repo:
+        return {}, {}, {}
+
+    cols_out: dict[str, dict[str, list]] = {}
+    banners_out: dict[str, dict[str, list]] = {}
+    prev_cols = prev.get("collections") or {}
+    prev_banners = prev.get("banners") or {}
+
+    for gh_repo, entries in sorted(by_repo.items()):
+        repo_slug = gh_repo.split("/", 1)[-1]
+        clone = board_clone_dir(repo_slug, hosts_doc)
+        use_local = source == "local" and (clone / ".git").exists()
+
+        def sizes_fn(todo: list[tuple[str, str, str]], _clone=clone):
+            return sizes_local_repo(_clone, todo)
+
+        allowed = {cid for cid, _ in entries}
+
+        def list_square(top: str, _clone=clone, _gh=gh_repo, _local=use_local):
+            if _local:
+                listing = list_local_repo(_clone, top)
+            else:
+                listing = list_github_repo(_gh, top)
+            if top == "promo":
+                return {k: v for k, v in listing.items() if k in allowed or k in _ATELIER_BOARD_COLLECTIONS}
+            return {k: v for k, v in listing.items() if k in allowed or k in _ATELIER_BOARD_COLLECTIONS}
+
+        listing_square = list_square("promo")
+        listing_banner = list_square(BANNER_DIR)
+        if not listing_square and not listing_banner:
+            print(f"[promo-index] {repo_slug}: no board folders yet ({source})")
+            continue
+
+        sample_base = host_meta.get(entries[0][0], {}).get("base", PUBLIC_BASE)
+        part_cols = build_part(
+            "local" if use_local else "github",
+            "promo",
+            prev_cols,
+            sample_base,
+            list_fn=list_square,
+            sizes_fn=sizes_fn if use_local else None,
+            label=repo_slug,
+        )
+        part_banners = build_part(
+            "local" if use_local else "github",
+            BANNER_DIR,
+            prev_banners,
+            host_meta.get(entries[0][0], {}).get("banner_base", BANNER_BASE),
+            list_fn=list_square,
+            sizes_fn=sizes_fn if use_local else None,
+            label=repo_slug,
+        )
+        _merge_board_parts(cols_out, banners_out, part_cols, part_banners)
+
+    return cols_out, banners_out, host_meta
+
+
 def build(source: str) -> dict:
     prev = load_old()
     cols = build_part(source, "promo", prev.get("collections") or {}, PUBLIC_BASE)
     banners = build_part(source, BANNER_DIR, prev.get("banners") or {}, BANNER_BASE)
-    return {
+    extra_cols, extra_banners, hosts = extra_board_hosts(source, prev)
+    _merge_board_parts(cols, banners, extra_cols, extra_banners)
+    doc = {
         "_doc": "Public promo boards on jbg-present Pages. Key = on-chain token id (4 digits). "
-                "Value = [width, height, blob sha (cache-bust ?v=)]. 'banners' = horizontal 1200x630 boards "
+                "Value = [width, height, blob sha (cache-bust ?v=)]. 'banners' = horizontal boards "
                 "(promo_banner/, Arena share pages). Built by build_promo_board_index.py.",
         "base": PUBLIC_BASE,
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
@@ -253,6 +439,10 @@ def build(source: str) -> dict:
         "banner_base": BANNER_BASE,
         "banners": banners,
     }
+    if hosts:
+        doc["hosts"] = hosts
+        doc["_doc"] += " 'hosts' maps collection_id to per-repo public bases."
+    return doc
 
 
 def refresh(source: str | None = None, quiet: bool = False) -> dict:

@@ -9,7 +9,7 @@
 .gallery-protected *,
 .gallery-protected *::before,
 .gallery-protected *::after {
-    border-radius: 0;
+    border-radius: 0 !important;
 }
 
 .gallery-protected .nft-like,
@@ -21,16 +21,16 @@
 .gallery-protected .scroll-top-fab,
 .gallery-protected .library-mark--featured::before,
 .gallery-protected .featured-chip::before {
-    border-radius: 50%;
+    border-radius: 50% !important;
 }
 
 .gallery-protected #xrpl-mint-modal .shop-modal__dialog,
 .gallery-protected #sui-mint-modal .shop-modal__dialog {
-    border-radius: 16px;
+    border-radius: 16px !important;
 }
 
 .gallery-protected #sui-mint-buy {
-    border-radius: 0;
+    border-radius: 0 !important;
 }
 
 /* Cards: image on white, one line under the card, one line above the purchase row. */
@@ -219,15 +219,16 @@
 }
 
 .gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__pay .btn--ghost,
+.gallery-protected .shop-modal:not(#xrpl-mint-modal):not(#sui-mint-modal) .shop-modal__pay .btn--block.btn--ghost,
 .gallery-protected .sol-wallets .btn,
 .gallery-protected .sol-wallets a.btn {
-    display: flex;
+    display: flex !important;
     align-items: center;
     justify-content: flex-start;
     gap: 10px;
-    width: 100%;
+    width: 100% !important;
     min-height: 46px;
-    margin: 0;
+    margin: 8px 0 0;
     padding: 0 12px 0 10px;
     border: 0;
     border-bottom: 1px solid rgba(15, 20, 25, 0.08);

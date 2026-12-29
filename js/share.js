@@ -34,7 +34,35 @@ const GalleryShare = (() => {
             .replace(/^-|-$/g, '') || 'collection';
     }
 
+    const ATELIER_EDITION_CONTRACT = '0x51c2c0cf47596a14f0bb3587f76d0f66bb8496f5';
+    const ATELIER_ONE_CONTRACT = '0x2a13288007a2858a0dce29d5dd934ccfb3ae2874';
+
+    /** Board folder / share namespace for Atelier works, or '' when not Atelier. */
+    function atelierBoardCid(nft) {
+        const contract = String(nft?.contract_address || '').trim().toLowerCase();
+        const medium = String(nft?.medium || '').trim().toLowerCase();
+        const cid = String(nft?.collection_id || '').trim().toLowerCase().replace(/-/g, '_');
+        if (
+            contract === ATELIER_EDITION_CONTRACT
+            || medium === 'atelier_edition'
+            || cid === 'avalanche_atelier_edition'
+        ) {
+            return 'avalanche_atelier_edition';
+        }
+        if (
+            contract === ATELIER_ONE_CONTRACT
+            || medium === 'atelier_one'
+            || cid === 'avalanche_atelier_one'
+            || cid.startsWith('avalanche_atelier_')
+        ) {
+            return 'avalanche_atelier_one';
+        }
+        return '';
+    }
+
     function collectionId(nft) {
+        const atelier = atelierBoardCid(nft);
+        if (atelier) return slugifyCollectionId(atelier);
         if (nft?.collection_id) return slugifyCollectionId(nft.collection_id);
         const medium = (nft?.medium || 'work').toString();
         const chain = (nft?.chain || 'x').toString();
@@ -68,7 +96,9 @@ const GalleryShare = (() => {
         // read OG there; the page JS still opens ?section=featured).
         const landing = shareLandingUrl(nft);
         const medium = nft?.medium || 'ai_art';
-        const needsDeep = medium === 'shop' || !nft?.collection_id;
+        const needsDeep =
+            medium === 'shop'
+            || (!nft?.collection_id && !atelierBoardCid(nft));
 
         if (
             !needsDeep &&
@@ -124,9 +154,13 @@ const GalleryShare = (() => {
             params.set('market', 'editions');
             const chain = nft.chain_key || nft.chain || 'base';
             if (chain !== 'base') params.set('chain', chain);
-        } else if (medium === 'atelier_one') {
+        } else if (medium === 'atelier_one' || medium === 'atelier_edition') {
             params.set('section', 'atelier');
-            params.set('market', 'fixed_price');
+            if (medium === 'atelier_edition') {
+                params.set('market', 'editions');
+            } else {
+                params.set('market', 'fixed_price');
+            }
             const chain = nft.chain_key || nft.chain || 'avalanche';
             if (chain !== 'base') params.set('chain', chain);
             const art = nft.atelier_art_type || 'gen_art';
@@ -277,7 +311,8 @@ const GalleryShare = (() => {
         // Promo square when we have one. Otherwise the gallery preview,
         // so permanent works without a board can still be copied.
         if (promoBoardRef(nft) || previewRef(nft)) {
-            items.push({ id: 'copy-graphic', label: 'Copy graphic', action: 'copy-graphic' });
+            const graphicLabel = isMobileDevice() ? 'Copy image' : 'Copy graphic';
+            items.push({ id: 'copy-graphic', label: graphicLabel, action: 'copy-graphic' });
         }
 
         if (canNativeShare()) {
@@ -497,6 +532,8 @@ const GalleryShare = (() => {
         'sui_nature_stories_1of1_tradeport',
         'xrpl_jb_ai_nature',
         'tezos',
+        'avalanche_atelier_one',
+        'avalanche_atelier_edition',
     ]);
 
     // Salvor photography listings use another collection id; the boards on
@@ -521,6 +558,8 @@ const GalleryShare = (() => {
         if (chain === 'tezos' || cid.startsWith('objkt_') || medium === 'objkt_auction') {
             return 'tezos';
         }
+        const atelier = atelierBoardCid(nft);
+        if (atelier) return atelier;
         return cid;
     }
 
@@ -545,6 +584,8 @@ const GalleryShare = (() => {
         'sui_nature_stories_tradeport': 'jbg-present',
         'tezos': 'jbg-present',
         'xrpl_jb_ai_nature': 'jbg-present',
+        'avalanche_atelier_one': 'jbg-avalanche-atelier',
+        'avalanche_atelier_edition': 'jbg-avalanche-atelier',
     };
     // END BOARD_HOSTS
 
@@ -571,6 +612,17 @@ const GalleryShare = (() => {
 
     /** Larger gallery image (view, then thumb). Used when no promo square exists. */
     function previewRef(nft) {
+        const atelier = atelierBoardCid(nft);
+        if (atelier) {
+            const url = String(nft?.view_url || nft?.image_url || '').trim();
+            if (!url) return null;
+            const id = String(nft?.token_id ?? '');
+            return {
+                url,
+                thumb: url,
+                name: `jack-beatnic-${atelier.replace(/_/g, '-')}-${id}-preview.webp`,
+            };
+        }
         const cid = String(nft?.collection_id || '').trim().toLowerCase().replace(/-/g, '_');
         const n = Number.parseInt(String(nft?.token_id ?? ''), 10);
         if (!cid || !Number.isFinite(n) || n < 0) return null;
@@ -608,7 +660,11 @@ const GalleryShare = (() => {
     }
 
     function wantsFileShare(nft) {
-        return isMobileDevice() && canShareFiles() && !!promoBoardRef(nft);
+        return (
+            isMobileDevice()
+            && canShareFiles()
+            && (!!promoBoardRef(nft) || !!previewRef(nft))
+        );
     }
 
     /** Promise<File|null> — cached per board, started early (pointerdown). */
@@ -688,7 +744,7 @@ const GalleryShare = (() => {
      */
     async function shareBoardFile(nft, url, text) {
         if (!wantsFileShare(nft)) return 'none';
-        const file = await withTimeout(boardFile(nft), 6000);
+        const file = await withTimeout(graphicFile(nft), 6000);
         if (!file) return 'none';
         // File only, same as dropping the JPEG from disk. A separate page URL
         // makes Arena build a link card and crop the square. The address stays
@@ -854,5 +910,17 @@ const GalleryShare = (() => {
         });
     }
 
-    return { init, open, close, workUrl, bindButton, promoBoardUrl: promoSquareUrl };
+    return {
+        init,
+        open,
+        close,
+        workUrl,
+        bindButton,
+        promoBoardUrl: promoSquareUrl,
+        shareLandingUrl,
+        promoBoardRef,
+        previewRef,
+        channelItems: (nft) => channels(nft, workUrl(nft), shareText(nft)),
+        isMobileDevice,
+    };
 })();

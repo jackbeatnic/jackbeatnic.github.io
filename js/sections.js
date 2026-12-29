@@ -10,8 +10,8 @@ const GallerySections = (() => {
     let currentPhotoKind = 'photo';
     let currentPhotoChain = 'tezos';
     let collectionToSeries = {};
-    let currentMarketKind = 'auctions';
-    let currentMarketChain = 'base';
+    let currentMarketKind = 'fixed_price';
+    let currentMarketChain = 'avalanche';
     let currentMarketArtType = 'si_art';
     let loadedEditionKeys = new Set();
     let editionsIndexed = false;
@@ -520,8 +520,8 @@ const GallerySections = (() => {
         currentAiEdition = defaultAiEdition();
         currentPhotoKind = photoCfg?.default_subsection || 'photo';
         currentPhotoChain = photoCfg?.default_chain || 'tezos';
-        currentMarketKind = mCfg?.default_kind || 'auctions';
-        currentMarketChain = mCfg?.default_chain || 'base';
+        currentMarketKind = 'fixed_price';
+        currentMarketChain = 'avalanche';
         currentMarketArtType = defaultMarketArtType();
         rebuildCollectionToSeries();
         syncSectionNavLabels();
@@ -693,12 +693,12 @@ const GallerySections = (() => {
         }
 
         if (currentSection === 'atelier') {
-            currentMarketKind = market || atelierCfg()?.default_kind || 'auctions';
-            currentMarketChain = chain || atelierCfg()?.default_chain || 'base';
+            currentMarketKind = market || ((section === 'auctions' || section === 'studio_market') ? 'auctions' : 'fixed_price');
+            currentMarketChain = chain || 'avalanche';
             currentMarketArtType = art || defaultMarketArtType();
         } else {
-            currentMarketKind = atelierCfg()?.default_kind || 'auctions';
-            currentMarketChain = atelierCfg()?.default_chain || 'base';
+            currentMarketKind = 'fixed_price';
+            currentMarketChain = 'avalanche';
             currentMarketArtType = defaultMarketArtType();
         }
 
@@ -751,8 +751,8 @@ const GallerySections = (() => {
             }
         }
         if (currentSection === 'atelier') {
-            const defKind = atelierCfg()?.default_kind || 'auctions';
-            const defChain = atelierCfg()?.default_chain || 'base';
+            const defKind = 'fixed_price';
+            const defChain = 'avalanche';
             const defArt = defaultMarketArtType();
             if (currentMarketKind !== defKind) {
                 params.set('market', currentMarketKind);
@@ -784,8 +784,8 @@ const GallerySections = (() => {
             currentPhotoChain = config().photography?.default_chain || 'tezos';
         }
         if (id === 'atelier') {
-            currentMarketKind = atelierCfg()?.default_kind || 'auctions';
-            currentMarketChain = atelierCfg()?.default_chain || 'base';
+            currentMarketKind = 'fixed_price';
+            currentMarketChain = 'avalanche';
             currentMarketArtType = defaultMarketArtType();
         }
         syncNavUi();

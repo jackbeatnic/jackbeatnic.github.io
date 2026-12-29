@@ -350,11 +350,11 @@
     .gallery-protected .site-header.is-menu-open .site-nav__home { order: 1; }
     .gallery-protected .site-header.is-menu-open .site-nav > a[data-section="ai_art"] { order: 2; }
     .gallery-protected .site-header.is-menu-open .site-nav > a[data-section="photography"] { order: 3; }
-    .gallery-protected .site-header.is-menu-open .shop-chip { order: 4; }
-    .gallery-protected .site-header.is-menu-open .site-nav > a[data-section="atelier"] { order: 5; }
-    .gallery-protected .site-header.is-menu-open .site-nav > a[href="#about"] { order: 6; }
-    .gallery-protected .site-header.is-menu-open .site-nav__tip { order: 7; }
-    .gallery-protected .site-header.is-menu-open .featured-chip { order: 8; }
+    .gallery-protected .site-header.is-menu-open .featured-chip { order: 4; }
+    .gallery-protected .site-header.is-menu-open .shop-chip { order: 5; }
+    .gallery-protected .site-header.is-menu-open .site-nav > a[data-section="atelier"] { order: 6; }
+    .gallery-protected .site-header.is-menu-open .site-nav > a[href="#about"] { order: 7; }
+    .gallery-protected .site-header.is-menu-open .site-nav__tip { order: 8; }
     .gallery-protected .site-header.is-menu-open .back-to-top { order: 9; }
 
     .gallery-protected .site-header.is-menu-open .header-chips > [hidden],

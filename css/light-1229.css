@@ -1,0 +1,497 @@
+/* Light batch 2026-12-29 — airy gallery chrome.
+   Loaded after css/air-1228.css.
+   Index hero artwork stays the current NS #1. Light hero studies live on
+   demo-hero-c1.html, demo-hero-c2.html, and demo-hero-c3.html. */
+
+:root {
+    --lt-bg: #ffffff;
+    --lt-fg: #0f1419;
+    --lt-muted: #536471;
+    --lt-line: rgba(15, 20, 25, 0.08);
+    --lt-line-strong: rgba(15, 20, 25, 0.16);
+    --lt-hover: rgba(15, 20, 25, 0.03);
+    --lt-blue: #1d9bf0;
+    --lt-blue-ink: #0b6aa8;
+    --lt-green: #0b5c3a;
+    --lt-header: rgba(255, 255, 255, 0.72);
+    --lt-radius: 14px;
+    --lt-ease: 180ms ease;
+    --rd-bg: var(--lt-bg);
+    --rd-fg: var(--lt-fg);
+    --rd-muted: var(--lt-muted);
+    --rd-rule: var(--lt-line);
+    --rd-rule-strong: var(--lt-line-strong);
+    --rd-accent: var(--lt-blue);
+    --rd-accent-ink: var(--lt-blue-ink);
+    --rd-green: var(--lt-green);
+    --rd-header-bg: var(--lt-header);
+    --white: #ffffff;
+    --black: #0f1419;
+    --gray-500: #536471;
+    --gray-600: #536471;
+}
+
+.gallery-protected {
+    background: var(--lt-bg);
+    color: var(--lt-fg);
+    font-family: Inter, system-ui, sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.gallery-protected .site-header--sticky:not(.site-header--overlay),
+.gallery-protected .site-header--overlay.is-solid,
+.gallery-protected .site-header--overlay.is-menu-open,
+.gallery-protected.home-hero-a .site-header--overlay.is-solid:not(.is-menu-open) {
+    background: var(--lt-header);
+    border-bottom: 1px solid var(--lt-line);
+    box-shadow: none;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.gallery-protected .site-header--overlay.is-solid :is(.site-nav a, .site-nav__tip, .shop-chip, .featured-chip, .artist-subtitle) {
+    color: var(--lt-fg);
+    text-shadow: none;
+}
+
+.gallery-protected .site-header__inner {
+    min-height: 56px;
+}
+
+.gallery-protected .hero-a-band,
+.gallery-protected .hero-a-band__inner,
+.gallery-protected .filters-panel,
+.gallery-protected .section-promo,
+.gallery-protected .about-section,
+.gallery-protected .site-footer {
+    background: transparent;
+    box-shadow: none;
+}
+
+.gallery-protected .hero-a-band__inner,
+.gallery-protected .section-nav,
+.gallery-protected .section-subnav,
+.gallery-protected .filters-panel__head,
+.gallery-protected .about-section,
+.gallery-protected .site-footer {
+    border-color: var(--lt-line);
+}
+
+.gallery-protected .hero-a-band__prose,
+.gallery-protected .hero-a-band__prose p,
+.gallery-protected .section-promo__text,
+.gallery-protected .nft-card__description,
+.gallery-protected .nft-card__token,
+.gallery-protected .about-section__body p {
+    color: var(--lt-muted);
+    line-height: 1.7;
+}
+
+.gallery-protected .hero-a-band__motto,
+.gallery-protected .nft-card__title,
+.gallery-protected .about-section__title {
+    color: var(--lt-fg);
+}
+
+/* Cards: thin line, quiet hover, same treatment for Atelier and SI Art. */
+.gallery-protected .nft-card,
+.gallery-protected .nft-card:hover {
+    background: var(--lt-bg);
+    border: 1px solid var(--lt-line);
+    border-radius: var(--lt-radius);
+    box-shadow: none;
+    transform: none;
+    overflow: hidden;
+    transition: background-color var(--lt-ease), border-color var(--lt-ease);
+}
+
+.gallery-protected .nft-card:hover {
+    background: var(--lt-hover);
+    border-color: var(--lt-line-strong);
+}
+
+.gallery-protected .nft-image-wrap {
+    background: #ffffff;
+    border-radius: 0;
+}
+
+.gallery-protected .nft-card:hover .nft-image-wrap img {
+    filter: none;
+}
+
+.gallery-protected .nft-card__body {
+    padding: 14px 14px 16px;
+}
+
+.gallery-protected .nft-card__view {
+    border: 1px solid var(--lt-line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.86);
+    color: var(--lt-fg);
+    box-shadow: none;
+}
+
+.gallery-protected .nft-card__price,
+.gallery-protected .nft-card__price-alt {
+    color: var(--lt-green);
+}
+
+/* Tabs: text plus a thin blue underline on the active item. */
+.gallery-protected .section-nav__tab,
+.gallery-protected .section-subnav__tab,
+.gallery-protected .site-nav a {
+    background: none;
+    box-shadow: none;
+    color: var(--lt-muted);
+}
+
+.gallery-protected .section-nav__tab.is-active,
+.gallery-protected .section-subnav__tab.is-active,
+.gallery-protected .site-nav a.is-active,
+.gallery-protected .site-nav a:hover {
+    color: var(--lt-fg);
+    background: none;
+}
+
+.gallery-protected .section-nav__tab.is-active::after,
+.gallery-protected .site-nav a.is-active::after {
+    height: 2px;
+    background: var(--lt-blue);
+}
+
+.gallery-protected .section-subnav__tab.is-active {
+    box-shadow: inset 0 -2px 0 var(--lt-blue);
+}
+
+.gallery-protected .filter-tag,
+.gallery-protected .filters__reset,
+.gallery-protected .shop-chip,
+.gallery-protected .featured-chip,
+.gallery-protected .back-to-top {
+    border-radius: 999px;
+    box-shadow: none;
+}
+
+.gallery-protected .filter-tag {
+    border: 1px solid var(--lt-line);
+    background: transparent;
+    color: var(--lt-fg);
+}
+
+.gallery-protected .filter-tag:hover,
+.gallery-protected .filter-tag.is-active {
+    background: var(--lt-hover);
+    border-color: var(--lt-line-strong);
+}
+
+/* Buttons: blue primary pills, ghost pills with a thin line. */
+.gallery-protected .btn--primary,
+.gallery-protected .shop-modal__pay .btn--primary,
+.gallery-protected .shop-modal__pay .btn--block.btn--primary {
+    border: 0;
+    border-radius: 999px;
+    background: var(--lt-blue-ink);
+    color: #ffffff;
+    box-shadow: none;
+    transform: none;
+}
+
+.gallery-protected .btn--primary:hover,
+.gallery-protected .shop-modal__pay .btn--primary:hover {
+    background: #095a8f;
+    box-shadow: none;
+    transform: none;
+    opacity: 1;
+}
+
+.gallery-protected .btn--ghost,
+.gallery-protected .shop-modal__pay .btn--ghost {
+    border: 1px solid var(--lt-line-strong);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--lt-fg);
+    box-shadow: none;
+}
+
+.gallery-protected .nft-card__actions .btn,
+.gallery-protected .nft-card__actions .btn--primary,
+.gallery-protected .nft-card__actions .btn--ghost,
+.gallery-protected .nft-card__actions .btn--block,
+.gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta {
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    min-height: 34px;
+    padding: 0 12px;
+    border: 1px solid var(--lt-line-strong);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--lt-blue-ink);
+}
+
+.gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta {
+    display: flex;
+    width: 100%;
+}
+
+.gallery-protected .nft-card__actions .btn:first-child::after {
+    content: none;
+}
+
+.gallery-protected .nft-card__actions .btn:hover,
+.gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta:hover {
+    color: var(--lt-blue-ink);
+    background: var(--lt-hover);
+    border-color: var(--lt-line-strong);
+}
+
+.gallery-protected .nft-card__actions--priced .cta__label,
+.gallery-protected .nft-card__actions--priced .cta__arrow {
+    color: var(--lt-blue-ink);
+}
+
+.gallery-protected .nft-card__actions--priced .cta__price {
+    color: var(--lt-green);
+}
+
+/* Modals, lightbox, share menu. */
+.gallery-protected .shop-modal__backdrop,
+.gallery-protected .tip-modal__backdrop,
+.gallery-protected .lightbox__backdrop {
+    background: rgba(15, 20, 25, 0.28);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.gallery-protected .shop-modal__dialog,
+.gallery-protected .tip-modal__dialog,
+.gallery-protected .share-popover {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--lt-line);
+    border-radius: 16px;
+    box-shadow: none;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.gallery-protected .share-popover__btn {
+    border: 0;
+    border-bottom: 1px solid var(--lt-line);
+    border-radius: 0;
+    background: transparent;
+    color: var(--lt-fg);
+}
+
+.gallery-protected .share-popover__btn:hover {
+    background: var(--lt-hover);
+    color: var(--lt-fg);
+}
+
+.gallery-protected .lightbox__figure {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.gallery-protected .lightbox__image {
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+.gallery-protected a {
+    color: var(--lt-blue-ink);
+}
+
+.gallery-protected :focus-visible {
+    outline: 2px solid var(--lt-blue);
+    outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --lt-bg: #0f1419;
+        --lt-fg: #e7e9ea;
+        --lt-muted: #8b98a5;
+        --lt-line: rgba(231, 233, 234, 0.12);
+        --lt-line-strong: rgba(231, 233, 234, 0.22);
+        --lt-hover: rgba(231, 233, 234, 0.06);
+        --lt-blue-ink: #8ecdf8;
+        --lt-green: #7ed0a8;
+        --lt-header: rgba(15, 20, 25, 0.72);
+        --white: #0f1419;
+        --black: #e7e9ea;
+    }
+
+    .gallery-protected .nft-card,
+    .gallery-protected .nft-card:hover,
+    .gallery-protected .nft-image-wrap {
+        background: var(--lt-bg);
+    }
+
+    .gallery-protected .nft-card:hover {
+        background: #15202b;
+    }
+
+    .gallery-protected .shop-modal__dialog,
+    .gallery-protected .tip-modal__dialog,
+    .gallery-protected .share-popover {
+        background: rgba(15, 20, 25, 0.88);
+    }
+
+    .gallery-protected .btn--primary,
+    .gallery-protected .shop-modal__pay .btn--primary {
+        background: #1d9bf0;
+        color: #0f1419;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-protected .nft-card,
+    .gallery-protected .btn,
+    .gallery-protected .site-header {
+        transition: none;
+    }
+}
+
+/* Light hero studies. Index keeps the current hero. */
+.hero-demo .hero.hero--a {
+    align-items: flex-start;
+    color: var(--lt-fg);
+    background-color: #ffffff;
+    background-attachment: scroll;
+}
+
+.hero-demo .hero--a .hero-a__inner {
+    padding-top: 108px;
+    padding-bottom: 28px;
+}
+
+.hero-demo .hero--a .hero-a__veil {
+    background: none;
+}
+
+.hero-demo .hero--a .hero-a__title,
+.hero-demo .hero--a .hero-a__lead {
+    color: var(--lt-fg);
+    text-shadow: none;
+}
+
+.hero-demo .hero--a .hero-a__lead {
+    color: #0f1419;
+}
+
+.hero-demo .hero-a-band {
+    background: rgba(255, 255, 255, 0.72);
+    border-top: 1px solid var(--lt-line);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.hero-demo.home-hero-a .site-header--overlay:not(.is-solid):not(.is-menu-open),
+.hero-demo.home-hero-a .site-header--overlay.is-solid:not(.is-menu-open) {
+    background: var(--lt-header);
+    border-bottom: 1px solid var(--lt-line);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.hero-demo.home-hero-a .site-header--overlay:not(.is-menu-open) :is(.site-nav a, .site-nav a.is-active, .site-nav__tip, .shop-chip, .featured-chip, .artist-subtitle, .nav-toggle) {
+    color: #0f1419;
+    text-shadow: none;
+}
+
+.hero-demo .signature-logo-wrap picture {
+    opacity: 1;
+}
+
+.hero-demo .signature-logo--onhero {
+    opacity: 0;
+}
+
+.hero-demo--c1 .hero.hero--a {
+    background-image: url('../assets/hero-c1-ns1031.jpg');
+    background-repeat: no-repeat;
+    background-position: right 8% bottom 8%;
+    background-size: min(420px, 46vw) auto;
+}
+
+.hero-demo--c2 .hero.hero--a {
+    background-image: url('../assets/hero-c2-2560.jpg');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: min(100vw, 2560px) auto;
+}
+
+@media (min-width: 769px) {
+    .hero-demo--c2 .hero--a .hero-a__inner {
+        padding-left: max(72px, 16vw);
+    }
+}
+
+.hero-demo--c3 .hero.hero--a {
+    background-image: url('../assets/hero-bg-2048.jpg');
+    background-repeat: no-repeat;
+    background-position: center 62%;
+    background-size: cover;
+}
+
+.hero-demo--c3 .hero--a .hero-a__veil {
+    background: linear-gradient(180deg,
+        rgba(255, 255, 255, 0.62) 0%,
+        rgba(255, 255, 255, 0.74) 46%,
+        rgba(255, 255, 255, 0.85) 100%);
+}
+
+@media (max-width: 768px) {
+    .hero-demo .hero--a .hero-a__inner {
+        padding-top: 84px;
+    }
+
+    .hero-demo--c1 .hero.hero--a {
+        background-position: center bottom 6%;
+        background-size: min(280px, 72vw) auto;
+    }
+
+    .hero-demo--c1 .hero--a .hero-a__inner {
+        padding-bottom: 46vw;
+    }
+
+    .hero-demo--c2 .hero.hero--a {
+        background-image: url('../assets/hero-c2-1280.jpg');
+        background-size: min(100vw, 1280px) auto;
+    }
+
+    .hero-demo--c3 .hero.hero--a {
+        background-image: url('../assets/hero-bg-1200.jpg');
+        background-size: cover;
+        background-position: center 58%;
+    }
+
+    .hero-demo--c3 .hero--a .hero-a__veil {
+        background: linear-gradient(180deg,
+            rgba(255, 255, 255, 0.78) 0%,
+            rgba(255, 255, 255, 0.7) 42%,
+            rgba(255, 255, 255, 0.85) 100%);
+    }
+
+    .gallery-protected .nft-card__body {
+        padding: 12px 12px 14px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .hero-demo .hero.hero--a,
+    .hero-demo .hero-a-band {
+        background-color: #ffffff;
+        color: #0f1419;
+    }
+
+    .hero-demo .hero--a .hero-a__title {
+        color: #0f1419;
+    }
+
+    .hero-demo .hero--a .hero-a__lead {
+        color: #536471;
+    }
+}

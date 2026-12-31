@@ -108,9 +108,9 @@ const XrplMint = (() => {
         if (tagEl) tagEl.textContent = dt || '—';
 
         if (banner) {
-            banner.hidden = live;
-            banner.classList.toggle('shop-modal__banner--ok', false);
-            banner.textContent = live ? '' : 'Mint is not open yet. Do not send XRP.';
+            banner.hidden = false;
+            banner.classList.toggle('shop-modal__banner--ok', live);
+            banner.textContent = live ? 'Destination tag required.' : 'Mint is not open yet. Do not send XRP.';
         }
         if (lead) {
             lead.textContent = live

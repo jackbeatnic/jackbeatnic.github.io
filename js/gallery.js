@@ -401,7 +401,7 @@ const Gallery = (() => {
             const tp = escapeHtml(marketplaceUrl(nft));
             return `
                 <div class="nft-card__actions nft-card__actions--dual nft-card__actions--priced">
-                    <button type="button" class="btn btn--primary btn--block sui-mint cta">${ctaInner('Studio Shop', suiStudioPriceText(nft))}</button>
+                    <button type="button" class="btn btn--primary btn--block sui-mint cta">${ctaInner('Mint', suiStudioPriceText(nft))}</button>
                     <a class="btn btn--ghost btn--block cta" href="${tp}" target="_blank" rel="noopener noreferrer">${ctaInner('TradePort', tradeportPriceText(nft))}</a>
                 </div>`;
         }
@@ -674,7 +674,7 @@ const Gallery = (() => {
             return {
                 text: p > 0 ? `${p} SUI` : 'Studio price',
                 hint: SuiMint.isLive()
-                    ? 'From the Studio'
+                    ? 'Studio mint'
                     : 'Sui · Nature Stories',
                 kind: 'mint',
             };
@@ -1503,10 +1503,10 @@ const Gallery = (() => {
                     shop: {
                         label: 'Shop',
                         label_short: 'Shop',
-                        explore_title: 'Studio Shop',
+                        explore_title: 'Studio · Shop',
                         empty_message:
                             'No live studio offers right now.',
-                        promo_eyebrow: 'Studio Shop',
+                        promo_eyebrow: 'Studio · Shop',
                         promo_lead:
                             'Pay with your wallet. The work comes to that wallet.',
                         ...(mainSections.shop || {}),
@@ -1837,7 +1837,7 @@ const Gallery = (() => {
         if (GallerySections.getCurrentSection() === 'shop') {
             const meta = GallerySections.getSectionMeta();
             el.hidden = false;
-            if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'Studio Shop';
+            if (eyebrowEl) eyebrowEl.textContent = meta.promo_eyebrow || 'Studio · Shop';
             if (leadEl) {
                 leadEl.textContent = 'Pay with your wallet. The work comes to that wallet.';
             }
@@ -2010,7 +2010,7 @@ const Gallery = (() => {
                     kp.promo_eyebrow || meta.promo_eyebrow || 'Nature Stories · Sui';
             }
             if (leadEl) {
-                leadEl.textContent = 'Open a work to collect.';
+                leadEl.textContent = 'Open a work to mint.';
             }
             if (listEl) {
                 // no marketplace tiles / "Mint on TradePort"
@@ -2317,11 +2317,12 @@ const Gallery = (() => {
                 GallerySections.isAtelierSection() &&
                 !(
                     GallerySections.getMarketKind() === 'fixed_price' &&
-                    GallerySections.getMarketChain() === 'avalanche'
+                    GallerySections.getMarketChain() === 'avalanche' &&
+                    GallerySections.getMarketArtType() === 'gen_art'
                 )
             ) {
                 container.innerHTML +=
-                    '<p class="gallery-empty"><a href="?section=atelier&amp;market=fixed_price&amp;chain=avalanche">Fixed price · Avalanche</a></p>';
+                    '<p class="gallery-empty"><a href="?section=atelier">Fixed price · Avalanche · Gen Art</a></p>';
             }
             // Keep the empty grid tall enough that About/Marketplaces does not
             // jump into the viewport (felt like an accidental #anchor jump).
@@ -2956,19 +2957,7 @@ const Gallery = (() => {
         };
         btn?.addEventListener('click', toTop);
         fab?.addEventListener('click', toTop);
-        // Tap the signature / brand in the top bar → back to top.
-        if (brand) {
-            brand.setAttribute('role', 'link');
-            brand.setAttribute('tabindex', '0');
-            brand.setAttribute('aria-label', 'Jack Beatnic — back to top');
-            brand.addEventListener('click', toTop);
-            brand.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    toTop();
-                }
-            });
-        }
+        // The signature is a home link. Back to top stays on the Top control.
         window.addEventListener('scroll', sync, { passive: true });
         sync();
     }

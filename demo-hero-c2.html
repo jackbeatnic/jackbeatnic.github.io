@@ -68,15 +68,15 @@
     <link rel="stylesheet" href="css/redesign.css?v=20261004contract">
     <link rel="stylesheet" href="css/hero-a.css?v=20261012featured">
     <link rel="stylesheet" href="css/ux-1003.css?v=20261008more">
-    <link rel="stylesheet" href="css/prices-1003.css?v=20261004green">
+    <link rel="stylesheet" href="css/prices-1003.css?v=20261229names">
     <link rel="stylesheet" href="css/air-1228.css?v=20261228air8">
     <link rel="stylesheet" href="css/light-1229.css?v=20261229light6">
-    <link rel="stylesheet" href="css/light-1229b.css?v=20261229lightb2">
+    <link rel="stylesheet" href="css/light-1229b.css?v=20261229cards">
 </head>
 <body class="gallery-protected home-hero-a hero-demo hero-demo--c2">
     <header class="site-header site-header--sticky site-header--overlay" id="site-header">
         <div class="site-header__inner">
-            <div class="site-brand">
+            <a class="site-brand" href="./" aria-label="Jack Beatnic — home">
                 <h1 class="site-logo">
                     <span class="visually-hidden">Jack Beatnic</span>
                     <div class="signature-logo-wrap" aria-hidden="true">
@@ -101,7 +101,7 @@
                     </div>
                 </h1>
                 <p class="artist-subtitle">Digital Art · NFT</p>
-            </div>
+            </a>
             <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span></button>
             <div class="site-header__actions" id="site-menu">
                 <div class="header-chips">
@@ -118,7 +118,7 @@
                             class="shop-chip"
                             data-section="shop"
                             aria-pressed="false"
-                            title="Studio Shop">
+                            title="Studio · Shop">
                         <span class="shop-chip__label">Shop</span>
                         <span class="shop-chip__count" id="shop-chip-count" hidden></span>
                     </button>
@@ -136,6 +136,7 @@
                 </button>
                 </div>
                 <nav class="site-nav" aria-label="Main">
+                    <a href="./" class="site-nav__home">Home</a>
                     <a href="#gallery-root" data-section="ai_art">SI Art</a>
                     <a href="#gallery-root" data-section="photography">Photography &amp; Artworks</a>
                     <a href="#gallery-root" data-section="atelier">The Atelier</a>
@@ -385,7 +386,7 @@
         <div class="shop-modal__backdrop" aria-hidden="true"></div>
         <div class="shop-modal__dialog">
             <button type="button" class="shop-modal__close" aria-label="Close">×</button>
-            <p class="shop-modal__kicker">Studio Shop</p>
+            <p class="shop-modal__kicker">Studio · Shop</p>
             <h2 id="shop-modal-title" class="shop-modal__title">Pay the Studio</h2>
             <p id="shop-modal-banner" class="shop-modal__banner" hidden></p>
             <p id="shop-modal-lead" class="shop-modal__lead"></p>
@@ -434,7 +435,7 @@
         <div class="shop-modal__backdrop" aria-hidden="true"></div>
         <div class="shop-modal__dialog">
             <button type="button" class="shop-modal__close" aria-label="Close">×</button>
-            <p class="shop-modal__kicker">The Atelier</p>
+            <p class="shop-modal__kicker">Studio · Atelier</p>
             <h2 id="atelier-modal-title" class="shop-modal__title">Collect from the Studio</h2>
             <p id="atelier-modal-banner" class="shop-modal__banner" hidden></p>
             <p id="atelier-modal-lead" class="shop-modal__lead"></p>
@@ -460,7 +461,7 @@
         <div class="shop-modal__backdrop" aria-hidden="true"></div>
         <div class="shop-modal__dialog">
             <button type="button" class="shop-modal__close" aria-label="Close">×</button>
-            <p class="shop-modal__kicker">XRPL</p>
+            <p class="shop-modal__kicker">Studio · XRPL</p>
             <h2 id="xrpl-mint-title" class="shop-modal__title">Mint from the Studio</h2>
             <p id="xrpl-mint-banner" class="shop-modal__banner"></p>
             <p id="xrpl-mint-lead" class="shop-modal__lead"></p>
@@ -497,6 +498,7 @@
         <div class="shop-modal__backdrop" aria-hidden="true"></div>
         <div class="shop-modal__dialog">
             <button type="button" class="shop-modal__close" aria-label="Close">×</button>
+            <p class="shop-modal__kicker">Studio · Sui</p>
             <p id="sui-mint-banner" class="shop-modal__banner"></p>
             <h2 id="sui-mint-title" class="shop-modal__title">Mint from the Studio</h2>
             <p id="sui-mint-lead" class="shop-modal__lead"></p>
@@ -510,11 +512,11 @@
                 </div>
             </dl>
             <div class="shop-modal__pay">
-                <button type="button" id="sui-mint-buy" class="btn btn--primary btn--block">Buy</button>
+                <button type="button" id="sui-mint-buy" class="btn btn--primary btn--block">Mint</button>
                 <p id="sui-mint-status" class="shop-modal__status" hidden></p>
             </div>
             <p id="sui-mint-fulfill" class="shop-modal__fulfill"></p>
-            <p id="sui-mint-terms" class="shop-modal__terms">Sent to the wallet you pay from.</p>
+            <p id="sui-mint-terms" class="shop-modal__terms">Minted to the wallet you pay from.</p>
         </div>
     </div>
 
@@ -524,16 +526,16 @@
     <script src="js/likes.js?v=20260821likes"></script>
     <script src="js/color-groups.js?v=20260919palette"></script>
     <script src="js/filters.js?v=20261228copy"></script>
-    <script src="js/sections.js?v=20261229atelier"></script>
+    <script src="js/sections.js?v=20261229studio"></script>
     <script src="js/wallet.js?v=20260713e"></script>
     <script src="js/tip.js?v=20260712p"></script>
     <script src="js/share.js?v=20261129atelier"></script>
     <script src="js/shop.js?v=20261228copy"></script>
     <script src="js/atelier-buy.js?v=20261228copy2"></script>
     <script src="js/xrpl-mint.js?v=20261228copy2"></script>
-    <script src="js/sui-mint.js?v=20261228copy2"></script>
-    <script src="js/sol-mint.js?v=20261229solkicker"></script>
-    <script src="js/gallery.js?v=20261229empty"></script>
+    <script src="js/sui-mint.js?v=20261229mint"></script>
+    <script src="js/sol-mint.js?v=20261229solcard"></script>
+    <script src="js/gallery.js?v=20261229mint"></script>
     <script src="js/nav-menu.js?v=20261001ux"></script>
     <script src="js/hero-a.js?v=20261001live"></script>
     <script src="js/wallet-signin.js?v=20261004fab" data-api="https://api.jackbeatnic.shop"></script>

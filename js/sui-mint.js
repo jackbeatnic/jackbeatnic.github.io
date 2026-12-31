@@ -89,7 +89,7 @@ const SuiMint = (() => {
         el.replaceChildren();
         el.appendChild(
             document.createTextNode(
-                'Thank you. The NFT is on its way. ',
+                'Thank you. The NFT is minted to your wallet. ',
             ),
         );
         if (digest) {
@@ -107,7 +107,7 @@ const SuiMint = (() => {
         if (!btn) return;
         btn.disabled = busy || btn.dataset.paid === '1';
         if (label) btn.textContent = label;
-        else if (!busy && btn.dataset.paid !== '1') btn.textContent = 'Buy';
+        else if (!busy && btn.dataset.paid !== '1') btn.textContent = 'Mint';
     }
 
     function fill(nft) {
@@ -151,7 +151,7 @@ const SuiMint = (() => {
             buyBtn.hidden = !live || !sui;
             buyBtn.disabled = false;
             buyBtn.dataset.paid = '';
-            buyBtn.textContent = 'Buy';
+            buyBtn.textContent = 'Mint';
         }
         setStatus('', '');
     }
@@ -243,7 +243,7 @@ const SuiMint = (() => {
             setStatusPaid(digest);
             const lead = modal.querySelector('#sui-mint-lead');
             if (lead) {
-                lead.textContent = 'Paid. The NFT is on its way.';
+                lead.textContent = 'Paid. The NFT is minted to your wallet.';
             }
         } catch (err) {
             const msg = String(err?.message || err || '');
@@ -255,7 +255,7 @@ const SuiMint = (() => {
             } else {
                 setStatus(msg || 'Wallet payment failed.', 'err');
             }
-            setBusy(false, 'Buy');
+            setBusy(false, 'Mint');
         }
     }
 

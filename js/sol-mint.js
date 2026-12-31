@@ -79,7 +79,7 @@ const SolMint = (() => {
 .sol-grid>:not(.sol-chip){grid-column:1;min-width:0}
 .sol-grid>.sol-chip{grid-column:1;justify-self:end}
 @container (min-width: 250px){.sol-grid>.sol-chip{grid-column:2;grid-row:var(--sol-row,1);margin-left:10px!important}}
-.btn.sol-chip,.gallery-protected .nft-card__actions .btn.sol-chip{display:inline-flex;align-items:center;align-self:baseline;gap:4px;width:auto;min-height:0;margin:0;padding:0 0 0 10px;border:0;border-left:1px solid var(--rd-rule,#d9d9d9);border-radius:0;background:none;box-shadow:none;font-size:12.5px;font-weight:400;line-height:1.35;color:var(--rd-green,#0b5c3a);font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
+.btn.sol-chip,.gallery-protected .nft-card__actions .btn.sol-chip{display:inline-flex;align-items:center;align-self:baseline;gap:4px;width:auto;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;font-size:12.5px;font-weight:400;line-height:1.35;color:var(--rd-green,#0b5c3a);font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
 .gallery-protected .nft-card__actions .btn.sol-chip::after{content:none}
 .btn.sol-chip[hidden],.gallery-protected .nft-card__actions .btn.sol-chip[hidden]{display:none}
 .sol-chip__logo{flex:0 0 auto;color:var(--rd-fg,#222);opacity:.7;transition:opacity .15s ease}
@@ -314,8 +314,8 @@ const SolMint = (() => {
         modal.className = 'shop-modal'; modal.hidden = true; modal.setAttribute('role', 'dialog'); modal.setAttribute('aria-modal', 'true');
         modal.innerHTML = `<div class="shop-modal__backdrop" data-close></div><div class="shop-modal__dialog">
 <button type="button" class="shop-modal__close" data-close aria-label="Close">×</button>
-<p class="shop-modal__kicker">Solana</p>
-<h2 class="shop-modal__title">Mint on Solana <span class="sol-net" hidden></span></h2>
+<p class="shop-modal__kicker">Studio · Solana</p>
+<h2 class="shop-modal__title">Mint from the Studio <span class="sol-net" hidden></span></h2>
 <p class="shop-modal__lead">A Solana edition of this work in the <b>Nature &amp; Flowers</b> collection, minted straight to your wallet in one transaction.</p>
 <div style="display:flex;gap:.7rem;align-items:center"><img class="shop-modal__thumb sol-thumb" alt="" width="56" height="56" referrerpolicy="no-referrer">
 <div><p class="shop-modal__name sol-name"></p><p class="shop-modal__meta sol-meta"></p></div></div>

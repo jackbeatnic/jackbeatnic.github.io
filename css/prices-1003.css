@@ -9,6 +9,7 @@
 }
 .gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     gap: 8px;
     width: 100%;
@@ -21,10 +22,10 @@
 }
 .gallery-protected .nft-card__actions.nft-card__actions--priced .btn.cta::after { content: none; }
 .gallery-protected .nft-card__actions--priced .cta__label {
-    flex: 0 1 auto;
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    flex: 0 0 auto;
+    max-width: 100%;
+    overflow: visible;
+    text-overflow: clip;
     white-space: nowrap;
 }
 .gallery-protected .nft-card__actions--priced .cta__price {

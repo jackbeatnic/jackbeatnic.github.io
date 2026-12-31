@@ -12,6 +12,7 @@ const ImageProxy = (() => {
     const VIEW_MAX_WIDTH = 1200;
     const VIEW_MAX_HEIGHT = 1200;
     const WEBP_QUALITY = 82;
+    const VIEW_SIG_V = '20261231sigv2';
 
     const PRESENT_BASE = 'https://jackbeatnic.art/jbg-present';
     // Only collections we actually built in jbg-present. Others stay on
@@ -158,13 +159,19 @@ const ImageProxy = (() => {
 
     function presentUrl(nft, kind) {
         const atelier = atelierAssetUrl(nft, kind);
-        if (atelier) return atelier;
-        const col = nft?.collection_id;
-        const tid = nft?.token_id;
-        if (!col || tid == null || tid === '') return '';
-        if (!PRESENT_COLLECTIONS.has(String(col))) return '';
-        const file = kind === 'view' ? `${tid}.view.webp` : `${tid}.thumb.webp`;
-        return `${PRESENT_BASE}/${col}/${file}`;
+        let url = atelier || '';
+        if (!url) {
+            const col = nft?.collection_id;
+            const tid = nft?.token_id;
+            if (!col || tid == null || tid === '') return '';
+            if (!PRESENT_COLLECTIONS.has(String(col))) return '';
+            const file = kind === 'view' ? `${tid}.view.webp` : `${tid}.thumb.webp`;
+            url = `${PRESENT_BASE}/${col}/${file}`;
+        }
+        if (kind === 'view' && url) {
+            url += (url.includes('?') ? '&' : '?') + 'v=' + VIEW_SIG_V;
+        }
+        return url;
     }
 
     function sizedProxyUrls(originalUrl, w, h, fit = 'inside') {

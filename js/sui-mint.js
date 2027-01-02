@@ -3,6 +3,32 @@
  * Live: PTB buy(art_id) on shared Vault. Studio checkout mints Copy S+1…2S.
  * Checkout is the in-page shop modal (same as XRPL) — never window.confirm/alert.
  */
+
+/** SUI human amount → mist (9 dp, ROUND_HALF_UP). String-only — no float math. */
+function mistOfSuiAmount(sui) {
+    const s = String(sui).trim();
+    if (!/^-?\d+(\.\d+)?$/.test(s)) {
+        throw new Error('Bad SUI amount');
+    }
+    const neg = s.startsWith('-');
+    const body = neg ? s.slice(1) : s;
+    const [wholeRaw, fracRaw = ''] = body.split('.');
+    const fracPadded = (fracRaw + '0000000000').slice(0, 10);
+    const roundDigit = Number(fracPadded[9]);
+    let frac9 = fracPadded.slice(0, 9);
+    let whole = BigInt(wholeRaw || '0');
+    if (roundDigit >= 5) {
+        let fracBi = BigInt(frac9 || '0') + 1n;
+        if (fracBi >= 1_000_000_000n) {
+            whole += 1n;
+            fracBi -= 1_000_000_000n;
+        }
+        frac9 = fracBi.toString().padStart(9, '0');
+    }
+    const mist = whole * 1_000_000_000n + BigInt(frac9 || '0');
+    return neg ? -mist : mist;
+}
+
 const SuiMint = (() => {
     let modal;
     let current = null;
@@ -42,7 +68,7 @@ const SuiMint = (() => {
     }
 
     function mistOf(sui) {
-        return BigInt(Math.round(sui * 1_000_000_000));
+        return mistOfSuiAmount(sui);
     }
 
     function txUrl(digest) {
@@ -110,6 +136,29 @@ const SuiMint = (() => {
         else if (!busy && btn.dataset.paid !== '1') btn.textContent = 'Mint';
     }
 
+    /** Modal thumbnail — same image sources as the gallery card (display only). */
+    function setThumb(img, item) {
+        if (!img) return;
+        // Fresh node each open so old error-fallback listeners never pile up.
+        const fresh = img.cloneNode(false);
+        fresh.removeAttribute('src');
+        fresh.hidden = true;
+        img.replaceWith(fresh);
+        img = fresh;
+        if (!item || typeof ImageProxy === 'undefined') return;
+        try {
+            const list = ImageProxy.displayCandidates(
+                item.image_url, 'weserv', 160, 160, 'inside', item, 'thumb',
+            );
+            if (!list || !list.length) return;
+            img.alt = item.name || '';
+            img.onload = () => { img.hidden = false; };
+            ImageProxy.bindFallback(img, list);
+        } catch (_) {
+            /* thumbnail is decorative */
+        }
+    }
+
     function fill(nft) {
         current = nft;
         const live = isLive();
@@ -126,8 +175,11 @@ const SuiMint = (() => {
         const buyBtn = modal.querySelector('#sui-mint-buy');
 
         if (nameEl) nameEl.textContent = name;
+        setThumb(modal.querySelector('#sui-mint-thumb'), nft);
         if (metaEl) {
-            metaEl.textContent = 'Sui';
+            metaEl.textContent = nft?.supply
+                ? `Edition · ${nft.supply} · Sui`
+                : 'Sui';
         }
         if (amountEl) amountEl.textContent = sui > 0 ? `${amt} SUI` : '—';
 
@@ -284,5 +336,9 @@ const SuiMint = (() => {
         load();
     }
 
-    return { init, load, isLive, open, hide, priceOf };
+    return { init, load, isLive, open, hide, priceOf, mistOf };
 })();
+
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { mistOf: mistOfSuiAmount };
+}

@@ -2419,7 +2419,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 54,
       "medium": "ai_art",
@@ -2430,7 +2430,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -2464,7 +2464,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 55,
       "medium": "ai_art",
@@ -2475,7 +2475,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -2509,7 +2509,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 56,
       "medium": "ai_art",
@@ -2520,7 +2520,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -2554,7 +2554,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 57,
       "medium": "ai_art",
@@ -2565,7 +2565,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -2599,7 +2599,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 58,
       "medium": "ai_art",
@@ -2610,7 +2610,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 2201.8,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -2644,7 +2644,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 59,
       "medium": "ai_art",
@@ -2655,7 +2655,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -2689,7 +2689,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 60,
       "medium": "ai_art",
@@ -2700,7 +2700,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 2201.8,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -2734,7 +2734,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 61,
       "medium": "ai_art",
@@ -2745,7 +2745,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -2779,7 +2779,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 62,
       "medium": "ai_art",
@@ -2790,7 +2790,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -2824,7 +2824,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 63,
       "medium": "ai_art",
@@ -2835,7 +2835,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -2914,7 +2914,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 65,
       "medium": "ai_art",
@@ -2925,7 +2925,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 2201.8,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -2959,7 +2959,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 66,
       "medium": "ai_art",
@@ -2970,7 +2970,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3004,7 +3004,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 67,
       "medium": "ai_art",
@@ -3015,7 +3015,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 2201.8,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -3049,7 +3049,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 68,
       "medium": "ai_art",
@@ -3060,7 +3060,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3094,7 +3094,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 69,
       "medium": "ai_art",
@@ -3105,7 +3105,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3139,7 +3139,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 70,
       "medium": "ai_art",
@@ -3150,7 +3150,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3184,7 +3184,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 71,
       "medium": "ai_art",
@@ -3195,7 +3195,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3229,7 +3229,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 72,
       "medium": "ai_art",
@@ -3240,7 +3240,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3274,7 +3274,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 73,
       "medium": "ai_art",
@@ -3285,7 +3285,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3319,7 +3319,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 74,
       "medium": "ai_art",
@@ -3330,7 +3330,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3364,7 +3364,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 75,
       "medium": "ai_art",
@@ -3375,7 +3375,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3451,7 +3451,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 77,
       "medium": "ai_art",
@@ -3462,7 +3462,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3496,7 +3496,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 78,
       "medium": "ai_art",
@@ -3507,7 +3507,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3541,7 +3541,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 79,
       "medium": "ai_art",
@@ -3552,7 +3552,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3586,7 +3586,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 80,
       "medium": "ai_art",
@@ -3597,7 +3597,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3676,7 +3676,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 82,
       "medium": "ai_art",
@@ -3687,7 +3687,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3721,7 +3721,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 83,
       "medium": "ai_art",
@@ -3732,7 +3732,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3856,7 +3856,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 86,
       "medium": "ai_art",
@@ -3867,7 +3867,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3901,7 +3901,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 87,
       "medium": "ai_art",
@@ -3912,7 +3912,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -3991,7 +3991,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 89,
       "medium": "ai_art",
@@ -4002,7 +4002,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -4081,7 +4081,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 91,
       "medium": "ai_art",
@@ -4092,7 +4092,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4126,7 +4126,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 92,
       "medium": "ai_art",
@@ -4137,7 +4137,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4171,7 +4171,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 93,
       "medium": "ai_art",
@@ -4182,7 +4182,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4216,7 +4216,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 94,
       "medium": "ai_art",
@@ -4227,7 +4227,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4261,7 +4261,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 95,
       "medium": "ai_art",
@@ -4272,7 +4272,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4306,7 +4306,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 96,
       "medium": "ai_art",
@@ -4317,7 +4317,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4351,7 +4351,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 97,
       "medium": "ai_art",
@@ -4362,7 +4362,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -4396,7 +4396,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 98,
       "medium": "ai_art",
@@ -4407,7 +4407,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4441,7 +4441,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 99,
       "medium": "ai_art",
@@ -4452,7 +4452,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4486,7 +4486,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 100,
       "medium": "ai_art",
@@ -4497,7 +4497,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4531,7 +4531,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 101,
       "medium": "ai_art",
@@ -4542,7 +4542,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4576,7 +4576,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 102,
       "medium": "ai_art",
@@ -4587,7 +4587,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -4621,7 +4621,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 103,
       "medium": "ai_art",
@@ -4632,7 +4632,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -4666,7 +4666,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 104,
       "medium": "ai_art",
@@ -4677,7 +4677,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -4711,7 +4711,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 105,
       "medium": "ai_art",
@@ -4722,7 +4722,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4756,7 +4756,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 106,
       "medium": "ai_art",
@@ -4767,7 +4767,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -4801,7 +4801,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 107,
       "medium": "ai_art",
@@ -4812,7 +4812,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -4846,7 +4846,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 108,
       "medium": "ai_art",
@@ -4857,7 +4857,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4891,7 +4891,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 109,
       "medium": "ai_art",
@@ -4902,7 +4902,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4936,7 +4936,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 110,
       "medium": "ai_art",
@@ -4947,7 +4947,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -4981,7 +4981,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 111,
       "medium": "ai_art",
@@ -4992,7 +4992,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5026,7 +5026,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 112,
       "medium": "ai_art",
@@ -5037,7 +5037,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5071,7 +5071,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 113,
       "medium": "ai_art",
@@ -5082,7 +5082,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5116,7 +5116,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 114,
       "medium": "ai_art",
@@ -5127,7 +5127,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5161,7 +5161,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 115,
       "medium": "ai_art",
@@ -5172,7 +5172,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5206,7 +5206,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 116,
       "medium": "ai_art",
@@ -5217,7 +5217,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5251,7 +5251,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 117,
       "medium": "ai_art",
@@ -5262,7 +5262,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5296,7 +5296,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 118,
       "medium": "ai_art",
@@ -5307,7 +5307,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5341,7 +5341,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 119,
       "medium": "ai_art",
@@ -5352,7 +5352,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5386,7 +5386,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 120,
       "medium": "ai_art",
@@ -5397,7 +5397,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5431,7 +5431,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 121,
       "medium": "ai_art",
@@ -5442,7 +5442,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5476,7 +5476,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 122,
       "medium": "ai_art",
@@ -5487,7 +5487,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5521,7 +5521,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 123,
       "medium": "ai_art",
@@ -5532,7 +5532,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5566,7 +5566,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 124,
       "medium": "ai_art",
@@ -5577,7 +5577,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5611,7 +5611,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 125,
       "medium": "ai_art",
@@ -5622,7 +5622,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5656,7 +5656,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 126,
       "medium": "ai_art",
@@ -5667,7 +5667,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5701,7 +5701,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 127,
       "medium": "ai_art",
@@ -5712,7 +5712,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5746,7 +5746,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 128,
       "medium": "ai_art",
@@ -5757,7 +5757,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5791,7 +5791,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 129,
       "medium": "ai_art",
@@ -5802,7 +5802,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5836,7 +5836,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 130,
       "medium": "ai_art",
@@ -5847,7 +5847,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -5881,7 +5881,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 131,
       "medium": "ai_art",
@@ -5892,7 +5892,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -5971,7 +5971,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 133,
       "medium": "ai_art",
@@ -5982,7 +5982,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1580.8,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -6016,7 +6016,7 @@
       "chain": "avalanche",
       "contract_address": "0xad3ffa180888a3722cf4ee17b236cee40c616080",
       "collection_id": "avalanche_nature_jam",
-      "listing_status": "Not Listed",
+      "listing_status": "For Sale",
       "listing_currency": "AVAX",
       "display_rank": 134,
       "medium": "ai_art",
@@ -6027,7 +6027,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": null,
+      "current_price_avax": 1129.1,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6342,7 +6342,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6387,7 +6387,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6432,7 +6432,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6477,7 +6477,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6522,7 +6522,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6567,7 +6567,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6612,7 +6612,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6657,7 +6657,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -6702,7 +6702,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -6747,7 +6747,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -6792,7 +6792,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6837,7 +6837,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6882,7 +6882,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6927,7 +6927,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -6972,7 +6972,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7017,7 +7017,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7062,7 +7062,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7107,7 +7107,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7152,7 +7152,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -7197,7 +7197,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -7242,7 +7242,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -7287,7 +7287,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -7332,7 +7332,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7377,7 +7377,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7422,7 +7422,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7467,7 +7467,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7512,7 +7512,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7557,7 +7557,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7602,7 +7602,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7647,7 +7647,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7692,7 +7692,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7737,7 +7737,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -7782,7 +7782,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -7827,7 +7827,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -7872,7 +7872,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -7917,7 +7917,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -7962,7 +7962,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8007,7 +8007,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8052,7 +8052,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8097,7 +8097,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8142,7 +8142,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8187,7 +8187,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8232,7 +8232,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8277,7 +8277,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8367,7 +8367,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8412,7 +8412,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8457,7 +8457,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -8502,7 +8502,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8547,7 +8547,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8592,7 +8592,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8637,7 +8637,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -8682,7 +8682,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8727,7 +8727,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8772,7 +8772,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8817,7 +8817,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8862,7 +8862,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8907,7 +8907,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -8952,7 +8952,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -8997,7 +8997,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -9042,7 +9042,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9087,7 +9087,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9222,7 +9222,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9312,7 +9312,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -9357,7 +9357,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9402,7 +9402,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9447,7 +9447,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9492,7 +9492,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9537,7 +9537,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9582,7 +9582,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -9627,7 +9627,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -9672,7 +9672,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9717,7 +9717,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9762,7 +9762,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -9807,7 +9807,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9852,7 +9852,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },
@@ -9897,7 +9897,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 2201.8,
+      "current_price_avax": 2202.0,
       "salvor_price_avax": 484.4,
       "opensea_price_avax": 2201.8
     },
@@ -9942,7 +9942,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1129.1,
+      "current_price_avax": 1129.0,
       "salvor_price_avax": 248.4,
       "opensea_price_avax": 1129.1
     },
@@ -9987,7 +9987,7 @@
         "salvor",
         "opensea"
       ],
-      "current_price_avax": 1580.8,
+      "current_price_avax": 1581.0,
       "salvor_price_avax": 347.8,
       "opensea_price_avax": 1580.8
     },

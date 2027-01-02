@@ -1753,3 +1753,13 @@
     .gallery-protected .section-nav__label--full { display: none; }
     .gallery-protected .section-nav__label--short { display: inline; }
 }
+
+/* Shop / Atelier buy amount (facts row, matches XRPL #xrpl-mint-amount) */
+.gallery-protected #shop-modal-price,
+.gallery-protected #atelier-modal-price {
+    font-family: var(--rd-ui);
+    font-size: 22px;
+    font-weight: 300;
+    color: var(--rd-green);
+}
+.gallery-protected #shop-modal-price[hidden] { display: none; }

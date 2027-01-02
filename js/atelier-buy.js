@@ -55,6 +55,24 @@ const AtelierBuy = (() => {
         return `${addr.slice(0, 6)}…${addr.slice(-4)}`;
     }
 
+    function copy(btn, value) {
+        if (!btn || !value) return;
+        const original = btn.textContent;
+        navigator.clipboard
+            .writeText(value)
+            .then(() => {
+                btn.textContent = 'Copied';
+            })
+            .catch(() => {
+                btn.textContent = 'Copy failed';
+            })
+            .finally(() => {
+                window.setTimeout(() => {
+                    btn.textContent = original;
+                }, 1600);
+            });
+    }
+
     async function rpc(method, params) {
         const res = await fetch(RPC, {
             method: 'POST',
@@ -391,6 +409,11 @@ const AtelierBuy = (() => {
         modal.querySelector('#atelier-pay-wc')?.addEventListener('click', (e) => {
             e.preventDefault();
             handlePay(true);
+        });
+        modal.querySelector('#atelier-copy-price')?.addEventListener('click', () => {
+            const priceEl = modal.querySelector('#atelier-modal-price');
+            const raw = String(priceEl?.textContent || '').replace(/\s*AVAX\s*$/i, '').trim();
+            if (raw) copy(modal.querySelector('#atelier-copy-price'), raw);
         });
         loadWalletConnectProjectId();
     }

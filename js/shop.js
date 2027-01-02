@@ -490,6 +490,9 @@ const ShopCheckout = (() => {
         modal.querySelector('#shop-copy-amount')?.addEventListener('click', () => {
             /* no-op: keep listener safe if old markup cached */
         });
+        modal.querySelector('#shop-copy-price')?.addEventListener('click', () => {
+            if (current) copy(modal.querySelector('#shop-copy-price'), exactAmount(current));
+        });
         modal.querySelector('#shop-pay-wallet')?.addEventListener('click', (e) => {
             e.preventDefault();
             handlePay(false);

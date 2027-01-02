@@ -65,7 +65,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/gallery.css?v=20261017caps">
     <link rel="stylesheet" href="css/text-select.css?v=20260815copy">
-    <link rel="stylesheet" href="css/redesign.css?v=20261004contract">
+    <link rel="stylesheet" href="css/redesign.css?v=20270102cod43">
     <link rel="stylesheet" href="css/hero-a.css?v=20261012featured">
     <link rel="stylesheet" href="css/ux-1003.css?v=20261008more">
     <link rel="stylesheet" href="css/prices-1003.css?v=20261229names">
@@ -397,8 +397,14 @@
                     <p id="shop-modal-name" class="shop-modal__name"></p>
                     <p id="shop-modal-meta" class="shop-modal__meta"></p>
                 </div>
-                <p id="shop-modal-price" class="shop-modal__price" hidden></p>
             </div>
+            <dl class="shop-modal__facts shop-modal__facts--amount">
+                <div>
+                    <dt>Amount</dt>
+                    <dd id="shop-modal-price"></dd>
+                    <button type="button" id="shop-copy-price" class="btn btn--ghost btn--small">Copy amount</button>
+                </div>
+            </dl>
             <div class="shop-modal__pay">
                 <button type="button" id="shop-pay-wallet" class="btn btn--primary btn--block">Pay with wallet</button>
                 <button type="button" id="shop-pay-wc" class="btn btn--ghost btn--block" hidden>WalletConnect</button>
@@ -446,8 +452,14 @@
                     <p id="atelier-modal-name" class="shop-modal__name"></p>
                     <p id="atelier-modal-meta" class="shop-modal__meta"></p>
                 </div>
-                <p id="atelier-modal-price" class="shop-modal__price"></p>
             </div>
+            <dl class="shop-modal__facts shop-modal__facts--amount">
+                <div>
+                    <dt>Amount</dt>
+                    <dd id="atelier-modal-price"></dd>
+                    <button type="button" id="atelier-copy-price" class="btn btn--ghost btn--small">Copy amount</button>
+                </div>
+            </dl>
             <div class="shop-modal__pay">
                 <button type="button" id="atelier-pay-wallet" class="btn btn--primary btn--block">Pay with wallet</button>
                 <button type="button" id="atelier-pay-wc" class="btn btn--ghost btn--block" hidden>WalletConnect</button>
@@ -500,11 +512,16 @@
         <div class="shop-modal__dialog">
             <button type="button" class="shop-modal__close" aria-label="Close">×</button>
             <p class="shop-modal__kicker">Studio · Sui</p>
-            <p id="sui-mint-banner" class="shop-modal__banner"></p>
             <h2 id="sui-mint-title" class="shop-modal__title">Mint from the Studio</h2>
+            <p id="sui-mint-banner" class="shop-modal__banner"></p>
             <p id="sui-mint-lead" class="shop-modal__lead"></p>
-            <p id="sui-mint-name" class="shop-modal__name"></p>
-            <p id="sui-mint-meta" class="shop-modal__meta"></p>
+            <div class="shop-modal__item">
+                <img id="sui-mint-thumb" class="shop-modal__thumb" alt="" width="56" height="56" decoding="async" draggable="false" referrerpolicy="no-referrer" hidden>
+                <div class="shop-modal__item-text">
+                    <p id="sui-mint-name" class="shop-modal__name"></p>
+                    <p id="sui-mint-meta" class="shop-modal__meta"></p>
+                </div>
+            </div>
             <dl class="shop-modal__facts">
                 <div>
                     <dt>Amount</dt>
@@ -531,10 +548,10 @@
     <script src="js/wallet.js?v=20260713e"></script>
     <script src="js/tip.js?v=20260712p"></script>
     <script src="js/share.js?v=20261129atelier"></script>
-    <script src="js/shop.js?v=20261228copy"></script>
-    <script src="js/atelier-buy.js?v=20261228copy2"></script>
+    <script src="js/shop.js?v=20270102cod43"></script>
+    <script src="js/atelier-buy.js?v=20270102cod43"></script>
     <script src="js/xrpl-mint.js?v=20261231xrpltag"></script>
-    <script src="js/sui-mint.js?v=20261229mint"></script>
+    <script src="js/sui-mint.js?v=20270102cod43"></script>
     <script src="js/sol-mint.js?v=20261229solcard"></script>
     <script src="js/gallery.js?v=20261229mint"></script>
     <script src="js/nav-menu.js?v=20261001ux"></script>

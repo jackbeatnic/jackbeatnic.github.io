@@ -403,20 +403,43 @@ def collection_public_url(slug: str) -> str:
     return f"https://www.tradeport.xyz/sui/collection/{slug}"
 
 
+def launchpad_public_mint_url(slug: str, token_uuid: str) -> str:
+    """Public buyer mint page (not creator /launchpad/create/… UI)."""
+    slug = (slug or "").strip()
+    token_uuid = (token_uuid or "").strip()
+    if not slug or not token_uuid:
+        return collection_public_url(slug) if slug else ""
+    query = urlencode({"tab": "mint", "mintTokenId": token_uuid})
+    return f"https://www.tradeport.xyz/sui/collection/{slug}?{query}"
+
+
+def launchpad_collection_mint_hub_url(slug: str) -> str:
+    slug = (slug or "").strip()
+    if not slug:
+        return ""
+    return f"{collection_public_url(slug)}?tab=mint"
+
+
 def nft_public_url(slug: str, token_id: str) -> str:
     return f"https://www.tradeport.xyz/sui/collection/{slug}/{token_id}"
 
 
 def sui_price(value: object) -> float | None:
+    from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
+
     if value is None or value == "":
         return None
     try:
-        raw = float(value)
-    except (TypeError, ValueError):
+        raw = Decimal(str(value).strip())
+    except (InvalidOperation, ValueError):
         return None
     if raw >= 1_000_000:
-        return round(raw / SUI_DECIMALS, 4)
-    return raw
+        raw = raw / Decimal(SUI_DECIMALS)
+    if raw <= 0:
+        return None
+    quant = Decimal("0.000000001")
+    q = raw.quantize(quant, rounding=ROUND_HALF_UP)
+    return float(q.normalize())
 
 
 def stable_token_id(token_id: str, ranking: int | None) -> int:
@@ -631,7 +654,9 @@ def build_launchpad_item_entry(
     description = (item.get("description") or "").strip()
     supply = item.get("supplyCount") if item.get("supplyCount") not in (None, "") else 1
     display_id = launchpad_display_rank(name, fallback=local_rank, kind=kind)
-    mint_url = launchpad_item_url(launchpad_base, token_uuid)
+    mint_url = launchpad_public_mint_url(slug, token_uuid) or launchpad_item_url(
+        launchpad_base, token_uuid
+    )
 
     entry: dict = {
         "token_id": display_id,
@@ -814,7 +839,9 @@ def sync_one_collection(
     )
 
     collection_url = collection_public_url(slug)
-    launchpad_url = (cfg.get("tradeport_launchpad_url") or "").strip()
+    launchpad_url = launchpad_collection_mint_hub_url(slug) or (
+        (cfg.get("tradeport_launchpad_url") or "").strip()
+    )
     meta = {
         "collection_id": col_key,
         "tradeport_collection_id": tradeport_uuid,
